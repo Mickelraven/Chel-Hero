@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1755715834
+<REAPER_PROJECT 0.1 "7.35/win64" 1796037221
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -14,12 +14,12 @@
   PROJOFFS 0 0 0
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
-  TIMEMODE 1 9 -1 60 0 0 -1
+  TIMEMODE 1 5 3 30 0 0 8
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
-  CURSOR 0
-  ZOOM 100 0 0
+  CURSOR 12.17049500000225
+  ZOOM 100 1081 0
   VZOOMEX 6 0
   USE_REC_CFG 0
   RECMODE 1
@@ -146,7 +146,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -171,7 +171,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {444D33F3-414B-4EAC-A54B-7AE03A70EB5A}
       IID 1
       NAME "EVENTS - ms.mid"
@@ -261,7 +261,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -3547,7 +3547,10 @@
         E 0 81 56 64
         E 0 81 4a 64
         E 0 81 3d 64
-        E 239 91 65 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 65 64
         E 0 91 60 64
         E 0 91 56 64
         E 1 81 65 64
@@ -3731,7 +3734,10 @@
         E 1 81 62 64
         E 0 81 56 64
         E 0 81 4a 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 64 64
         E 0 91 56 64
         E 0 91 58 64
@@ -3917,7 +3923,10 @@
         E 1 81 61 64
         E 0 81 55 64
         E 0 81 49 64
-        E 239 91 61 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 61 64
         E 0 91 63 64
         E 0 91 55 64
         E 0 91 57 64
@@ -6258,7 +6267,10 @@
         E 0 81 56 64
         E 0 81 4a 64
         E 0 81 3d 64
-        E 239 91 65 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 65 64
         E 0 91 60 64
         E 0 91 56 64
         E 1 81 65 64
@@ -6441,7 +6453,10 @@
         E 1 81 62 64
         E 0 81 56 64
         E 0 81 4a 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 64 64
         E 0 91 56 64
         E 0 91 58 64
@@ -6627,7 +6642,10 @@
         E 1 81 61 64
         E 0 81 55 64
         E 0 81 49 64
-        E 239 91 61 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 61 64
         E 0 91 63 64
         E 0 91 55 64
         E 0 91 57 64
@@ -8754,7 +8772,10 @@
         E 0 91 3c 64
         E 1 81 48 64
         E 0 81 3c 64
-        E 479 91 60 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 419 91 60 64
         E 0 91 54 64
         <X 1 0
           8FBTAAD/BAD3
@@ -8933,7 +8954,10 @@
         E 1 81 62 64
         E 0 81 56 64
         E 0 81 4a 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 64 64
         E 0 91 56 64
         E 0 91 58 64
@@ -9119,7 +9143,10 @@
         E 1 81 61 64
         E 0 81 55 64
         E 0 81 49 64
-        E 239 91 61 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 61 64
         E 0 91 63 64
         E 0 91 55 64
         E 0 91 57 64
@@ -9302,7 +9329,10 @@
         E 0 91 55 64
         E 0 91 48 64
         E 0 91 3c 64
-        E 900 81 60 64
+        <X 61 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 839 81 60 64
         E 0 81 61 64
         E 0 81 54 64
         E 0 81 55 64
@@ -9479,7 +9509,10 @@
         E 1 81 62 64
         E 0 81 56 64
         E 0 81 4a 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 64 64
         E 0 91 56 64
         E 0 91 58 64
@@ -9667,7 +9700,10 @@
         E 1 81 61 64
         E 0 81 55 64
         E 0 81 49 64
-        E 239 91 61 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 61 64
         E 0 91 63 64
         E 0 91 55 64
         E 0 91 57 64
@@ -9908,11 +9944,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 135
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 406889.555159 0.079296 11 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 360160.039406 0.079296 11 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -11808,7 +11844,10 @@
         E 0 81 55 64
         E 0 81 49 64
         E 0 81 3d 64
-        E 239 91 61 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 61 64
         E 0 91 55 64
         E 1 81 61 64
         E 0 81 55 64
@@ -11920,7 +11959,10 @@
         E 0 81 56 64
         E 0 81 4a 64
         E 0 81 3e 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 56 64
         E 1 81 62 64
         E 0 81 56 64
@@ -12032,7 +12074,10 @@
         E 0 81 54 64
         E 0 81 48 64
         E 0 81 3c 64
-        E 239 91 60 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 60 64
         E 0 91 54 64
         E 1 81 60 64
         E 0 81 54 64
@@ -13684,7 +13729,10 @@
         E 0 81 55 64
         E 0 81 49 64
         E 0 81 3d 64
-        E 239 91 61 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 61 64
         E 0 91 55 64
         E 1 81 61 64
         E 0 81 55 64
@@ -13798,7 +13846,10 @@
         E 0 81 56 64
         E 0 81 4a 64
         E 0 81 3e 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 56 64
         E 1 81 62 64
         E 0 81 56 64
@@ -13910,7 +13961,10 @@
         E 0 81 54 64
         E 0 81 48 64
         E 0 81 3c 64
-        E 239 91 60 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 60 64
         E 0 91 54 64
         E 1 81 60 64
         E 0 81 54 64
@@ -15670,7 +15724,10 @@
         E 0 81 54 64
         E 0 81 48 64
         E 0 81 3c 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 55 64
         E 0 91 49 64
         E 1 81 62 64
@@ -15790,7 +15847,10 @@
         E 0 81 56 64
         E 0 81 4a 64
         E 0 81 3e 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 56 64
         E 1 81 62 64
         E 0 81 56 64
@@ -15902,7 +15962,10 @@
         E 0 81 54 64
         E 0 81 48 64
         E 0 81 3c 64
-        E 239 91 60 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 60 64
         E 0 91 54 64
         E 1 81 60 64
         E 0 81 54 64
@@ -16032,7 +16095,10 @@
         E 1 81 64 64
         E 0 81 57 64
         E 0 81 4a 64
-        E 239 91 63 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 63 64
         E 0 91 56 64
         E 1 81 63 64
         E 0 81 56 64
@@ -16152,7 +16218,10 @@
         E 0 81 56 64
         E 0 81 4a 64
         E 0 81 3e 64
-        E 239 91 62 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 62 64
         E 0 91 56 64
         E 1 81 62 64
         E 0 81 56 64
@@ -16264,7 +16333,10 @@
         E 0 81 54 64
         E 0 81 48 64
         E 0 81 3c 64
-        E 239 91 60 64
+        <X 60 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2IxXQ==
+        >
+        E 179 91 60 64
         E 0 91 54 64
         E 1 81 60 64
         E 0 81 54 64
@@ -16491,6 +16563,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 136
         VELLANE 132 100 0 0 1
+        CFGEDITVIEW 0 0.001079 11 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 4 1 1 1 1 1 0.25 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -33690,7 +33767,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -33790,15 +33867,13 @@
         >
         E 0 90 38 64
         E 180 90 38 00
-        <X 60 0 0 0 5 on
-          /wVvbg==
+        <X 60 0 0 0 5 on,
+          /wVvbiw=
         >
         E 0 90 3b 64
         E 960 90 3b 00
-        E 240 90 69 00
-        E 1440 90 69 64
-        <X 240 0 0 0 5 A#
-          /wVBIw==
+        <X 1920 0 0 0 5 a#
+          /wVhIw==
         >
         E 0 90 34 64
         E 120 90 34 00
@@ -33923,15 +33998,13 @@
         >
         E 0 90 38 64
         E 180 90 38 00
-        <X 60 0 0 0 5 on
-          /wVvbg==
+        <X 60 0 0 0 5 on,
+          /wVvbiw=
         >
         E 0 90 3b 64
         E 840 90 3b 00
-        E 360 90 69 00
-        E 1440 90 69 64
-        <X 240 0 0 0 5 The#
-          /wVUaGUj
+        <X 2040 0 0 0 5 the#
+          /wV0aGUj
         >
         E 0 90 34 64
         E 120 90 34 00
@@ -34150,13 +34223,13 @@
         >
         E 0 90 3e 64
         E 120 90 3e 00
-        <X 120 0 0 0 5 mill-
-          /wVtaWxsLQ==
+        <X 120 0 0 0 5 mil-
+          /wVtaWwt
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <X 120 0 0 0 5 ion
-          /wVpb24=
+        <X 120 0 0 0 5 lion
+          /wVsaW9u
         >
         E 0 90 3d 64
         E 240 90 3d 00
@@ -34180,8 +34253,8 @@
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <X 120 0 0 0 5 ov-
-          /wVvdi0=
+        <X 120 0 0 0 5 o-
+          /wVvLQ==
         >
         E 0 90 3e 64
         E 240 90 3e 00
@@ -34190,8 +34263,8 @@
         >
         E 0 90 3d 64
         E 300 90 3d 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3d 64
         E 360 90 3d 00
@@ -34227,13 +34300,13 @@
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <X 60 0 0 0 5 nev-
-          /wVuZXYt
+        <X 60 0 0 0 5 ne-
+          /wVuZS0=
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3d 64
         E 240 90 3d 00
@@ -34257,13 +34330,13 @@
         >
         E 0 90 39 64
         E 180 90 39 00
-        <X 60 0 0 0 5 e-
-          /wVlLQ==
+        <X 60 0 0 0 5 ech-
+          /wVlY2gt
         >
         E 0 90 3d 64
         E 120 90 3d 00
-        <X 120 0 0 0 5 choes
-          /wVjaG9lcw==
+        <X 120 0 0 0 5 oes
+          /wVvZXM=
         >
         E 0 90 3d 64
         E 300 90 3d 00
@@ -34369,7 +34442,10 @@
         E 0 80 74 00
         E 0 90 69 60
         E 0 90 68 60
-        <X 3342 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        <X 3282 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2E0XQ==
         >
         E 498 80 69 00
@@ -34428,7 +34504,10 @@
         E 120 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 3840 80 69 00
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 3780 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         <X 240 0 0 0 5 Long
@@ -34441,8 +34520,8 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 go
-          /wVnbw==
+        <x 120 0 0 0 5 go,
+          /wVnbyw=
         >
         E 0 90 3b 64
         E 420 90 3b 00
@@ -34471,20 +34550,23 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 ev-
-          /wVldi0=
+        <X 120 0 0 0 5 e-
+          /wVlLQ==
         >
         E 0 90 3b 64
         E 180 90 3b 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3e 64
         E 660 90 3e 00
         E 60 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 4800 80 69 00
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 4740 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         E 0 90 74 60
@@ -34518,8 +34600,8 @@
         >
         E 0 90 3d 64
         E 240 90 3d 00
-        <X 240 0 0 0 5 lost
-          /wVsb3N0
+        <X 240 0 0 0 5 lost,
+          /wVsb3N0LA==
         >
         E 0 90 3b 64
         E 480 90 3b 00
@@ -34563,15 +34645,13 @@
         >
         E 0 90 38 64
         E 180 90 38 00
-        <X 60 0 0 0 5 on
-          /wVvbg==
+        <X 60 0 0 0 5 on,
+          /wVvbiw=
         >
         E 0 90 3b 64
         E 960 90 3b 00
-        E 240 90 69 00
-        E 1440 90 69 64
-        <X 240 0 0 0 5 A#
-          /wVBIw==
+        <X 1920 0 0 0 5 a#
+          /wVhIw==
         >
         E 0 90 34 64
         E 120 90 34 00
@@ -34603,13 +34683,13 @@
         >
         E 0 90 3b 64
         E 360 90 3b 00
-        <X 120 0 0 0 5 moth-
-          /wVtb3RoLQ==
+        <X 120 0 0 0 5 mo-
+          /wVtby0=
         >
         E 0 90 3e 64
         E 240 90 3e 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ther
+          /wV0aGVy
         >
         E 0 90 3e 64
         E 360 90 3e 00
@@ -34648,13 +34728,13 @@
         >
         E 0 90 39 64
         E 240 90 39 00
-        <X 240 0 0 0 5 fath-
-          /wVmYXRoLQ==
+        <X 240 0 0 0 5 fa-
+          /wVmYS0=
         >
         E 0 90 3d 64
         E 180 90 3d 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ther
+          /wV0aGVy
         >
         E 0 90 3b 64
         E 420 90 3b 00
@@ -34696,15 +34776,13 @@
         >
         E 0 90 38 64
         E 180 90 38 00
-        <X 60 0 0 0 5 on
-          /wVvbg==
+        <X 60 0 0 0 5 on,
+          /wVvbiw=
         >
         E 0 90 3b 64
         E 840 90 3b 00
-        E 360 90 69 00
-        E 1680 90 69 64
-        <X 240 0 0 0 5 Put
-          /wVQdXQ=
+        <X 2280 0 0 0 5 put
+          /wVwdXQ=
         >
         E 0 90 39 64
         E 180 90 39 00
@@ -35055,13 +35133,13 @@
         >
         E 0 90 3b 64
         E 300 90 3b 00
-        <X 60 0 0 0 5 av-
-          /wVhdi0=
+        <X 60 0 0 0 5 a-
+          /wVhLQ==
         >
         E 0 90 3b 64
         E 120 90 3b 00
-        <X 120 0 0 0 5 ail
-          /wVhaWw=
+        <X 120 0 0 0 5 vail
+          /wV2YWls
         >
         E 0 90 3b 64
         E 1200 90 3b 00
@@ -35157,7 +35235,10 @@
         E 0 80 74 00
         E 0 90 69 60
         E 0 90 68 60
-        <X 3342 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        <X 3282 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2E0XQ==
         >
         E 498 80 69 00
@@ -35216,7 +35297,10 @@
         E 120 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 3840 80 69 00
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 3780 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         <X 240 0 0 0 5 Long
@@ -35229,8 +35313,8 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 go
-          /wVnbw==
+        <x 120 0 0 0 5 go,
+          /wVnbyw=
         >
         E 0 90 3b 64
         E 420 90 3b 00
@@ -35259,20 +35343,23 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 ev-
-          /wVldi0=
+        <X 120 0 0 0 5 e-
+          /wVlLQ==
         >
         E 0 90 3b 64
         E 180 90 3b 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3e 64
         E 660 90 3e 00
         E 60 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 4800 80 69 00
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 4740 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         E 0 90 74 60
@@ -35306,8 +35393,8 @@
         >
         E 0 90 3d 64
         E 240 90 3d 00
-        <X 240 0 0 0 5 lost
-          /wVsb3N0
+        <X 240 0 0 0 5 lost,
+          /wVsb3N0LA==
         >
         E 0 90 3b 64
         E 480 90 3b 00
@@ -35446,13 +35533,13 @@
         >
         E 0 90 3e 64
         E 120 90 3e 00
-        <X 120 0 0 0 5 mill-
-          /wVtaWxsLQ==
+        <X 120 0 0 0 5 mil-
+          /wVtaWwt
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <X 120 0 0 0 5 ion
-          /wVpb24=
+        <X 120 0 0 0 5 lion
+          /wVsaW9u
         >
         E 0 90 3d 64
         E 240 90 3d 00
@@ -35481,8 +35568,8 @@
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <X 120 0 0 0 5 ov-
-          /wVvdi0=
+        <X 120 0 0 0 5 o-
+          /wVvLQ==
         >
         E 0 90 3e 64
         E 180 90 3e 00
@@ -35491,8 +35578,8 @@
         >
         E 0 90 3d 64
         E 360 90 3d 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3d 64
         E 150 90 3d 00
@@ -35528,13 +35615,13 @@
         >
         E 0 90 3e 64
         E 120 90 3e 00
-        <X 120 0 0 0 5 nev-
-          /wVuZXYt
+        <X 120 0 0 0 5 ne-
+          /wVuZS0=
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3d 64
         E 240 90 3d 00
@@ -35558,13 +35645,13 @@
         >
         E 0 90 39 64
         E 180 90 39 00
-        <X 60 0 0 0 5 e-
-          /wVlLQ==
+        <X 60 0 0 0 5 ech-
+          /wVlY2gt
         >
         E 0 90 3d 64
         E 120 90 3d 00
-        <X 120 0 0 0 5 choes
-          /wVjaG9lcw==
+        <X 120 0 0 0 5 oes
+          /wVvZXM=
         >
         E 0 90 3d 64
         E 300 90 3d 00
@@ -35906,13 +35993,13 @@
         >
         E 0 90 3b 64
         E 240 90 3b 00
-        <X 60 0 0 0 5 av-
-          /wVhdi0=
+        <X 60 0 0 0 5 a-
+          /wVhLQ==
         >
         E 0 90 3b 64
         E 120 90 3b 00
-        <X 120 0 0 0 5 ail
-          /wVhaWw=
+        <X 120 0 0 0 5 vail
+          /wV2YWls
         >
         E 0 90 3b 64
         E 1200 90 3b 00
@@ -36018,7 +36105,10 @@
         E 0 80 74 00
         E 0 90 69 60
         E 0 90 68 60
-        <X 3342 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        <X 3282 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2E0XQ==
         >
         E 498 80 69 00
@@ -36077,7 +36167,10 @@
         E 120 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 3840 80 69 00
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 3780 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         <X 240 0 0 0 5 Long
@@ -36090,8 +36183,8 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 go
-          /wVnbw==
+        <x 120 0 0 0 5 go,
+          /wVnbyw=
         >
         E 0 90 3b 64
         E 420 90 3b 00
@@ -36120,20 +36213,23 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 ev-
-          /wVldi0=
+        <X 120 0 0 0 5 e-
+          /wVlLQ==
         >
         E 0 90 3b 64
         E 180 90 3b 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3e 64
         E 660 90 3e 00
         E 60 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 4800 80 69 00
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 4740 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         E 0 90 74 60
@@ -36167,8 +36263,8 @@
         >
         E 0 90 3d 64
         E 240 90 3d 00
-        <X 240 0 0 0 5 lost
-          /wVsb3N0
+        <X 240 0 0 0 5 lost,
+          /wVsb3N0LA==
         >
         E 0 90 3b 64
         E 480 90 3b 00
@@ -36191,7 +36287,10 @@
         E 0 80 74 00
         E 0 90 69 60
         E 0 90 68 60
-        <X 3342 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        <X 3282 0 0 0 1 "[Band_PlayFacialAnim McklKaisarion_a4]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsS2Fpc2FyaW9uX2E0XQ==
         >
         E 498 80 69 00
@@ -36250,7 +36349,10 @@
         E 120 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 3840 80 69 00
+        <X 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 3780 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         <X 240 0 0 0 5 Long
@@ -36263,8 +36365,8 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 go
-          /wVnbw==
+        <x 120 0 0 0 5 go,
+          /wVnbyw=
         >
         E 0 90 3b 64
         E 420 90 3b 00
@@ -36293,20 +36395,23 @@
         >
         E 0 90 39 64
         E 120 90 39 00
-        <X 120 0 0 0 5 ev-
-          /wVldi0=
+        <X 120 0 0 0 5 e-
+          /wVlLQ==
         >
         E 0 90 3b 64
         E 180 90 3b 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 3e 64
         E 660 90 3e 00
         E 60 90 69 00
         E 0 90 69 60
         E 0 90 68 60
-        E 4800 80 69 00
+        <x 60 0 0 0 1 (Hypatia)
+          /wEoSHlwYXRpYSk=
+        >
+        E 4740 80 69 00
         E 0 80 68 00
         E 240 90 69 64
         <X 240 0 0 0 5 When
@@ -36339,8 +36444,8 @@
         >
         E 0 90 3d 64
         E 240 90 3d 00
-        <X 240 0 0 0 5 lost
-          /wVsb3N0
+        <X 240 0 0 0 5 lost,
+          /wVsb3N0LA==
         >
         E 0 90 3b 64
         E 480 90 3b 00
@@ -36362,24 +36467,24 @@
         E 0 90 36 00
         E 0 90 69 60
         E 0 90 68 60
-        E 13440 80 69 00
+        E 5760 80 69 00
         E 0 80 68 00
-        E 0 b0 7b 00
+        E 7680 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
         GUID {D34B6E81-DCD1-4C11-945E-A0859729F64F}
         IGNTEMPO 0 120 4 4
         SRCCOLOR 138
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 414301.905159 0.069619 11 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 141044.868188 0.069619 21 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.125 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
-  <TRACK {9A6D289A-41EF-4459-A832-592E0B106FF4}
+  <TRACK {2359F8A2-080C-4D58-9806-F9D10ED8A1F7}
     NAME CAMERAS
     PEAKCOL 16576
     BEAT -1
@@ -36393,14 +36498,14 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
     INQ 0 0 0 0.5 100 0 0 100
     NCHAN 2
     FX 1
-    TRACKID {9A6D289A-41EF-4459-A832-592E0B106FF4}
+    TRACKID {2359F8A2-080C-4D58-9806-F9D10ED8A1F7}
     PERF 0
     MIDIOUT -1
     <MIDINOTENAMES
@@ -36452,6 +36557,7 @@
       -1 56 "--Jumbotron Overdrive--" 0 56
       -1 57 Verts_Front 0 57
       -1 58 Verts_Rear 0 58
+      -1 60 G_across_stage 0 60
       -1 61 S_across_stage 0 61
       -1 62 Singer_Vert 0 62
       -1 63 Guitarist_Vert 0 63
@@ -36517,42 +36623,357 @@
     <ITEM
       POSITION 0
       SNAPOFFS 0
-      LENGTH 299.66698
+      LENGTH 299.27736999998797
       LOOP 1
       ALLTAKES 0
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 0
-      IGUID {6B2AA636-A736-4B02-96F1-F5CDD0BF0B29}
-      IID 4
-      NAME "PART DRUMS - ms.mid"
+      SEL 1
+      IGUID {BC69F72F-0EBA-410A-9202-C4D626889BB6}
+      IID 30
+      NAME "CAMERAS - notes.mid"
       VOLPAN 1 0 1 -1
       SOFFS 0 0
       PLAYRATE 1 1 0 -1 0 0.0025
       CHANMODE 0
-      GUID {81410C55-BAC0-4DCF-8A9B-24A5E37F0330}
+      GUID {739A6839-BB11-484D-8C1B-91F2A088CA60}
       <SOURCE MIDI
-        HASDATA 1 480 QN
+        HASDATA 1 960 QN
         CCINTERP 32
-        POOLEDEVTS {F51700EA-8626-4810-BC56-89E434EE352D}
+        POOLEDEVTS {32139740-0174-4961-BD76-44FFEB098A93}
         <X 0 0 0 0 3 CAMERAS
           /wNDQU1FUkFT
         >
-        e 0 90 1c 60
-        e 433440 80 1c 00
+        E 0 90 1c 60
+        E 7440 80 1c 00
+        E 0 90 03 60
+        E 15360 80 03 00
+        E 0 90 21 60
+        E 9600 80 21 00
+        E 0 90 2d 60
+        E 5040 80 2d 00
+        E 0 90 04 60
+        <x 480 0 0 0 1 "[zoom_out_slow_large 20]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAyMF0=
+        >
+        E 14880 80 04 00
+        E 0 90 05 60
+        E 8400 80 05 00
+        E 0 90 1a 60
+        E 3840 80 1a 00
+        E 0 90 23 60
+        E 3840 80 23 00
+        E 0 90 4a 60
+        E 7680 80 4a 00
+        E 0 90 14 60
+        E 7680 80 14 00
+        E 0 90 1d 60
+        E 7680 80 1d 00
+        E 0 90 1f 60
+        E 3840 80 1f 00
+        E 0 90 44 60
+        E 3840 80 44 00
+        E 0 90 03 60
+        E 7680 80 03 00
+        E 0 90 2b 60
+        <X 3360 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 4320 80 2b 00
+        E 0 90 3a 60
+        E 7680 80 3a 00
+        E 0 90 0a 60
+        E 3840 80 0a 00
+        E 0 90 23 60
+        E 2640 80 23 00
+        E 0 90 04 60
+        E 12720 80 04 00
+        E 0 90 17 60
+        E 3840 80 17 00
+        E 0 90 4b 60
+        E 11520 80 4b 00
+        E 0 90 21 60
+        E 3840 80 21 00
+        E 0 90 41 60
+        E 7680 80 41 00
+        E 0 90 1a 60
+        <X 1200 0 0 0 1 "[zoom_out_quick_small 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
+        >
+        E 6480 80 1a 00
+        E 0 90 0f 60
+        <X 2880 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 4800 80 0f 00
+        E 0 90 1d 60
+        E 3840 80 1d 00
+        E 0 90 1c 60
+        E 3840 80 1c 00
+        E 0 90 12 60
+        E 2880 80 12 00
+        E 0 90 23 60
+        E 4800 80 23 00
+        E 0 90 1e 60
+        E 7680 80 1e 00
+        E 0 90 19 60
+        <X 3360 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 4320 80 19 00
+        E 0 90 04 60
+        E 7680 80 04 00
+        E 0 90 05 60
+        E 7680 80 05 00
+        E 0 90 2b 60
+        <X 3360 0 0 0 1 "[zoom_in_quick_large 10]"
+          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        >
+        E 4320 80 2b 00
+        E 0 90 04 60
+        <X 3360 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 4320 80 04 00
+        E 0 90 19 60
+        E 7680 80 19 00
+        E 0 90 0d 60
+        <X 960 0 0 0 1 "[zoom_out_slow_small 10]"
+          /wFbem9vbV9vdXRfc2xvd19zbWFsbCAxMF0=
+        >
+        E 6720 80 0d 00
+        E 0 90 3f 60
+        E 7680 80 3f 00
+        E 0 90 04 60
+        E 7680 80 04 00
+        E 0 90 45 60
+        E 7680 80 45 00
+        E 0 90 04 60
+        E 7680 80 04 00
+        E 0 90 17 60
+        E 7680 80 17 00
+        E 0 90 30 60
+        <X 240 0 0 0 1 "[zoom_out_quick_large 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
+        >
+        E 3600 80 30 00
+        E 0 90 04 60
+        <X 3360 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 8160 80 04 00
+        E 0 90 03 60
+        E 7680 80 03 00
+        E 0 90 21 60
+        E 7680 80 21 00
+        E 0 90 2e 60
+        E 7680 80 2e 00
+        E 0 90 03 60
+        <X 240 0 0 0 1 "[zoom_out_slow_small 10]"
+          /wFbem9vbV9vdXRfc2xvd19zbWFsbCAxMF0=
+        >
+        E 3600 80 03 00
+        E 0 90 44 60
+        E 7680 80 44 00
+        E 0 90 39 60
+        E 7680 80 39 00
+        E 0 90 0d 60
+        E 3840 80 0d 00
+        E 0 90 23 60
+        E 3840 80 23 00
+        E 0 90 09 60
+        <X 240 0 0 0 1 "[zoom_out_quick_small 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
+        >
+        E 3600 80 09 00
+        E 0 90 04 60
+        E 3840 80 04 00
+        E 0 90 1d 60
+        E 3840 80 1d 00
+        E 0 90 18 60
+        E 2880 80 18 00
+        E 0 90 0e 60
+        E 4800 80 0e 00
+        E 0 90 14 60
+        E 3840 80 14 00
+        E 0 90 0d 60
+        E 3840 80 0d 00
+        E 0 90 1f 60
+        E 3840 80 1f 00
+        E 0 90 15 60
+        E 7680 80 15 00
+        E 0 90 26 60
+        E 3840 80 26 00
+        E 0 90 1c 60
+        E 3840 80 1c 00
+        E 0 90 03 60
+        E 11520 80 03 00
+        E 0 90 4a 60
+        E 11520 80 4a 00
+        E 0 90 3d 60
+        E 7680 80 3d 00
+        E 0 90 0f 60
+        <X 2400 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 5280 80 0f 00
+        E 0 90 24 60
+        E 7680 80 24 00
+        E 0 90 1a 60
+        E 7680 80 1a 00
+        E 0 90 30 60
+        <X 1920 0 0 0 1 "[zoom_out_slow_small 10]"
+          /wFbem9vbV9vdXRfc2xvd19zbWFsbCAxMF0=
+        >
+        E 5760 80 30 00
+        E 0 90 0d 60
+        E 5760 80 0d 00
+        E 0 90 23 60
+        E 1920 80 23 00
+        E 0 90 03 60
+        E 7680 80 03 00
+        E 0 90 0f 60
+        E 7680 80 0f 00
+        E 0 90 41 60
+        E 7680 80 41 00
+        E 0 90 04 60
+        E 7680 80 04 00
+        E 0 90 17 60
+        E 7680 80 17 00
+        E 0 90 1d 60
+        <X 240 0 0 0 1 "[zoom_out_quick_small 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
+        >
+        E 7440 80 1d 00
+        E 0 90 0d 60
+        <X 240 0 0 0 1 "[zoom_out_slow_small 10]"
+          /wFbem9vbV9vdXRfc2xvd19zbWFsbCAxMF0=
+        >
+        E 7440 80 0d 00
+        E 0 90 26 60
+        E 4800 80 26 00
+        E 0 90 23 60
+        E 2880 80 23 00
+        E 0 90 21 60
+        E 2880 80 21 00
+        E 0 90 1e 60
+        E 2880 80 1e 00
+        E 0 90 1a 60
+        E 3840 80 1a 00
+        E 0 90 14 60
+        E 3840 80 14 00
+        E 0 90 45 60
+        E 4800 80 45 00
+        E 0 90 18 60
+        E 2880 80 18 00
+        E 0 90 3f 60
+        E 7680 80 3f 00
+        E 0 90 0a 60
+        <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 3600 80 0a 00
+        E 0 90 1f 60
+        E 3840 80 1f 00
+        E 0 90 12 60
+        E 1920 80 12 00
+        E 0 90 1a 60
+        E 3840 80 1a 00
+        E 0 90 1c 60
+        E 1920 80 1c 00
+        E 0 90 08 60
+        E 3840 80 08 00
+        E 0 90 18 60
+        E 2400 80 18 00
+        E 0 90 2e 60
+        E 9120 80 2e 00
+        E 0 90 04 60
+        E 15360 80 04 00
+        E 0 90 0e 60
+        E 7680 80 0e 00
+        E 0 90 1c 60
+        E 7680 80 1c 00
+        E 0 90 0a 60
+        E 7680 80 0a 00
+        E 0 90 3c 60
+        E 7680 80 3c 00
+        E 0 90 0d 60
+        E 9600 80 0d 00
+        E 0 90 40 60
+        E 5760 80 40 00
+        E 0 90 4b 60
+        E 23040 80 4b 00
+        E 0 90 18 60
+        E 7680 80 18 00
+        E 0 90 0f 60
+        E 9600 80 0f 00
+        E 0 90 1d 60
+        E 5760 80 1d 00
+        E 0 90 44 60
+        E 7680 80 44 00
+        E 0 90 17 60
+        E 7680 80 17 00
+        E 0 90 40 60
+        E 5760 80 40 00
+        E 0 90 23 60
+        E 1920 80 23 00
+        E 0 90 03 60
+        E 7680 80 03 00
+        E 0 90 04 60
+        E 7680 80 04 00
+        E 0 90 05 60
+        E 7680 80 05 00
+        E 0 90 3d 60
+        E 7680 80 3d 00
+        E 0 90 19 60
+        E 7680 80 19 00
+        E 0 90 1f 60
+        <X 240 0 0 0 1 "[zoom_out_quick_small 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
+        >
+        E 3600 80 1f 00
+        E 0 90 0f 60
+        E 3840 80 0f 00
+        E 0 90 1a 60
+        <X 3360 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 4320 80 1a 00
+        E 0 90 0a 60
+        E 7680 80 0a 00
+        E 0 90 1c 60
+        E 3840 80 1c 00
+        E 0 90 0d 60
+        E 3840 80 0d 00
+        E 0 90 14 60
+        E 7680 80 14 00
+        E 0 90 10 60
+        E 7680 80 10 00
+        E 0 90 45 60
+        E 9600 80 45 00
+        E 0 90 04 60
+        E 13440 80 04 00
+        E 0 90 44 60
+        E 9120 80 44 00
+        E 0 90 1f 60
+        E 1680 80 1f 00
+        E 0 90 2e 60
+        E 16080 80 2e 00
+        E 0 90 1c 60
+        E 240 80 1c 00
         E 0 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
-        GUID {726D241D-77DC-48B1-B4E2-D13CF1480860}
+        GUID {1211A082-9B2D-407F-97D7-4C7C58D7920E}
         IGNTEMPO 0 120 4 4
-        SRCCOLOR 125
+        SRCCOLOR 328
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 0 0.065071 93 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 31543.231086 0.034809 94 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -40305,11 +40726,171 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 125
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 419716.831072 0.096175 64 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 3501.4098 0.096175 46 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+      >
+    >
+  >
+  <TRACK {F8D3201B-5F00-425D-B761-F1963B1EA69F}
+    NAME CROWD
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F8D3201B-5F00-425D-B761-F1963B1EA69F}
+    PERF 0
+    MIDIOUT -1
+    <MIDINOTENAMES
+      -1 82 Swell 0 82
+      -1 83 Applause 0 83
+      -1 84 Surge* 0 84
+      -1 85 Whistle 0 85
+      -1 86 "Fast Small Surge*" 0 86
+      -1 87 "Fast Surge*" 0 87
+      -1 88 "Medium Surge*" 0 88
+      -1 89 "Slow Surge*" 0 89
+      -1 95 Quiet 0 95
+      -1 96 Loud 0 96
+      -1 101 "Positive Guitar" 0 101
+      -1 102 "Negative Guitar" 0 102
+      -1 103 "Positive & Negative Guitar" 0 103
+      -1 104 "Positive Bass" 0 104
+      -1 105 "Negative Bass" 0 105
+      -1 106 "Positive & Negative Bass" 0 106
+      -1 107 "Positive Drums" 0 107
+      -1 108 "Negative Drums" 0 108
+      -1 109 "Positive & Negative Drums" 0 109
+      -1 110 "Positive All" 0 110
+    >
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 299.66698
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {F7504C17-72C1-4495-99EF-587F2B73D588}
+      IID 4
+      NAME "PART DRUMS - ms.mid"
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A6039FDA-18D6-4E22-8644-49C572FF4B9F}
+      <SOURCE MIDI
+        HASDATA 1 480 QN
+        CCINTERP 32
+        POOLEDEVTS {8C0D955A-2430-4BBD-9844-F992BE2CB895}
+        <X 0 0 0 0 3 CROWD
+          /wNDUk9XRA==
+        >
+        E 4320 90 52 60
+        E 240 80 52 00
+        E 10560 90 55 60
+        E 240 80 55 00
+        E 3600 90 52 60
+        E 240 80 52 00
+        E 12960 90 55 60
+        E 240 80 55 00
+        E 1920 90 52 60
+        E 240 80 52 00
+        E 12720 90 55 60
+        E 240 80 55 00
+        E 48960 90 55 60
+        E 240 80 55 00
+        E 2760 90 52 60
+        E 240 80 52 00
+        E 14520 90 55 60
+        E 240 80 55 00
+        E 15840 90 52 60
+        E 240 80 52 00
+        E 29520 90 55 60
+        E 240 80 55 00
+        E 4560 90 52 60
+        E 240 80 52 00
+        E 4680 90 55 60
+        E 240 80 55 00
+        E 12000 90 52 60
+        E 240 80 52 00
+        E 3840 90 55 60
+        E 240 80 55 00
+        E 22560 90 52 60
+        E 240 80 52 00
+        e 6240 90 55 60
+        e 240 80 55 00
+        E 24000 90 52 60
+        E 240 80 52 00
+        E 28080 90 55 60
+        E 240 80 55 00
+        E 5160 90 52 60
+        E 240 80 52 00
+        E 3720 90 55 60
+        E 240 80 55 00
+        E 3480 90 52 60
+        E 240 80 52 00
+        E 13200 90 55 60
+        E 240 80 55 00
+        E 960 90 53 60
+        E 240 80 53 00
+        E 4560 90 5f 60
+        E 14760 90 55 60
+        E 240 80 55 00
+        E 15240 80 5f 00
+        E 0 90 60 60
+        E 240 80 60 00
+        E 0 90 52 60
+        E 240 80 52 00
+        E 16080 90 55 60
+        E 240 80 55 00
+        E 17880 90 52 60
+        E 240 80 52 00
+        E 33960 90 55 60
+        E 240 80 55 00
+        E 25200 90 52 60
+        E 240 80 52 00
+        E 3720 90 55 60
+        E 240 80 55 00
+        E 3720 90 53 60
+        E 240 80 53 00
+        E 240 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {726D241D-77DC-48B1-B4E2-D13CF1480860}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 125
+        VELLANE 132 100 0 0 1
+        CFGEDITVIEW 223110.992701 0.074122 27 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 23 23 1382 743 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
