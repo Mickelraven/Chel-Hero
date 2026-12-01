@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1791367108
+<REAPER_PROJECT 0.1 "7.35/win64" 1796137979
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -299,7 +299,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.25 22 20 1870 739 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -350,7 +350,7 @@
         HASDATA 1 480 QN
         CCINTERP 32
         POOLEDEVTS {54DEC93E-F236-435C-ABBE-1614ED60F1E6}
-        <X 0 0 0 0 3 "PART GUITAR"
+        <x 0 0 0 0 3 "PART GUITAR"
           /wNQQVJUIEdVSVRBUg==
         >
         E 0 90 69 60
@@ -3652,7 +3652,11 @@
         E 0 91 57 64
         E 0 91 4a 64
         E 0 91 3d 64
-        E 930 81 62 64
+        <x 508 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 422 81 62 64
         E 0 81 64 64
         E 0 81 57 64
         E 0 81 4a 64
@@ -3806,7 +3810,11 @@
         E 0 91 57 64
         E 0 91 4a 64
         E 0 91 3d 64
-        E 930 81 62 64
+        <x 508 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 422 81 62 64
         E 0 81 64 64
         E 0 81 57 64
         E 0 81 4a 64
@@ -8024,7 +8032,11 @@
         E 0 91 57 64
         E 0 91 4a 64
         E 0 91 3d 64
-        E 930 81 62 64
+        <x 508 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 422 81 62 64
         E 0 81 64 64
         E 0 81 57 64
         E 0 81 4a 64
@@ -8178,7 +8190,11 @@
         E 0 91 57 64
         E 0 91 4a 64
         E 0 91 3d 64
-        E 930 81 62 64
+        <x 508 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 422 81 62 64
         E 0 81 64 64
         E 0 81 57 64
         E 0 81 4a 64
@@ -9418,11 +9434,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 406
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 209021.230028 0.123871 11 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 0 0.073576 22 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 22 20 1870 739 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -15888,13 +15904,13 @@
         E 0 90 5a 00
         E 0 90 60 00
         E 0 90 66 00
-        E 30 90 4a 64
+        E 30 90 74 00
+        E 0 90 4a 64
         E 0 90 4e 64
         E 0 90 56 64
         E 0 90 5a 64
         E 0 90 62 64
         E 0 90 66 64
-        E 0 90 74 00
         E 1 90 4a 00
         E 0 90 4e 00
         E 0 90 56 00
@@ -16996,7 +17012,11 @@
         E 0 90 5a 00
         E 0 90 63 00
         E 0 90 66 00
-        E 209 90 4a 00
+        <X 27 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 182 90 4a 00
         E 0 90 4e 00
         E 30 90 3d 64
         E 0 90 42 64
@@ -17528,7 +17548,11 @@
         E 0 90 5a 00
         E 0 90 63 00
         E 0 90 66 00
-        E 209 90 4a 00
+        <X 27 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 182 90 4a 00
         E 0 90 4e 00
         E 30 90 3d 64
         E 0 90 42 64
@@ -27526,7 +27550,11 @@
         E 0 90 5a 00
         E 0 90 63 00
         E 0 90 66 00
-        E 209 90 4a 00
+        <X 27 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 182 90 4a 00
         E 0 90 4e 00
         E 30 90 3d 64
         E 0 90 42 64
@@ -28064,7 +28092,11 @@
         E 0 90 5a 00
         E 0 90 64 00
         E 0 90 66 00
-        E 239 90 3e 64
+        <X 27 0 0 0 1 "[Band_PlayFacialAnim McklOurTimeIsNow_b1]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsT3VyVGltZUlzTm93Xw==
+          YjFd
+        >
+        E 212 90 3e 64
         E 0 90 42 64
         E 0 90 4b 64
         E 0 90 4e 64
@@ -30141,6 +30173,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 407
         VELLANE 132 100 0 0 1
+        CFGEDITVIEW 0 0.002211 11 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 4 1 1 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -41000,7 +41037,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 22 20 1870 739 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -42264,11 +42301,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 409
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 193660.333389 0.075798 11 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 74104.625669 0.075798 11 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 22 20 1870 739 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -42434,19 +42471,30 @@
           /wNDQU1FUkFT
         >
         E 0 90 1c 60
-        E 3840 80 1c 00
+        E 0 90 6e 60
+        E 20 80 1c 00 220
+        E 0 90 1c 60
+        E 5740 80 1c 00
         E 0 90 5a 60
-        E 11520 80 5a 00
+        <X 1680 0 0 0 1 "[zoom_out_quick_large 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
+        >
+        E 4080 80 5a 00
+        E 0 90 1f 60
+        <X 240 0 0 0 1 "[zoom_in_slow_large 35]"
+          /wFbem9vbV9pbl9zbG93X2xhcmdlIDM1XQ==
+        >
+        E 3600 80 1f 00
         E 0 90 21 60
         <X 3840 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 3840 80 21 00
-        E 0 90 1f 60
-        <X 120 0 0 0 1 "[zoom_in_slow_large 35]"
-          /wFbem9vbV9pbl9zbG93X2xhcmdlIDM1XQ==
+        E 0 90 1d 60
+        <X 120 0 0 0 1 "[zoom_in_slow_small 35]"
+          /wFbem9vbV9pbl9zbG93X3NtYWxsIDM1XQ==
         >
-        E 7560 80 1f 00
+        E 7560 80 1d 00
         E 0 90 17 60
         <X 1920 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
@@ -42467,34 +42515,35 @@
         E 0 90 0b 60
         E 2400 80 0b 00
         E 0 90 5f 60
-        <X 3360 0 0 0 1 "[zoom_in_slow_large 10]"
-          /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
-        >
-        E 3360 80 5f 00
+        E 6720 80 5f 00
         E 0 90 1e 60
         <X 240 0 0 0 1 "[zoom_out_slow_large 50]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSA1MF0=
         >
-        E 6000 80 1e 00
+        E 5520 80 1e 00
         E 0 90 19 60
-        <X 480 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        <X 480 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
         >
-        E 960 80 19 00
-        E 0 90 5b 60
-        E 2880 80 5b 00
+        E 1440 80 19 00
+        E 0 90 5d 60
+        E 2880 80 6e 00
+        E 0 80 5d 00
         E 0 90 5a 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
+        E 0 90 72 60
+        E 240 80 5a 00
+        E 0 90 5a 60
+        <X 240 0 0 0 1 "[zoom_in_quick_large 10]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
         >
-        E 4800 80 5a 00
-        E 0 90 09 60
-        E 2400 80 09 00
+        E 5280 80 5a 00
+        E 0 90 08 60
+        E 2400 80 08 00
         E 0 90 1a 60
-        <X 1440 0 0 0 1 "[zoom_out_quick_large 10]"
+        <X 960 0 0 0 1 "[zoom_out_quick_large 10]"
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
-        E 960 80 1a 00
+        E 1440 80 1a 00
         E 0 90 5b 60
         E 2880 80 5b 00
         E 0 90 21 60
@@ -42504,45 +42553,44 @@
         E 1680 80 21 00
         E 0 90 17 60
         E 1440 80 17 00
-        E 0 90 5a 60
-        E 3360 80 5a 00
+        E 0 90 3d 60
+        E 4320 80 3d 00
         E 0 90 5e 60
-        <X 1440 0 0 0 1 "[zoom_out_slow_large 10]"
+        <X 480 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 2400 80 5e 00
-        E 0 90 30 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
+        E 0 90 1d 60
+        <X 480 0 0 0 1 "[zoom_in_quick_large 10]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
         >
-        E 2880 80 30 00
+        E 4320 80 1d 00
         E 0 90 5d 60
-        <X 960 0 0 0 1 "[zoom_out_slow_large 10]"
-          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
-        >
-        E 2400 80 5d 00
-        E 0 90 5a 60
-        E 4320 80 5a 00
-        E 0 90 0e 60
         <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
-        E 3600 80 0e 00
+        E 2160 80 5d 00
+        E 0 90 5a 60
+        E 4320 80 5a 00
+        E 0 90 3d 60
+        E 2880 80 3d 00
         E 0 90 19 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        <X 1440 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
         >
-        E 1440 80 19 00
+        E 3360 80 19 00
         E 0 90 1a 60
-        <X 1200 0 0 0 1 "[zoom_out_slow_large 10]"
+        <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
-        E 2160 80 1a 00
+        E 1680 80 1a 00
         E 0 90 0d 60
         <X 120 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
-        E 1800 80 0d 00
+        E 1800 80 72 00
+        E 0 80 0d 00
+        E 0 90 6e 60
         E 0 90 14 60
         <X 120 0 0 0 1 "[zoom_out_quick_large 10]"
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
@@ -42551,12 +42599,17 @@
         E 0 90 09 60
         E 960 80 09 00
         E 0 90 2b 60
-        <X 120 0 0 0 1 "[zoom_in_slow_large 30]"
+        <X 960 0 0 0 1 "[zoom_out_quick_large 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
+        >
+        E 960 80 2b 00
+        E 0 90 1d 60
+        <X 240 0 0 0 1 "[zoom_in_slow_large 30]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDMwXQ==
         >
-        E 4200 80 2b 00
+        E 1680 80 1d 00
         E 0 90 0d 60
-        <X 480 0 0 0 1 "[zoom_out_quick_large 10]"
+        <X 960 0 0 0 1 "[zoom_out_quick_large 10]"
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
         E 960 80 0d 00
@@ -42565,10 +42618,10 @@
         E 0 90 12 60
         E 960 80 12 00
         E 0 90 1a 60
-        <X 1440 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        <X 960 0 0 0 1 "[zoom_out_quick_small 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
         >
-        E 960 80 1a 00
+        E 1440 80 1a 00
         E 0 90 3d 60
         <X 120 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
@@ -42583,28 +42636,40 @@
         <X 120 0 0 0 1 "[zoom_out_slow_large 60]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSA2MF0=
         >
-        E 7560 80 4b 00
+        E 3720 80 4b 00
+        E 0 90 0f 60
+        <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 3600 80 0f 00
         E 0 90 0a 60
         E 960 80 0a 00
         E 0 90 13 60
         E 960 80 13 00
         E 0 90 19 60
-        E 1440 80 19 00
+        E 960 80 19 00
         E 0 90 5a 60
         <X 240 0 0 0 1 "[zoom_in_quick_large 10]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
         >
-        E 5520 80 5a 00
+        E 1920 80 5a 00
+        E 0 90 24 60
+        <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 1440 80 24 00
+        E 0 90 5c 60
+        E 2880 80 5c 00
         E 0 90 1c 60
         <X 240 0 0 0 1 "[zoom_in_slow_large 30]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDMwXQ==
         >
-        E 3120 90 5a 60
+        E 2640 80 1c 00
+        E 0 90 5a 60
         <X 1920 0 0 0 1 "[zoom_in_slow_large 10]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
         >
-        E 960 80 1c 00
-        E 0 80 5a 00
+        E 960 80 5a 00
         E 0 90 14 60
         E 2880 80 14 00
         E 0 90 5b 60
@@ -42625,14 +42690,18 @@
         <X 480 0 0 0 1 "[zoom_in_slow_large 10]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
         >
-        E 1920 80 3d 00
+        E 1920 80 6e 00
+        E 0 80 3d 00
         E 0 90 4a 60
-        <X 240 0 0 0 1 "[zoom_out_slow_large 60]"
+        E 0 90 72 60
+        E 20 80 4a 00 220
+        E 0 90 4a 60
+        <X 220 0 0 0 1 "[zoom_out_slow_large 60]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSA2MF0=
         >
-        E 8400 80 4a 00
+        E 7440 80 4a 00
         E 0 90 5a 60
-        <X 1920 0 0 0 1 "[zoom_out_slow_large 10]"
+        <X 2880 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 2400 80 5a 00
@@ -42641,21 +42710,21 @@
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 1920 80 21 00
-        E 0 90 1f 60
-        <X 480 0 0 0 1 "[zoom_in_slow_large 30]"
-          /wFbem9vbV9pbl9zbG93X2xhcmdlIDMwXQ==
+        E 0 90 3f 60
+        <X 240 0 0 0 1 "[zoom_out_slow_large 30]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAzMF0=
         >
-        E 4320 80 1f 00
+        E 4560 80 3f 00
         E 0 90 5d 60
         <X 960 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 1920 80 5d 00
         E 0 90 19 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        <X 480 0 0 0 1 "[zoom_out_quick_large 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
-        E 2400 80 19 00
+        E 2880 80 19 00
         E 0 90 10 60
         <X 1440 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
@@ -42667,7 +42736,9 @@
         <X 120 0 0 0 1 "[zoom_in_slow_large 30]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDMwXQ==
         >
-        E 5160 80 2b 00
+        E 2760 80 2b 00
+        E 0 90 0d 60
+        E 2400 80 0d 00
         E 0 90 24 60
         <X 1440 0 0 0 1 "[zoom_in_slow_large 10]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
@@ -42678,33 +42749,35 @@
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
         E 2880 80 5f 00
-        E 0 90 0d 60
-        E 1440 80 0d 00
         E 0 90 0e 60
-        <X 480 0 0 0 1 "[zoom_out_slow_large 10]"
+        <X 960 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
-        E 960 80 0e 00
+        E 1680 80 0e 00
         E 0 90 19 60
+        <X 720 0 0 0 1 "[zoom_in_quick_large 10]"
+          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        >
+        E 480 80 72 00
+        E 0 80 19 00
+        E 0 90 6e 60
+        E 0 90 39 60
+        E 20 80 39 00 220
+        E 0 90 39 60
+        <X 220 0 0 0 1 "[zoom_out_slow_large 30]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAzMF0=
+        >
+        E 3600 80 39 00
+        E 0 90 0b 60
         <X 480 0 0 0 1 "[zoom_in_quick_large 10]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
         >
-        E 480 80 19 00
-        E 0 90 1e 60
-        <X 120 0 0 0 1 "[zoom_out_slow_large 30]"
-          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAzMF0=
-        >
-        E 3720 80 1e 00
-        E 0 90 0b 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
-        >
-        E 960 80 0b 00
+        E 1440 80 0b 00
         E 0 90 5a 60
-        <X 960 0 0 0 1 "[zoom_out_quick_large 10]"
-          /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
+        <X 480 0 0 0 1 "[zoom_out_quick_small 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
         >
-        E 960 80 5a 00
+        E 1440 80 5a 00
         E 0 90 44 60
         <X 120 0 0 0 1 "[zoom_out_slow_large 30]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAzMF0=
@@ -42715,38 +42788,42 @@
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 2640 80 5f 00
-        E 0 90 3a 60
+        E 0 90 1d 60
         <X 240 0 0 0 1 "[zoom_in_slow_large 30]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDMwXQ==
         >
-        E 4080 80 3a 00
-        E 0 90 5b 60
-        <X 480 0 0 0 1 "[zoom_out_quick_small 10]"
-          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
-        >
-        E 960 80 5b 00
+        E 3120 80 1d 00
+        E 0 90 17 60
+        E 1920 80 17 00
         E 0 90 5a 60
         <X 960 0 0 0 1 "[zoom_in_quick_small 10]"
           /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
         >
-        E 960 80 5a 00
+        E 1440 80 5a 00
         E 0 90 1a 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
+        <X 480 0 0 0 1 "[zoom_in_quick_large 10]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
         >
-        E 960 80 1a 00
-        E 0 90 14 60
-        E 1440 80 14 00
+        E 1440 80 1a 00
+        E 0 90 1e 60
+        E 960 80 1e 00
         E 0 90 5a 60
-        <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
-          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        <X 480 0 0 0 1 "[zoom_out_quick_large 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
-        E 4080 80 5a 00
+        E 4320 80 6e 00
+        E 0 80 5a 00
+        E 0 90 6e 60
         E 0 90 1f 60
-        E 2880 80 1f 00
+        E 20 80 1f 00 220
+        E 0 90 1f 60
+        <X 220 0 0 0 1 "[zoom_out_slow_large 20]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAyMF0=
+        >
+        E 2640 80 1f 00
         E 0 90 5a 60
-        <X 240 0 0 0 1 "[zoom_in_slow_large 10]"
-          /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
+        <X 240 0 0 0 1 "[zoom_in_slow_small 10]"
+          /wFbem9vbV9pbl9zbG93X3NtYWxsIDEwXQ==
         >
         E 2640 80 5a 00
         E 0 90 5b 60
@@ -42774,12 +42851,10 @@
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 2400 80 5b 00
-        E 0 90 5a 60
-        E 1920 80 5a 00
-        E 0 90 44 60
-        E 1920 80 44 00
         E 0 90 17 60
-        E 960 80 17 00
+        E 1920 80 17 00
+        E 0 90 44 60
+        E 2880 80 44 00
         E 0 90 5e 60
         <X 3840 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
@@ -42806,9 +42881,9 @@
         <X 240 0 0 0 1 "[zoom_out_quick_large 10]"
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
-        E 720 80 5a 00
+        E 2160 80 5a 00
         E 0 90 1e 60
-        <X 1920 0 0 0 1 "[zoom_in_quick_large 30]"
+        <X 480 0 0 0 1 "[zoom_in_quick_large 30]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAzMF0=
         >
         E 1920 80 1e 00
@@ -42819,73 +42894,81 @@
         E 1680 80 5b 00
         E 0 90 5a 60
         E 1920 80 5a 00
-        E 0 90 4a 60
-        <X 1920 0 0 0 1 "[zoom_in_quick_large 30]"
+        E 0 90 2b 60
+        <X 240 0 0 0 1 "[zoom_in_quick_large 30]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAzMF0=
         >
-        E 1920 80 4a 00
+        E 1680 80 2b 00
         E 0 90 44 60
         E 1920 80 44 00
+        E 0 90 19 60
+        E 1920 80 19 00
         E 0 90 2d 60
-        E 1920 80 2d 00
+        E 1920 80 6e 00
+        E 0 80 2d 00
+        E 0 90 7e 60
         E 0 90 1f 60
-        <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
+        E 20 80 1f 00 220
+        E 0 90 1f 60
+        <X 220 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 3600 80 1f 00
-        E 0 90 2b 60
+        E 0 90 1c 60
         <X 240 0 0 0 1 "[zoom_in_slow_large 30]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDMwXQ==
         >
-        E 2640 80 2b 00
+        E 2640 80 1c 00
         E 0 90 5b 60
         <X 960 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 1920 80 5b 00
         E 0 90 5a 60
-        E 3840 80 5a 00
-        E 0 90 23 60
-        <X 960 0 0 0 1 "[zoom_out_quick_large 10]"
-          /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
-        >
-        E 960 80 23 00
+        E 3360 80 5a 00
         E 0 90 40 60
-        E 5280 80 40 00
-        E 0 90 5a 60
-        <X 1440 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        E 2400 80 7e 00
+        E 0 80 40 00
+        E 0 90 6e 60
+        E 0 90 4a 60
+        E 20 80 4a 00 220
+        E 0 90 4a 60
+        <X 220 0 0 0 1 "[zoom_out_slow_large 30]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAzMF0=
         >
-        E 960 80 5a 00
-        E 0 90 1c 60
+        E 5040 80 4a 00
+        E 0 90 5a 60
+        <X 960 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 1440 80 5a 00
+        E 0 90 1d 60
         <X 240 0 0 0 1 "[zoom_out_slow_large 30]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAzMF0=
         >
-        E 5520 80 1c 00
+        E 4560 80 1d 00
         E 0 90 3d 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
-        >
-        E 960 80 3d 00
+        E 2880 80 3d 00
         E 0 90 5f 60
         E 5280 80 5f 00
         E 0 90 0e 60
-        <X 1440 0 0 0 1 "[zoom_out_quick_large 10]"
+        <X 960 0 0 0 1 "[zoom_out_quick_large 10]"
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
-        E 960 80 0e 00
+        E 1440 80 0e 00
         E 0 90 3c 60
-        <X 1920 0 0 0 1 "[zoom_in_slow_large 10]"
-          /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
-        >
-        E 3360 80 3c 00
+        E 5280 80 3c 00
         E 0 90 5a 60
-        <X 1440 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        <X 960 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
         >
-        E 960 80 5a 00
+        E 1440 80 6e 00
+        E 0 80 5a 00
         E 0 90 19 60
-        <X 240 0 0 0 1 "[zoom_out_slow_large 10]"
+        E 0 90 7e 60
+        E 20 80 19 00 220
+        E 0 90 19 60
+        <X 220 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 1680 80 19 00
@@ -42893,17 +42976,21 @@
         <X 240 0 0 0 1 "[zoom_in_slow_large 10]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
         >
-        E 1680 80 23 00
-        E 0 90 5e 60
-        <X 1920 0 0 0 1 "[zoom_out_slow_large 10]"
+        E 1680 80 7e 00
+        E 0 80 23 00
+        E 0 90 6e 60
+        E 0 90 45 60
+        E 20 80 45 00
+        E 0 90 45 60
+        <X 220 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
-        E 2880 80 5e 00
+        E 4080 80 45 00
         E 0 90 5d 60
-        <X 960 0 0 0 1 "[zoom_in_slow_large 10]"
+        <X 240 0 0 0 1 "[zoom_in_slow_large 10]"
           /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
         >
-        E 1920 80 5d 00
+        E 3120 80 5d 00
         E 0 90 1d 60
         E 2880 80 1d 00
         E 0 90 5f 60
@@ -42915,12 +43002,12 @@
         <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
           /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
         >
-        E 960 80 17 00
+        E 480 80 17 00
         E 0 90 5a 60
         <X 240 0 0 0 1 "[zoom_out_quick_large 10]"
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
-        E 1680 80 5a 00
+        E 2160 80 5a 00
         E 0 90 24 60
         E 2400 80 24 00
         E 0 90 5a 60
@@ -42936,31 +43023,33 @@
         >
         E 2640 80 3d 00
         E 0 90 1a 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        <X 480 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
         >
-        E 1920 80 1a 00
+        E 2400 80 1a 00
         E 0 90 13 60
         <X 480 0 0 0 1 "[zoom_out_slow_large 10]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
         >
         E 1440 80 13 00
         E 0 90 0f 60
-        <X 960 0 0 0 1 "[zoom_in_quick_large 10]"
-          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        <X 480 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
         >
-        E 960 80 0f 00
-        E 0 90 23 60
-        <X 480 0 0 0 1 "[zoom_out_quick_large 10]"
+        <X 1920 0 0 0 1 "[zoom_out_quick_large 10]"
           /wFbem9vbV9vdXRfcXVpY2tfbGFyZ2UgMTBd
         >
-        E 480 80 23 00
+        E 480 80 0f 00
         E 0 90 5d 60
         E 960 80 5d 00
-        E 0 90 12 60
-        E 960 80 12 00
+        E 0 90 17 60
+        E 960 80 6e 00
+        E 0 80 17 00
+        E 0 90 78 60
         E 0 90 5a 60
-        <X 1440 0 0 0 1 "[zoom_out_slow_large 30]"
+        E 240 80 5a 00
+        E 0 90 5a 60
+        <X 1200 0 0 0 1 "[zoom_out_slow_large 30]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAzMF0=
         >
         E 4800 80 5a 00
@@ -42970,7 +43059,8 @@
         <X 240 0 0 0 1 "[zoom_out_slow_large 100]"
           /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMDBd
         >
-        E 8880 80 1c 00
+        E 8880 80 78 00
+        E 0 80 1c 00
         E 0 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
@@ -42978,11 +43068,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 446
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 0 0.041722 32 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 0 0.036627 6 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.125 28 29 1387 745 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -43582,11 +43672,11 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
         E 30 80 25 00
-        E 0 80 4c 00
+        E 0 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -43599,10 +43689,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 210 80 2b 00
         E 0 90 2a 60
@@ -43643,10 +43733,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -43659,10 +43749,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 210 80 2b 00
         E 0 90 2a 60
@@ -43703,10 +43793,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -43719,10 +43809,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 210 80 2b 00
         E 0 90 2a 60
@@ -43763,10 +43853,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -43780,11 +43870,11 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 360 80 25 00
         E 1650 80 2e 00
         E 0 90 28 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 52 60
         E 0 90 23 60
         E 0 90 22 60
@@ -44148,11 +44238,11 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
         E 30 80 25 00
-        E 0 80 4c 00
+        E 0 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -44165,10 +44255,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 210 80 2b 00
         E 0 90 2a 60
@@ -44209,10 +44299,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -44225,10 +44315,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 210 80 2b 00
         E 0 90 2a 60
@@ -44269,10 +44359,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -44285,10 +44375,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 210 80 2b 00
         E 0 90 2a 60
@@ -44329,10 +44419,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -44346,11 +44436,12 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 360 80 25 00
         E 1650 80 2e 00
         E 0 90 28 60
-        E 30 80 4c 00
+        E 30 80 4a 00
+        E 0 90 5f 60
         E 0 90 52 60
         E 0 90 23 60
         E 0 90 22 60
@@ -44602,17 +44693,19 @@
         E 0 90 3a 60
         E 80 80 3a 00
         E 0 90 3a 60
-        E 160 80 3a 00
+        E 160 80 5f 00
+        E 0 80 3a 00
         E 0 90 52 60
         E 0 90 23 60
+        E 0 90 5e 60
         E 90 80 28 00
         E 0 90 35 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 49 60
         E 360 80 23 00
         E 450 80 35 00
         E 0 90 28 60
-        E 30 80 4c 00
+        E 30 80 49 00
         E 0 90 51 60
         E 60 80 51 00
         E 0 90 3a 60
@@ -44650,11 +44743,11 @@
         E 90 80 28 00
         E 0 90 35 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 49 60
         E 360 80 23 00
         E 450 80 35 00
         E 0 90 28 60
-        E 30 80 4c 00
+        E 30 80 49 00
         E 0 90 51 60
         E 60 80 51 00
         E 0 90 3a 60
@@ -44692,11 +44785,11 @@
         E 90 80 28 00
         E 0 90 35 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 49 60
         E 360 80 23 00
         E 330 80 35 00
         E 0 90 28 60
-        E 30 80 4c 00
+        E 30 80 49 00
         E 0 90 51 60
         E 30 80 51 00
         E 0 90 3a 60
@@ -44774,11 +44867,11 @@
         E 90 80 28 00
         E 0 90 35 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 49 60
         E 360 80 23 00
         E 450 80 35 00
         E 0 90 28 60
-        E 30 80 4c 00
+        E 30 80 49 00
         E 0 90 51 60
         E 60 80 51 00
         E 0 90 3a 60
@@ -44819,30 +44912,30 @@
         E 90 80 28 00
         E 0 90 35 60
         E 30 80 52 00
-        E 0 90 49 60
+        E 0 90 4f 60
         E 840 80 23 00
         E 0 80 22 00
         E 0 80 21 00
         E 0 80 20 00
         E 2370 80 35 00
         E 0 90 28 60
-        E 30 80 49 00
+        E 30 80 4f 00
         E 0 90 52 60
         E 50 80 28 00
         E 0 90 2b 60
         E 30 80 52 00
-        E 0 90 49 60
+        E 0 90 4f 60
         E 130 80 2b 00
         E 0 90 28 60
-        E 30 80 49 00
+        E 30 80 4f 00
         E 0 90 52 60
         E 50 80 28 00
         E 0 90 2b 60
         E 30 80 52 00
-        E 0 90 49 60
+        E 0 90 4f 60
         E 130 80 2b 00
         E 0 90 28 60
-        E 30 80 49 00
+        E 30 80 4f 00
         E 0 90 52 60
         E 0 90 23 60
         E 0 90 22 60
@@ -44851,14 +44944,14 @@
         E 90 80 28 00
         E 0 90 35 60
         E 30 80 52 00
-        E 0 90 49 60
+        E 0 90 4f 60
         E 840 80 23 00
         E 0 80 22 00
         E 0 80 21 00
         E 0 80 20 00
         E 690 80 35 00
         E 0 90 28 60
-        E 30 80 49 00
+        E 30 80 4f 00
         E 0 90 51 60
         E 80 80 51 00
         E 0 90 3a 60
@@ -44998,26 +45091,99 @@
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
-        E 330 80 2b 00
-        E 0 90 31 60
-        E 30 80 3a 00
-        E 0 90 53 60
-        E 0 90 5b 60
-        E 2010 80 31 00
+        E 450 80 2b 00
         E 0 90 28 60
-        E 30 80 53 00
-        E 0 80 5b 00
+        E 30 80 3a 00
+        E 0 90 51 60
+        E 60 80 51 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 60 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
+        E 0 90 3a 60
+        E 40 80 3a 00
         E 0 90 52 60
-        E 0 90 5a 60
         E 0 90 25 60
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
         E 30 80 25 00
-        E 0 80 4c 00
+        E 0 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -45030,10 +45196,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 240 80 3a 00
         E 0 90 3a 60
@@ -45072,10 +45238,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 2b 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 3a 60
         E 480 80 3a 00
         E 0 90 3a 60
@@ -45088,10 +45254,10 @@
         E 90 80 28 00
         E 0 90 2e 60
         E 30 80 52 00
-        E 0 90 4c 60
+        E 0 90 4a 60
         E 330 80 2e 00
         E 0 90 28 60
-        E 30 80 4c 00
+        E 30 80 4a 00
         E 0 90 52 60
         E 50 80 28 00
         E 0 90 2b 60
@@ -45263,18 +45429,18 @@
         E 0 90 28 60
         E 30 80 3a 00
         E 0 90 52 60
-        e 0 90 23 60
-        e 0 90 22 60
-        e 0 90 21 60
-        e 0 90 20 60
+        E 0 90 23 60
+        E 0 90 22 60
+        E 0 90 21 60
+        E 0 90 20 60
         E 90 80 28 00
         E 0 90 35 60
         E 30 80 52 00
         E 0 90 49 60
-        e 840 80 23 00
-        e 0 80 22 00
-        e 0 80 21 00
-        e 0 80 20 00
+        E 840 80 23 00
+        E 0 80 22 00
+        E 0 80 21 00
+        E 0 80 20 00
         E 7410 80 35 00
         E 0 90 28 60
         E 30 80 49 00
@@ -45283,7 +45449,7 @@
         E 0 90 35 60
         E 30 80 52 00
         E 0 90 53 60
-        E 360 80 5a 00
+        E 360 80 5e 00
         E 0 80 35 00
         E 0 80 53 00
         E 0 b0 7b 00
@@ -45293,11 +45459,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 396
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 197550.779545 0.088627 64 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 150242.771184 0.100954 30 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 22 20 1870 739 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -45433,7 +45599,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 22 20 1870 739 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 20 26 1379 742 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >

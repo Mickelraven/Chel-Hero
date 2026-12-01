@@ -55,13 +55,13 @@ car_male_anim_struct = {
 	}
 }
 
-gsbintro = {
+gsb_notempo_uj_01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'guitarist_start'
-			anim = GSB_G_NoTempo_UJ_01
+			anim = gsb_notempo_uj_01_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -72,7 +72,7 @@ gsbintro = {
 		{
 			name = bassist
 			startnode = 'bassist_start'
-			anim = GSB_B_NoTempo_UJ_01
+			anim = gsb_notempo_uj_01_b
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -83,7 +83,7 @@ gsbintro = {
 		{
 			name = vocalist
 			startnode = 'vocalist_start'
-			anim = GSB_S_NoTempo_UJ_01
+			anim = gsb_notempo_uj_01_s
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -98,13 +98,13 @@ gsbintro = {
 	]
 }
 
-gsbintroa = {
+gsb_jump01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'vocalist_start'
-			anim = GSB_G_Jump01
+			anim = gsb_jump01_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -115,7 +115,7 @@ gsbintroa = {
 		{
 			name = bassist
 			startnode = 'vocalist_start'
-			anim = GSB_B_Jump01
+			anim = gsb_jump01_b
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -126,7 +126,7 @@ gsbintroa = {
 		{
 			name = vocalist
 			startnode = 'vocalist_start'
-			anim = GSB_S_Jump01
+			anim = gsb_jump01_s
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -139,20 +139,19 @@ gsbintroa = {
 		{
 			slot = 0
 			name = 'TRG_Geo_Camera_Performance_SING01'
-			anim = GSB_Jump01_c01
+			anim = gsb_jump01_c01
 		}
 		{
 			slot = 1
 			name = 'TRG_Geo_Camera_Performance_SING01'
-			anim = GSB_Jump01_c02
+			anim = gsb_jump01_c02
 		}
 	]
 	commands = [
 	]
 }
 
-
-bintroa = {
+b_leandown01 = {
 	allow_mocap_cams = true
 	characters = [	
 		{
@@ -178,13 +177,13 @@ bintroa = {
 	]
 }
 
-gbverse1a = {
+gb_back2back01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'bassist_start'
-			anim = GB_Back2Back01_G
+			anim = gb_back2back01_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -195,7 +194,7 @@ gbverse1a = {
 		{
 			name = bassist
 			startnode = 'bassist_start'
-			anim = GB_Back2Back01_B
+			anim = gb_back2back01_b
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -208,19 +207,19 @@ gbverse1a = {
 		{
 			slot = 3
 			name = 'TRG_Geo_Camera_Performance_BASS01'
-			anim = GB_Back2Back01_c01
+			anim = gb_back2back01_c01
 		}
 		{
 			slot = 4
 			name = 'TRG_Geo_Camera_Performance_BASS01'
-			anim = GB_Back2Back01_c02
+			anim = gb_back2back01_c02
 		}
 	]
 	commands = [
 	]
 }
 
-sverse1b = {
+s_intense_10 = {
 	allow_mocap_cams = true
 	characters = [
 		{
@@ -247,7 +246,7 @@ sverse1b = {
 			anim = s_intense_10_c02
 		}
 		{
-			slot = 1
+			slot = 2
 			name = 'TRG_Geo_Camera_Performance_SING01'
 			anim = s_intense_10_c03
 		}
@@ -256,13 +255,45 @@ sverse1b = {
 	]
 }
 
-sverse1c = {
+g_solo25_s0n1 = {
+	allow_mocap_cams = true
+    characters = [
+        {
+            name = guitarist
+            startnode = "guitarist_start"
+            anim = g_solo25_s0n1
+            startframe = 0
+            endframe = 480
+            timefactor = 1
+            ik_targetl = guitar
+            ik_targetr = slave
+            strum = true
+            fret = true
+            chord = true
+        }
+    ]
+    cameras = [
+        {
+            slot = 3
+            name = "TRG_Geo_Camera_Performance_GUIT01"
+            anim = g_solo25_s0n1_c01
+        }
+        {
+            slot = 4
+            name = "TRG_Geo_Camera_Performance_GUIT01"
+            anim = g_solo25_s0n1_c02
+        }
+    ]
+    commands = [Empty]
+}
+
+s_yougivelove2_07 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = vocalist
 			startnode = 'vocalist_start'
-			anim = S_YouGiveLove2_07
+			anim = s_yougivelove2_07
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -275,25 +306,25 @@ sverse1c = {
 		{
 			slot = 0
 			name = 'TRG_Geo_Camera_Performance_SING01'
-			anim = S_YouGiveLove2_07_c01
+			anim = s_yougivelove2_07_c01
 		}
 		{
 			slot = 1
 			name = 'TRG_Geo_Camera_Performance_SING01'
-			anim = S_YouGiveLove2_07_c02
+			anim = s_yougivelove2_07_c02
 		}
 	]
 	commands = [
 	]
 }
 
-sverse1d = {
+s_yougivelove2_08 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = vocalist
 			startnode = 'vocalist_start'
-			anim = S_YouGiveLove2_08
+			anim = s_yougivelove2_08
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -306,19 +337,19 @@ sverse1d = {
 		{
 			slot = 0
 			name = 'TRG_Geo_Camera_Performance_SING01'
-			anim = S_YouGiveLove2_08_c01
+			anim = s_yougivelove2_08_c01
 		}
 		{
 			slot = 1
 			name = 'TRG_Geo_Camera_Performance_SING01'
-			anim = S_YouGiveLove2_08_c02
+			anim = s_yougivelove2_08_c02
 		}
 	]
 	commands = [
 	]
 }
 
-sverse1e = {
+s_strainednote02 = {
 	allow_mocap_cams = true
 	characters = [
 		{
@@ -349,13 +380,53 @@ sverse1e = {
 	]
 }
 
-gschorus1a = {
+gb_start01 = {
+	allow_mocap_cams = true
+    characters = [
+        {
+            name = bassist
+            startnode = "vocalist_start"
+            anim = gsb_start01_b
+            startframe = 0
+            endframe = 199
+            timefactor = 1
+            ik_targetl = guitar
+            ik_targetr = guitar
+            strum = true
+            fret = true
+            chord = true
+        }
+        {
+            name = guitarist
+            startnode = "vocalist_start"
+            anim = gsb_start01_g
+            startframe = 0
+            endframe = 199
+            timefactor = 1
+            ik_targetl = guitar
+            ik_targetr = guitar
+            strum = true
+            fret = true
+            chord = true
+        }
+    ]
+    cameras = [
+        {
+            slot = 2
+            name = "TRG_Geo_Camera_Performance_SING01"
+            anim = gsb_start01_c01
+        }
+    ]
+    commands = [Empty]
+}
+
+gs_pan_g2s01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'vocalist_start'
-			anim = gs_G_pan_g2s01
+			anim = gs_pan_g2s01_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -366,7 +437,7 @@ gschorus1a = {
 		{
 			name = vocalist
 			startnode = 'vocalist_start'
-			anim = gs_s_pan_g2s01
+			anim = gs_pan_g2s01_s
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -391,15 +462,13 @@ gschorus1a = {
 	]
 }
 
-
-
-bchorus1a = {
+b_jam2crowd01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = bassist
 			startnode = 'bassist_start'
-			anim = B_Jam2Crowd01
+			anim = b_jam2crowd01
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -412,27 +481,19 @@ bchorus1a = {
 		{
 			slot = 5
 			name = 'TRG_Geo_Camera_Performance_BASS01'
-			anim = B_Jam2Crowd01_c01
+			anim = b_jam2crowd01_c01
 		}
 		{
 			slot = 6
 			name = 'TRG_Geo_Camera_Performance_BASS01'
-			anim = B_Jam2Crowd01_c02
+			anim = b_jam2crowd01_c02
 		}
 	]
 	commands = [
 	]
 }
 
-
-
-
-
-
-
-
-
-gverse2a = {
+g_lookheadbob = {
 	allow_mocap_cams = true
 	characters = [	
 		{
@@ -458,13 +519,13 @@ gverse2a = {
 	]
 }
 
-bverse2a = {
+b_quickkick01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = bassist
 			startnode = 'bassist_start'
-			anim = B_QuickKick01
+			anim = b_quickkick01
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -477,18 +538,18 @@ bverse2a = {
 		{
 			slot = 5
 			name = 'TRG_Geo_Camera_Performance_BASS01'
-			anim = B_QuickKick01_c01
+			anim = b_quickkick01_c01
 		}
 	]
 }
 
-bchorus2a = {
+b_jamside2side01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = bassist
 			startnode = 'bassist_start'
-			anim = B_JamSide2Side01
+			anim = b_jamside2side01
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -501,22 +562,18 @@ bchorus2a = {
 		{
 			slot = 5
 			name = 'TRG_Geo_Camera_Performance_BASS01'
-			anim = B_JamSide2Side01_c01
+			anim = b_jamside2side01_c01
 		}
 	]
 }
 
-
-
-
-
-schorus2a = {
+s_whipit_02 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = vocalist
 			startnode = "vocalist_start"
-			anim = S_WhipIt_02
+			anim = s_whipit_02
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -529,23 +586,23 @@ schorus2a = {
 		{
 			slot = 0
 			name = "TRG_Geo_Camera_Performance_SING01"
-			anim = S_WhipIt_02_c01
+			anim = s_whipit_02_c01
 		}
 		{
 			slot = 1
 			name = "TRG_Geo_Camera_Performance_SING01"
-			anim = S_WhipIt_02_c02
+			anim = s_whipit_02_c02
 		}
 	]
 }
 
-gssoloa = {
+gs_jessies_singcopyguit01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'guitarist_start'
-			anim = GS_Jessies_SingCopyGuit01_G
+			anim = gs_jessies_singcopyguit01_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -556,7 +613,7 @@ gssoloa = {
 		{
 			name = vocalist
 			startnode = 'guitarist_start'
-			anim = GS_Jessies_SingCopyGuit01_S
+			anim = gs_jessies_singcopyguit01_s
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -569,25 +626,25 @@ gssoloa = {
 		{
 			slot = 0
 			name = 'TRG_Geo_Camera_Performance_GUIT01'
-			anim = GS_Jessies_SingCopyGuit01_c01
+			anim = gs_jessies_singcopyguit01_c01
 		}
 		{
 			slot = 1
 			name = 'TRG_Geo_Camera_Performance_GUIT01'
-			anim = GS_Jessies_SingCopyGuit01_c02
+			anim = gs_jessies_singcopyguit01_c02
 		}
 	]	
 	commands = [
 	]
 }
 
-gsoloa = {
+g_pluginbaby_04 = {
 	allow_mocap_cams = true
 	characters = [	
 		{
 			name = guitarist
 			startnode = 'guitarist_start'
-			anim = fixed_pluginbaby4
+			anim = g_pluginbaby_04
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -600,25 +657,25 @@ gsoloa = {
 		{
 			slot = 3
 			name = 'TRG_Geo_Camera_Performance_GUIT01'
-			anim = S_PlugInBaby_c01_04
+			anim = g_pluginbaby_04_c01
 		}
 		{
 			slot = 4
 			name = 'TRG_Geo_Camera_Performance_GUIT01'
-			anim = S_PlugInBaby_c01_04
+			anim = g_pluginbaby_04_c01
 		}
 	]
 	commands = [
 	]
 }
 
-gsbsoloa = {
+gsb_sing_hop02 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'vocalist_start'
-			anim = gsb_g_sing_hop02
+			anim = gsb_sing_hop02_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -629,7 +686,7 @@ gsbsoloa = {
 		{
 			name = vocalist
 			startnode = 'vocalist_start'
-			anim = gsb_s_sing_hop02
+			anim = gsb_sing_hop02_s
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -640,7 +697,7 @@ gsbsoloa = {
 		{
 			name = bassist
 			startnode = 'vocalist_start'
-			anim = gsb_b_sing_hop02
+			anim = gsb_sing_hop02_b
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -665,36 +722,35 @@ gsbsoloa = {
 	]
 }
 
-
-gsbinterlude = {
+gsb_finish01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = vocalist
 			startnode = "vocalist_start"
-			anim = gsb_s_finish01
+			anim = gsb_finish01_s
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
 			strum = false
 			fret = false
 			chord = false
-		},
+		}
 		{
 			name = guitarist
 			startnode = "vocalist_start"
-			anim = gsb_g_finish01
+			anim = gsb_finish01_g
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
 			strum = true
 			fret = true
 			chord = true
-		},
+		}
 		{
 			name = bassist
 			startnode = "vocalist_start"
-			anim = gsb_b_finish01
+			anim = gsb_finish01_b
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -708,7 +764,7 @@ gsbinterlude = {
 			slot = 0
 			name = "TRG_Geo_Camera_Performance_SING01"
 			anim = gsb_finish01_c01
-		},
+		}
 		{
 			slot = 1
 			name = "TRG_Geo_Camera_Performance_SING01"
@@ -719,13 +775,13 @@ gsbinterlude = {
 	]
 }
 
-gsbchorus3a = {
+gsb_clapjump01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'vocalist_start'
-			anim = gsb_g_clapjump01
+			anim = gsb_clapjump01_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -736,7 +792,7 @@ gsbchorus3a = {
 		{
 			name = bassist
 			startnode = 'vocalist_start'
-			anim = gsb_b_clapjump01
+			anim = gsb_clapjump01_b
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -747,7 +803,7 @@ gsbchorus3a = {
 		{
 			name = vocalist
 			startnode = 'vocalist_start'
-			anim = gsb_s_clapjump01
+			anim = gsb_clapjump01_s
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -772,9 +828,7 @@ gsbchorus3a = {
 	]
 }
 
-
-
-bverse3a = {
+b_look02 = {
 	allow_mocap_cams = true
 	characters = [
 		{
@@ -800,8 +854,7 @@ bverse3a = {
 	]
 }
 
-
-sverse3a = {
+s_areyou_standcircle01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
@@ -825,7 +878,7 @@ sverse3a = {
 	]
 }
 
-sverse3c = {
+s_singcampush = {
 	allow_mocap_cams = true
 	characters = [
 		{
@@ -849,7 +902,7 @@ sverse3c = {
 	]
 }
 
-sverse3b = {
+s_pointsinging02 = {
 	allow_mocap_cams = true
 	characters = [
 		{
@@ -878,13 +931,13 @@ sverse3b = {
 	]
 }
 
-bverse3b = {
+b_jamhard01 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = bassist
 			startnode = 'bassist_start'
-			anim = B_JamHard01
+			anim = b_jamhard01
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
@@ -897,20 +950,20 @@ bverse3b = {
 		{
 			slot = 5
 			name = 'TRG_Geo_Camera_Performance_BASS01'
-			anim = B_JamHard01_c01
+			anim = b_jamhard01_c01
 		}
 	]
 	commands = [
 	]
 }
 
-gverse3a = {
+g_metalsolo17_s1n1 = {
 	allow_mocap_cams = true
 	characters = [	
 		{
 			name = guitarist
 			startnode = 'guitarist_start'
-			anim = G_MetalSolo17_S1N1
+			anim = g_metalsolo17_s1n1
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -923,25 +976,25 @@ gverse3a = {
 		{
 			slot = 3
 			name = "TRG_Geo_Camera_Performance_GUIT01"
-			anim = G_MetalSolo17_S1N1_c01
+			anim = g_metalsolo17_s1n1_c01
 		}
 		{
 			slot = 4
 			name = "TRG_Geo_Camera_Performance_GUIT01"
-			anim = G_MetalSolo17_S1N1_c02
+			anim = g_metalsolo17_s1n1_c02
 		}
 	]
 	commands = [
 	]
 }
 
-soutroa = {
+axel_intro_01_03 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = vocalist
 			startnode = "vocalist_start"
-			anim = Axel_Intro_01_03
+			anim = axel_intro_01_03
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -954,18 +1007,18 @@ soutroa = {
 		{
 			slot = 0
 			name = "TRG_Geo_Camera_Performance_SING01"
-			anim = Axel_Intro_01_03_c01
+			anim = axel_intro_01_03_c01
 		}
 	]
 }
 
-soutrob = {
+axel_intro_01_04 = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = vocalist
 			startnode = "vocalist_start"
-			anim = Axel_Intro_01_04
+			anim = axel_intro_01_04
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -978,18 +1031,18 @@ soutrob = {
 		{
 			slot = 0
 			name = "TRG_Geo_Camera_Performance_SING01"
-			anim = Axel_Intro_01_04_c01
+			anim = axel_intro_01_04_c01
 		}
 	]
 }
 
-soutrobb = {
+axel_intro_01_04_b = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = vocalist
 			startnode = "vocalist_start"
-			anim = Axel_Intro_01_04
+			anim = axel_intro_01_04
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -1002,18 +1055,18 @@ soutrobb = {
 		{
 			slot = 0
 			name = "TRG_Geo_Camera_Performance_SING01"
-			anim = Axel_Intro_01_04_c01
+			anim = axel_intro_01_04_c01
 		}
 	]
 }
 
-gverse3b = {
+g_solo03 = {
 	allow_mocap_cams = true
 	characters = [	
 		{
 			name = guitarist
 			startnode = 'guitarist_start'
-			anim = G_Solo03
+			anim = g_solo03
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -1026,20 +1079,20 @@ gverse3b = {
 		{
 			slot = 3
 			name = "TRG_Geo_Camera_Performance_GUIT01"
-			anim = G_Solo03_C01
+			anim = g_solo03_c01
 		}
 	]
 	commands = [
 	]
 }
 
-goutroa = {
+g_pluginbaby_04_b = {
 	allow_mocap_cams = true
 	characters = [	
 		{
 			name = guitarist
 			startnode = 'guitarist_start'
-			anim = fixed_pluginbaby4
+			anim = g_pluginbaby_04
 			timefactor = 1
 			ik_targetl = slave
 			ik_targetr = slave
@@ -1052,25 +1105,25 @@ goutroa = {
 		{
 			slot = 8
 			name = 'TRG_Geo_Camera_Performance_GUIT01'
-			anim = S_PlugInBaby_c01_04
+			anim = g_pluginbaby_04_c01
 		}
 		{
 			slot = 9
 			name = 'TRG_Geo_Camera_Performance_GUIT01'
-			anim = S_PlugInBaby_c01_04
+			anim = g_pluginbaby_04_c02
 		}
 	]
 	commands = [
 	]
 }
 
-bnotempo = {
+gsb_notempo_uj_01_gb = {
 	allow_mocap_cams = true
 	characters = [
 		{
 			name = guitarist
 			startnode = 'guitarist_start'
-			anim = GSB_G_NoTempo_UJ_01
+			anim = gsb_notempo_uj_01_g
 			timefactor = 1
 			ik_targetl = guitar
 			ik_targetr = guitar
@@ -1081,7 +1134,7 @@ bnotempo = {
 		{
 			name = bassist
 			startnode = 'bassist_start'
-			anim = GSB_B_NoTempo_UJ_01
+			anim = gsb_notempo_uj_01_b
 			timefactor = 1
 			ik_targetl = bass
 			ik_targetr = bass
