@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1754838398
+<REAPER_PROJECT 0.1 "7.35/win64" 1796223683
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -14,13 +14,13 @@
   PROJOFFS 0 0 0
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
-  TIMEMODE 1 9 -1 60 0 0 -1
+  TIMEMODE 1 5 3 30 0 0 8
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
   CURSOR 0
   ZOOM 100 0 0
-  VZOOMEX 6 0
+  VZOOMEX 6 120
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
@@ -204,7 +204,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.25 26 2 1874 750 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -5119,7 +5119,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 2 1874 750 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -9546,7 +9546,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 2 1874 750 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -9564,7 +9564,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -9662,7 +9662,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 0
+      SEL 1
       IGUID {95F16CA9-EE37-4152-A3F2-7877F181EAC3}
       IID 4
       NAME "PART DRUMS - ms.mid"
@@ -9721,12 +9721,12 @@
         E 0 81 54 64
         E 0 81 48 64
         E 0 81 60 64
-        E 239 91 1a 64
-        E 0 91 55 64
-        E 0 91 49 64
-        E 0 91 3d 64
-        E 0 91 61 64
-        E 1 81 1a 64
+        E 239 91 1b 7f
+        E 0 91 55 7f
+        E 0 91 49 7f
+        E 0 91 3d 7f
+        E 0 91 61 7f
+        E 1 81 1b 64
         E 0 81 55 64
         E 0 81 49 64
         E 0 81 3d 64
@@ -9747,12 +9747,12 @@
         E 1 81 18 64
         E 0 81 54 64
         E 0 81 60 64
-        E 239 91 1a 64
-        E 0 91 55 64
-        E 0 91 49 64
-        E 0 91 3d 64
-        E 0 91 61 64
-        E 1 81 1a 64
+        E 239 91 1b 7f
+        E 0 91 55 7f
+        E 0 91 49 7f
+        E 0 91 3d 7f
+        E 0 91 61 7f
+        E 1 81 1b 64
         E 0 81 55 64
         E 0 81 49 64
         E 0 81 3d 64
@@ -9783,12 +9783,12 @@
         E 0 81 54 64
         E 0 81 48 64
         E 0 81 60 64
-        E 239 91 1a 64
-        E 0 91 55 64
-        E 0 91 49 64
-        E 0 91 3d 64
-        E 0 91 61 64
-        E 1 81 1a 64
+        E 239 91 1b 7f
+        E 0 91 55 7f
+        E 0 91 49 7f
+        E 0 91 3d 7f
+        E 0 91 61 7f
+        E 1 81 1b 64
         E 0 81 55 64
         E 0 81 49 64
         E 0 81 3d 64
@@ -17170,11 +17170,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 5
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW -281.916183 0.009171 72 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 3885.581916 0.095601 74 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 2 1874 750 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -17237,8 +17237,8 @@
         E 117 80 68 00
         E 0 80 69 00
         E 600 90 69 64
-        <X 240 0 0 0 5 Well#
-          /wVXZWxsIw==
+        <X 240 0 0 0 5 Well,#
+          /wVXZWxsLCM=
         >
         E 0 90 34 64
         E 90 90 34 00
@@ -17330,13 +17330,13 @@
         >
         E 0 90 40 64
         E 60 90 40 00
-        <X 90 0 0 0 5 mo-
-          /wVtby0=
+        <X 90 0 0 0 5 mod-
+          /wVtb2Qt
         >
         E 0 90 40 64
         E 180 90 40 00
-        <X 30 0 0 0 5 dern
-          /wVkZXJu
+        <X 30 0 0 0 5 ern
+          /wVlcm4=
         >
         E 0 90 42 64
         E 120 90 42 00
@@ -18042,13 +18042,13 @@
         >
         E 0 90 40 64
         E 60 90 40 00
-        <X 60 0 0 0 5 mo-
-          /wVtby0=
+        <X 60 0 0 0 5 mod-
+          /wVtb2Qt
         >
         E 0 90 40 64
         E 180 90 40 00
-        <X 30 0 0 0 5 dern
-          /wVkZXJu
+        <X 30 0 0 0 5 ern
+          /wVlcm4=
         >
         E 0 90 42 64
         E 120 90 42 00
@@ -18729,8 +18729,8 @@
         E 30 90 69 00
         E 60 90 74 64
         E 0 90 69 64
-        <X 60 0 0 0 5 "Oh, "
-          /wVPaCwg
+        <x 60 0 0 0 5 Oh,
+          /wVPaCw=
         >
         E 0 90 40 64
         E 120 90 40 00
@@ -19218,7 +19218,7 @@
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQnJlYWtpbmdVcE15Qg==
           b25lc19hNV0=
         >
-        E 595 90 69 64
+        e 595 90 69 64
         <X 240 0 0 0 5 It
           /wVJdA==
         >
@@ -19249,8 +19249,8 @@
         >
         E 0 90 42 64
         E 540 90 42 00
-        E 300 90 69 00
-        E 1440 90 69 64
+        e 60 90 69 00
+        e 1680 90 69 64
         <X 240 0 0 0 5 This
           /wVUaGlz
         >
@@ -19281,8 +19281,8 @@
         >
         E 0 90 42 64
         E 540 90 42 00
-        E 300 90 69 00
-        E 1440 90 69 64
+        e 60 90 69 00
+        E 1680 90 69 64
         <X 240 0 0 0 5 It#
           /wVJdCM=
         >
@@ -19321,11 +19321,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 20
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 0 0.079529 7 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 97322.989098 0.079529 7 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.25 26 2 1874 750 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -19502,7 +19502,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 2 1874 750 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -19520,7 +19520,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -19632,7 +19632,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {158E7F09-FE61-4159-8E71-EE62E4C20F7B}
       IID 4
       NAME "PART DRUMS - ms.mid"
@@ -20891,7 +20891,127 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 2 1874 750 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+      >
+    >
+  >
+  <TRACK {10E352A1-D709-4DCF-AD85-DE1E216F97B0}
+    NAME CROWD
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {10E352A1-D709-4DCF-AD85-DE1E216F97B0}
+    PERF 0
+    MIDIOUT -1
+    <MIDINOTENAMES
+      -1 82 Swell 0 82
+      -1 83 Applause 0 83
+      -1 84 Surge* 0 84
+      -1 85 Whistle 0 85
+      -1 86 "Fast Small Surge*" 0 86
+      -1 87 "Fast Surge*" 0 87
+      -1 88 "Medium Surge*" 0 88
+      -1 89 "Slow Surge*" 0 89
+      -1 95 Quiet 0 95
+      -1 96 Loud 0 96
+      -1 101 "Positive Guitar" 0 101
+      -1 102 "Negative Guitar" 0 102
+      -1 103 "Positive & Negative Guitar" 0 103
+      -1 104 "Positive Bass" 0 104
+      -1 105 "Negative Bass" 0 105
+      -1 106 "Positive & Negative Bass" 0 106
+      -1 107 "Positive Drums" 0 107
+      -1 108 "Negative Drums" 0 108
+      -1 109 "Positive & Negative Drums" 0 109
+      -1 110 "Positive All" 0 110
+    >
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 185.153768
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {96566D88-A931-47E6-BDDA-074B8A488B0C}
+      IID 4
+      NAME "PART DRUMS - ms.mid"
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {6CE6DBD0-4DD2-45B9-B9FB-61D36D83FA9F}
+      <SOURCE MIDI
+        HASDATA 1 480 QN
+        CCINTERP 32
+        POOLEDEVTS {FA9DBAC3-338D-4EBC-AE63-E77B63958B5F}
+        <X 0 0 0 0 3 CROWD
+          /wNDUk9XRA==
+        >
+        E 6480 90 55 60
+        E 240 80 55 00
+        E 2520 90 52 60
+        E 240 80 52 00
+        E 6720 90 55 60
+        E 240 80 55 00
+        E 15840 90 52 60
+        E 240 80 52 00
+        E 10920 90 55 60
+        E 240 80 55 00
+        E 19320 90 52 60
+        E 240 80 52 00
+        E 15480 90 5f 60
+        E 13320 90 55 60
+        E 240 80 55 00
+        E 1560 80 5f 00
+        E 0 90 60 60
+        E 240 80 60 00
+        E 15120 90 52 60
+        E 240 80 52 00
+        E 10080 90 55 60
+        E 240 80 55 00
+        E 4680 90 52 60
+        E 240 80 52 00
+        E 5640 90 55 60
+        E 240 80 55 00
+        E 24720 90 53 60
+        E 240 80 53 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {6985891E-A591-430A-B701-AB1451214271}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 5
+        VELLANE 132 100 0 0 1
+        CFGEDITVIEW -529.321321 0.073679 23 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 26 27 1370 747 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
