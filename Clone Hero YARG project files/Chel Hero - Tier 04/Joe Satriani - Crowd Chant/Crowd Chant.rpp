@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1796214778
+<REAPER_PROJECT 0.1 "7.35/win64" 1796271271
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -18,8 +18,8 @@
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
-  CURSOR 0
-  ZOOM 100 0 0
+  CURSOR 50.5
+  ZOOM 100 4567 0
   VZOOMEX 6 0
   USE_REC_CFG 0
   RECMODE 1
@@ -1447,28 +1447,28 @@
         E 0 81 4a 64
         E 0 81 3e 64
         E 1920 91 64 64
-        E 0 91 58 64
         E 0 91 4b 64
         E 0 91 3e 64
+        E 0 91 58 64
         E 1 81 4b 64
         E 0 81 3e 64
         E 299 81 64 64
         E 0 81 58 64
         E 60 91 63 64
-        E 0 91 57 64
         E 0 91 4a 64
-        E 1 81 57 64
+        E 0 91 57 64
+        E 1 81 63 64
         E 0 81 4a 64
-        E 239 81 63 64
-        E 60 91 62 64
-        E 0 91 56 64
+        E 0 81 57 64
+        E 299 91 62 64
         E 0 91 49 64
         E 0 91 3d 64
-        E 1 81 56 64
+        E 0 91 56 64
+        E 1 81 62 64
         E 0 81 49 64
         E 0 81 3d 64
-        E 239 81 62 64
-        E 60 91 61 64
+        E 0 81 56 64
+        E 299 91 61 64
         E 0 91 55 64
         E 0 91 48 64
         E 0 91 3c 64
@@ -5437,7 +5437,7 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 3
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 0 0.109503 10 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 44710.378231 0.109503 19 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
@@ -15311,7 +15311,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -15331,7 +15331,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 0
+      SEL 1
       IGUID {D4B07EE3-C67F-4DCB-B22D-4CB09DBD8806}
       IID 10
       NAME "PART VOCALS - eof.mid"
@@ -15979,8 +15979,8 @@
         E 360 90 69 00
         E 0 90 44 00
         E 1680 90 69 64
-        <X 240 0 0 0 5 whoa=
-          /wV3aG9hPQ==
+        <x 240 0 0 0 5 Whoa=
+          /wVXaG9hPQ==
         >
         E 0 90 42 64
         E 60 90 42 00
@@ -16516,7 +16516,7 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 13
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW -527.540686 0.074861 48 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 114926.434014 0.074861 48 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
@@ -16538,7 +16538,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -16669,7 +16669,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {0BCE1135-54AA-4818-84DD-7A2FA6EAD7F5}
       IID 2
       NAME "PART GUITAR - ms.mid"
