@@ -19,7 +19,9 @@
   "backingPathsGh3": "vocals.ogg;drums_1.ogg;drums_2.ogg;drums_3.ogg;drums_4.ogg",
   "midiPathGh3": "D:\\Games\\Clone Hero\\Songs\\0.Mickelräven\\Chel Hero - All songs\\Chel Hero - 03. Vancouver, British Columbia\\The Fratellis - Chelsea Dagger\\notes.mid",
   "midiPath": "notes.mid",
+  "perfPath": "perf_override.q",
   "skaPath": "SKAs",
+  "songScriptPath": "song_scripts.q",
   "compilePath": "D:\\Games\\Clone Hero\\Songs\\0.Mickelräven\\Chel Hero - All songs\\Chel Hero - Tier 03\\The Fratellis - Chelsea Dagger",
   "projectPath": "D:\\Games\\Clone Hero\\Songs\\0.Mickelräven\\Chel Hero - All songs\\Chel Hero - Tier 03\\The Fratellis - Chelsea Dagger\\McklChelseaDagger.ghproj",
   "gameIcon": "gamelogo_nhl27",
@@ -49,8 +51,6 @@
   "sustainThreshold": 0.2,
   "overallVolume": -4.0,
   "previewVolume": -10.0,
-  "guitarMic": true,
-  "bassMic": true,
   "useNewClips": true,
   "modernStrobes": true
 }

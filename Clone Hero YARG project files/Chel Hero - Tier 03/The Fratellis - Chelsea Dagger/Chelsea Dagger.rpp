@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1788953919
+<REAPER_PROJECT 0.1 "7.35/win64" 1796315628
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -18,8 +18,8 @@
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
-  CURSOR 0
-  ZOOM 100 0 0
+  CURSOR 180.19135949998926
+  ZOOM 100 17893 0
   VZOOMEX 6 0
   USE_REC_CFG 0
   RECMODE 1
@@ -573,7 +573,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.16666667 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.16666667 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -6858,7 +6858,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.16666667 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.16666667 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -11950,7 +11950,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -23442,7 +23442,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -23653,8 +23653,8 @@
         >
         E 0 90 3e 60
         E 240 90 3e 00
-        <X 60 0 0 0 5 doo
-          /wVkb28=
+        <X 60 0 0 0 5 do=
+          /wVkbz0=
         >
         E 0 90 3f 60
         E 120 90 3f 00
@@ -26220,16 +26220,16 @@
           /wViZS0=
         >
         E 0 90 42 60
-        E 210 90 42 00
+        <X 119 0 0 0 1 "[Band_PlayFacialAnim McklChelseaDagger_a7]"
+          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQ2hlbHNlYURhZ2dlcg==
+          X2E3XQ==
+        >
+        E 91 90 42 00
         <X 60 0 0 0 5 lieve
           /wVsaWV2ZQ==
         >
         E 0 90 43 60
-        <X 442 0 0 0 1 "[Band_PlayFacialAnim McklChelseaDagger_a2]"
-          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQ2hlbHNlYURhZ2dlcg==
-          X2EyXQ==
-        >
-        E 68 90 43 00
+        E 510 90 43 00
         E 90 90 69 00
         E 0 90 74 60
         E 0 90 69 60
@@ -26419,11 +26419,7 @@
           /wVkb28=
         >
         E 0 90 37 60
-        <X 232 0 0 0 1 "[Band_PlayFacialAnim McklChelseaDagger_a2]"
-          /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQ2hlbHNlYURhZ2dlcg==
-          X2EyXQ==
-        >
-        E 8 90 37 00
+        E 240 90 37 00
         E 150 90 69 00
         E 0 90 69 60
         <X 120 0 0 0 5 Doo
@@ -26630,11 +26626,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 80
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 31053.681415 0.076692 11 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 0 0.076692 11 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -26652,7 +26648,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -26777,13 +26773,13 @@
     <ITEM
       POSITION 0
       SNAPOFFS 0
-      LENGTH 215.01320299998963
+      LENGTH 215.40029899998967
       LOOP 1
       ALLTAKES 0
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 0
+      SEL 1
       IGUID {E9BC67ED-6871-472F-A286-5949DE6B7545}
       IID 13
       NAME "PART VOCALS - notes.mid"
@@ -26796,23 +26792,269 @@
         HASDATA 1 480 QN
         CCINTERP 32
         POOLEDEVTS {08DE576A-0B81-4252-B27E-B69EF7960094}
-        <X 0 0 0 0 3 CAMERAS
+        <x 0 0 0 0 3 CAMERAS
           /wNDQU1FUkFT
         >
-        e 0 90 30 60
-        e 960 80 30 00
-        E 264960 b0 7b 00
+        E 0 90 1f 60
+        E 3600 80 1f 00
+        E 0 90 1a 60
+        E 4080 80 1a 00
+        E 0 90 17 60
+        E 1920 80 17 00
+        E 0 90 41 60
+        E 1920 80 41 00
+        E 0 90 14 60
+        E 3840 80 14 00
+        E 0 90 15 60
+        E 1920 80 15 00
+        E 0 90 24 60
+        E 1920 80 24 00
+        E 0 90 45 60
+        <x 120 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 3720 80 45 00
+        E 0 90 0b 60
+        E 3840 80 0b 00
+        E 0 90 1d 60
+        E 3840 80 1d 00
+        E 0 90 44 60
+        E 1920 80 44 00
+        E 0 90 04 60
+        E 1440 80 04 00
+        E 0 90 03 60
+        E 2400 80 03 00
+        E 0 90 19 60
+        E 1920 80 19 00
+        E 0 90 12 60
+        E 1920 80 12 00
+        E 0 90 1f 60
+        E 1920 80 1f 00
+        E 0 90 2b 60
+        <x 120 0 0 0 1 "[zoom_in_slow_large 10]"
+          /wFbem9vbV9pbl9zbG93X2xhcmdlIDEwXQ==
+        >
+        E 1800 80 2b 00
+        E 0 90 14 60
+        E 4440 80 14 00
+        E 0 90 23 60
+        E 1320 80 23 00
+        E 0 90 0a 60
+        E 3840 80 0a 00
+        E 0 90 1d 60
+        <x 120 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 4200 80 1d 00
+        E 0 90 18 60
+        E 3360 80 18 00
+        E 0 90 26 60
+        E 1920 80 26 00
+        E 0 90 1c 60
+        E 1920 80 1c 00
+        E 0 90 0f 60
+        <x 1560 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 2280 80 0f 00
+        E 0 90 10 60
+        E 1440 80 10 00
+        E 0 90 08 60
+        E 2400 80 08 00
+        E 0 90 1f 60
+        E 1920 80 1f 00
+        E 0 90 26 60
+        E 1920 80 26 00
+        E 0 90 21 60
+        E 1920 80 21 00
+        E 0 90 2d 60
+        E 1920 80 2d 00
+        E 0 90 0f 60
+        E 3840 80 0f 00
+        E 0 90 30 60
+        <x 120 0 0 0 1 "[zoom_in_slow_small 10]"
+          /wFbem9vbV9pbl9zbG93X3NtYWxsIDEwXQ==
+        >
+        E 1560 80 30 00
+        E 0 90 1f 60
+        E 2160 80 1f 00
+        E 0 90 0f 60
+        E 1920 80 0f 00
+        E 0 90 10 60
+        E 1920 80 10 00
+        E 0 90 1e 60
+        E 1920 80 1e 00
+        E 0 90 23 60
+        E 960 80 23 00
+        E 0 90 03 60
+        E 1440 80 03 00
+        E 0 90 04 60
+        E 3360 80 04 00
+        E 0 90 30 60
+        <x 120 0 0 0 1 "[zoom_in_slow_small 10]"
+          /wFbem9vbV9pbl9zbG93X3NtYWxsIDEwXQ==
+        >
+        E 1800 80 30 00
+        E 0 90 14 60
+        E 2400 80 14 00
+        E 0 90 04 60
+        E 3360 80 04 00
+        E 0 90 1d 60
+        E 1680 80 1d 00
+        E 0 90 0e 60
+        E 2160 80 0e 00
+        E 0 90 2b 60
+        <x 1560 0 0 0 1 "[zoom_in_quick_large 10]"
+          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        >
+        E 2280 80 2b 00
+        E 0 90 0a 60
+        E 2880 80 0a 00
+        E 0 90 1a 60
+        <x 600 0 0 0 1 "[zoom_out_quick_small 10]"
+          /wFbem9vbV9vdXRfcXVpY2tfc21hbGwgMTBd
+        >
+        E 840 80 1a 00
+        E 0 90 15 60
+        E 3840 80 15 00
+        E 0 90 39 60
+        E 3360 80 39 00
+        E 0 90 45 60
+        <x 120 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 3720 80 45 00
+        E 0 90 3f 60
+        <x 120 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 3720 80 3f 00
+        E 0 90 21 60
+        <x 960 0 0 0 1 "[zoom_out_slow_small 10]"
+          /wFbem9vbV9vdXRfc2xvd19zbWFsbCAxMF0=
+        >
+        E 2880 80 21 00
+        E 0 90 08 60
+        <x 120 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 1800 80 08 00
+        E 0 90 23 60
+        E 1920 80 23 00
+        E 0 90 4a 60
+        E 3840 80 4a 00
+        E 0 90 14 60
+        E 2880 80 14 00
+        E 0 90 0f 60
+        E 4800 80 0f 00
+        E 0 90 1f 60
+        E 1920 80 1f 00
+        E 0 90 40 60
+        E 960 80 40 00
+        E 0 90 03 60
+        E 1440 80 03 00
+        E 0 90 04 60
+        E 3360 80 04 00
+        E 0 90 3d 60
+        E 1920 80 3d 00
+        E 0 90 17 60
+        E 1920 80 17 00
+        E 0 90 04 60
+        E 7680 80 04 00
+        E 0 90 4b 60
+        E 7680 80 4b 00
+        E 0 90 09 60
+        <x 120 0 0 0 1 "[zoom_out_slow_large 10]"
+          /wFbem9vbV9vdXRfc2xvd19sYXJnZSAxMF0=
+        >
+        E 1800 80 09 00
+        E 0 90 08 60
+        E 1920 80 08 00
+        E 0 90 15 60
+        E 1920 80 15 00
+        E 0 90 24 60
+        E 1920 80 24 00
+        E 0 90 03 60
+        E 3840 80 03 00
+        E 0 90 05 60
+        E 3840 80 05 00
+        E 0 90 44 60
+        E 3840 80 44 00
+        E 0 90 17 60
+        E 1920 80 17 00
+        E 0 90 2d 60
+        E 1920 80 2d 00
+        E 0 90 0f 60
+        E 1920 80 0f 00
+        E 0 90 14 60
+        E 1920 80 14 00
+        E 0 90 1a 60
+        E 1920 80 1a 00
+        E 0 90 0a 60
+        E 1920 80 0a 00
+        E 0 90 0f 60
+        <x 1560 0 0 0 1 "[zoom_in_quick_large 10]"
+          /wFbem9vbV9pbl9xdWlja19sYXJnZSAxMF0=
+        >
+        E 2040 80 0f 00
+        E 0 90 0d 60
+        E 2160 80 0d 00
+        E 0 90 10 60
+        E 1920 80 10 00
+        E 0 90 0a 60
+        <x 1560 0 0 0 1 "[zoom_in_quick_small 10]"
+          /wFbem9vbV9pbl9xdWlja19zbWFsbCAxMF0=
+        >
+        E 2280 80 0a 00
+        E 0 90 1d 60
+        <x 120 0 0 0 1 "[zoom_out_slow_small 20]"
+          /wFbem9vbV9vdXRfc2xvd19zbWFsbCAyMF0=
+        >
+        E 3720 80 1d 00
+        E 0 90 19 60
+        E 3840 80 19 00
+        E 0 90 04 60
+        E 3840 80 04 00
+        E 0 90 2b 60
+        E 2640 80 2b 00
+        E 0 90 0f 60
+        E 1680 80 0f 00
+        E 0 90 3c 60
+        E 2160 80 3c 00
+        E 0 90 0d 60
+        E 2640 80 0d 00
+        E 0 90 15 60
+        E 2760 80 15 00
+        E 0 90 3a 60
+        E 3480 80 3a 00
+        E 0 90 4b 60
+        E 3840 80 4b 00
+        E 0 90 1a 60
+        E 2400 80 1a 00
+        E 0 90 04 60
+        E 3360 80 04 00
+        E 0 90 0a 60
+        E 1920 80 0a 00
+        E 0 90 19 60
+        E 1920 80 19 00
+        E 0 90 2d 60
+        E 1560 80 2d 00
+        E 0 90 04 60
+        E 1320 80 04 00
+        E 0 90 1c 60
+        E 480 80 1c 00
+        E 0 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
         GUID {88042BD0-D584-4F0B-8C15-E21BD02CBA7F}
         IGNTEMPO 0 120 4 4
         SRCCOLOR 80
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 0 0.076692 73 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 216119.688661 0.068703 94 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.125 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -26830,7 +27072,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -26942,7 +27184,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {62A92C90-CEBB-403C-9ED4-337A46908B6E}
       IID 13
       NAME "PART VOCALS - notes.mid"
@@ -28729,7 +28971,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.16666667 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.16666667 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -28849,7 +29091,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 486 62 1845 787 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 1 1 1 1 0.25 31 27 1390 740 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
