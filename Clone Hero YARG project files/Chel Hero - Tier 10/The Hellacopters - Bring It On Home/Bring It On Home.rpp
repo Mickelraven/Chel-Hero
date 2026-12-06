@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1755198750
+<REAPER_PROJECT 0.1 "7.35/win64" 1796569741
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -14,13 +14,13 @@
   PROJOFFS 0 0 0
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
-  TIMEMODE 1 9 -1 60 0 0 -1
+  TIMEMODE 1 5 3 30 0 0 8
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
-  CURSOR 0
-  ZOOM 100 0 0
-  VZOOMEX 6 0
+  CURSOR 36.45552400000235
+  ZOOM 100 3595 0
+  VZOOMEX 6 80
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
@@ -343,7 +343,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1777 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -7007,7 +7007,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1777 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -10837,7 +10837,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1777 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -21099,7 +21099,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1777 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -21150,163 +21150,163 @@
         HASDATA 1 480 QN
         CCINTERP 32
         POOLEDEVTS {644ACFEB-4AE5-41FD-AB7C-4AB4C465530B}
-        <x 0 0 0 0 3 "PART VOCALS"
+        <X 0 0 0 0 3 "PART VOCALS"
           /wNQQVJUIFZPQ0FMUw==
         >
         E 11520 90 68 64
         E 0 90 69 64
-        <x 14340 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a1]"
+        <X 14340 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a1]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQnJpbmdJdE9uSG9tZQ==
           X2ExXQ==
         >
         E 1020 80 68 00
         E 0 80 69 00
         E 0 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 42 64
         E 180 90 42 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 42 64
         E 120 90 42 00
-        <x 120 0 0 0 5 flo-
-          /wVmbG8t
+        <X 120 0 0 0 5 flow-
+          /wVmbG93LQ==
         >
         E 0 90 42 64
         E 180 90 42 00
-        <x 180 0 0 0 5 +
+        <X 180 0 0 0 5 +
           /wUr
         >
         E 0 90 41 64
         E 60 90 41 00
-        <x 60 0 0 0 5 wers
-          /wV3ZXJz
+        <X 60 0 0 0 5 ers
+          /wVlcnM=
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 120 0 0 0 5 and
+        <X 120 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 birds
+        <X 120 0 0 0 5 birds
           /wViaXJkcw==
         >
         E 0 90 41 64
         E 360 90 41 00
-        <x 120 0 0 0 5 in
+        <X 120 0 0 0 5 in
           /wVpbg==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 the
+        <X 60 0 0 0 5 the
           /wV0aGU=
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 240 0 0 0 5 trees
+        <X 240 0 0 0 5 trees
           /wV0cmVlcw==
         >
         E 0 90 43 64
         E 360 90 43 00
-        <x 360 0 0 0 5 +
+        <X 360 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
         E 60 90 3c 00
         E 60 90 69 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 120 0 0 0 5 cute-
+        <X 120 0 0 0 5 cute-
           /wVjdXRlLQ==
         >
         E 0 90 3c 64
         E 300 90 3c 00
-        <x 180 0 0 0 5 ness,
+        <X 180 0 0 0 5 ness,
           /wVuZXNzLA==
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 300 0 0 0 5 spice
+        <X 300 0 0 0 5 spice
           /wVzcGljZQ==
         >
         E 0 90 3c 64
         E 360 90 3c 00
-        <x 180 0 0 0 5 and
+        <X 180 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 3c 64
         E 178 90 3c 00
-        <x 62 0 0 0 5 the
+        <X 62 0 0 0 5 the
           /wV0aGU=
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 180 0 0 0 5 sweet
+        <X 180 0 0 0 5 sweet
           /wVzd2VldA==
         >
         E 0 90 3c 64
         E 300 90 3c 00
-        <x 240 0 0 0 5 +
+        <X 240 0 0 0 5 +
           /wUr
         >
         E 0 90 3a 64
         E 120 90 3a 00
         E 180 90 69 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 60 0 0 0 5 right-
+        <X 60 0 0 0 5 right-
           /wVyaWdodC0=
         >
         E 0 90 42 64
         E 300 90 42 00
-        <x 180 0 0 0 5 eous
+        <X 180 0 0 0 5 eous
           /wVlb3Vz
         >
         E 0 90 42 64
         E 120 90 42 00
-        <x 120 0 0 0 5 but
+        <X 120 0 0 0 5 but
           /wVidXQ=
         >
         E 0 90 42 64
         E 180 90 42 00
-        <x 60 0 0 0 5 not
+        <X 60 0 0 0 5 not
           /wVub3Q=
         >
         E 0 90 41 64
         E 300 90 41 00
-        <x 180 0 0 0 5 too
+        <X 180 0 0 0 5 too
           /wV0b28=
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 120 0 0 0 5 +
+        <X 120 0 0 0 5 +
           /wUr
         >
         E 0 90 3f 64
         E 60 90 3f 00
-        <x 120 0 0 0 5 much
+        <X 120 0 0 0 5 much
           /wVtdWNo
         >
         E 0 90 3f 64
@@ -21314,27 +21314,27 @@
         E 180 90 69 00
         E 1200 90 74 64
         E 0 90 69 64
-        <x 240 0 0 0 5 And
+        <X 240 0 0 0 5 And
           /wVBbmQ=
         >
         E 0 90 3c 64
         E 420 90 3c 00
-        <x 60 0 0 0 5 a
+        <X 60 0 0 0 5 a
           /wVh
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 120 0 0 0 5 ten-
+        <X 120 0 0 0 5 ten-
           /wV0ZW4t
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 der
+        <X 60 0 0 0 5 der
           /wVkZXI=
         >
         E 0 90 3c 64
         E 120 90 3c 00
-        <x 120 0 0 0 5 touch#
+        <X 120 0 0 0 5 touch#
           /wV0b3VjaCM=
         >
         E 0 90 3c 64
@@ -21342,156 +21342,156 @@
         E 60 90 74 00
         E 0 90 69 00
         E 720 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 god
+        <X 120 0 0 0 5 god
           /wVnb2Q=
         >
         E 0 90 41 64
         E 420 90 41 00
-        <x 60 0 0 0 5 and
+        <X 60 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 the
+        <X 60 0 0 0 5 the
           /wV0aGU=
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 ho-
+        <X 120 0 0 0 5 ho-
           /wVoby0=
         >
         E 0 90 41 64
         E 360 90 41 00
-        <x 120 0 0 0 5 ly
+        <X 120 0 0 0 5 ly
           /wVseQ==
         >
         E 0 90 3f 64
         E 240 90 3f 00
-        <x 240 0 0 0 5 ghost
+        <X 240 0 0 0 5 ghost
           /wVnaG9zdA==
         >
         E 0 90 43 64
         E 240 90 43 00
-        <x 420 0 0 0 5 +
+        <X 420 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
         E 60 90 3c 00
         E 240 90 69 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Pea-
+        <X 240 0 0 0 5 Pea-
           /wVQZWEt
         >
         E 0 90 3f 64
         E 360 90 3f 00
-        <x 60 0 0 0 5 nut
+        <X 60 0 0 0 5 nut
           /wVudXQ=
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 120 0 0 0 5 but-
+        <X 120 0 0 0 5 but-
           /wVidXQt
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 ter
+        <X 60 0 0 0 5 ter
           /wV0ZXI=
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 and
+        <X 60 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 jel-
+        <X 120 0 0 0 5 jel-
           /wVqZWwt
         >
         E 0 90 3e 64
         E 420 90 3e 00
-        <x 60 0 0 0 5 ly
+        <X 60 0 0 0 5 ly
           /wVseQ==
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 180 0 0 0 5 toast
+        <X 180 0 0 0 5 toast
           /wV0b2FzdA==
         >
         E 0 90 3c 64
         E 240 90 3c 00
-        <x 180 0 0 0 5 +
+        <X 180 0 0 0 5 +
           /wUr
         >
         E 0 90 3a 64
         E 180 90 3a 00
         E 240 90 69 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 42 64
         E 180 90 42 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 42 64
         E 180 90 42 00
-        <x 60 0 0 0 5 the
+        <X 60 0 0 0 5 the
           /wV0aGU=
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 blood
+        <X 120 0 0 0 5 blood
           /wVibG9vZA==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 of
+        <X 60 0 0 0 5 of
           /wVvZg==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 my
+        <X 60 0 0 0 5 my
           /wVteQ==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 300 0 0 0 5 +
+        <X 300 0 0 0 5 +
           /wUr
         >
         E 0 90 3e 64
         E 180 90 3e 00
-        <x 60 0 0 0 5 e-
+        <X 60 0 0 0 5 e-
           /wVlLQ==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 ne-
+        <X 60 0 0 0 5 ne-
           /wVuZS0=
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 180 0 0 0 5 mies
+        <X 180 0 0 0 5 mies
           /wVtaWVz
         >
         E 0 90 43 64
         E 240 90 43 00
-        <x 480 0 0 0 5 +
+        <X 480 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
@@ -21499,116 +21499,116 @@
         E 360 90 69 00
         E 1200 90 74 64
         E 0 90 69 64
-        <x 240 0 0 0 5 Just#
+        <X 240 0 0 0 5 Just#
           /wVKdXN0Iw==
         >
         E 0 90 3c 64
         E 240 90 3c 00
-        <x 240 0 0 0 5 give
+        <X 240 0 0 0 5 give
           /wVnaXZl
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3c 64
         E 120 90 3c 00
-        <x 120 0 0 0 5 to#
+        <X 120 0 0 0 5 to#
           /wV0byM=
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 me#
+        <X 60 0 0 0 5 me#
           /wVtZSM=
         >
         E 0 90 3c 64
         E 240 90 3c 00
-        <x 141 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a2]"
+        <X 141 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a2]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQnJpbmdJdE9uSG9tZQ==
           X2EyXQ==
         >
         E 94 90 74 00
         E 0 90 69 00
         E 1445 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 +
+        <X 120 0 0 0 5 +
           /wUr
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 120 0 0 0 5 home,
+        <X 120 0 0 0 5 home,
           /wVob21lLA==
         >
         E 0 90 3f 64
         E 540 90 3f 00
-        <x 180 0 0 0 5 ba-
+        <X 180 0 0 0 5 ba-
           /wViYS0=
         >
         E 0 90 3c 64
         E 420 90 3c 00
-        <x 60 0 0 0 5 by
+        <X 60 0 0 0 5 by
           /wVieQ==
         >
         E 0 90 3a 64
         E 360 90 3a 00
         E 120 90 69 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Why
+        <X 240 0 0 0 5 Why
           /wVXaHk=
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 don't
+        <X 60 0 0 0 5 don't
           /wVkb24ndA==
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 you
+        <X 60 0 0 0 5 you
           /wV5b3U=
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 120 0 0 0 5 bring
+        <X 120 0 0 0 5 bring
           /wVicmluZw==
         >
         E 0 90 43 64
         E 240 90 43 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 60 0 0 0 5 +
+        <X 60 0 0 0 5 +
           /wUr
         >
         E 0 90 41 64
         E 300 90 41 00
-        <x 180 0 0 0 5 home?
+        <X 180 0 0 0 5 home?
           /wVob21lPw==
         >
         E 0 90 3f 64
         E 300 90 3f 00
-        <x 240 0 0 0 5 +
+        <X 240 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
@@ -21616,178 +21616,178 @@
         E 175 90 69 00
         E 485 90 74 64
         E 0 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 3f 64
         E 1380 90 3f 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 1860 90 3f 00
-        <x 240 0 0 0 5 home
+        <X 240 0 0 0 5 home
           /wVob21l
         >
         E 0 90 3f 64
         E 360 90 3f 00
-        <x 300 0 0 0 5 +
+        <X 300 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
         E 180 90 3c 00
         E 180 90 74 00
         E 0 90 69 00
-        <x 427 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a3]"
+        <X 427 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a3]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQnJpbmdJdE9uSG9tZQ==
           X2EzXQ==
         >
         E 2453 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 43 64
         E 152 90 43 00
-        <x 88 0 0 0 5 me
+        <X 88 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 42 64
         E 120 90 42 00
-        <x 120 0 0 0 5 truth,
+        <X 120 0 0 0 5 truth,
           /wV0cnV0aCw=
         >
         E 0 90 42 64
         E 300 90 42 00
-        <x 120 0 0 0 5 give
+        <X 120 0 0 0 5 give
           /wVnaXZl
         >
         E 0 90 42 64
         E 180 90 42 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 120 0 0 0 5 nice
+        <X 120 0 0 0 5 nice
           /wVuaWNl
         >
         E 0 90 41 64
         E 300 90 41 00
-        <x 180 0 0 0 5 and
+        <X 180 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 120 0 0 0 5 po-
+        <X 120 0 0 0 5 po-
           /wVwby0=
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 lite
+        <X 60 0 0 0 5 lite
           /wVsaXRl
         >
         E 0 90 41 64
         E 60 90 41 00
-        <x 120 0 0 0 5 +
+        <X 120 0 0 0 5 +
           /wUr
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 360 0 0 0 5 +
+        <X 360 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
         E 60 90 3c 00
         E 180 90 69 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 hon-
+        <X 60 0 0 0 5 hon-
           /wVob24t
         >
         E 0 90 3f 64
         E 420 90 3f 00
-        <x 60 0 0 0 5 est,
+        <X 60 0 0 0 5 est,
           /wVlc3Qs
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 300 0 0 0 5 pa-
+        <X 300 0 0 0 5 pa-
           /wVwYS0=
         >
         E 0 90 3e 64
         E 360 90 3e 00
-        <x 180 0 0 0 5 teint
+        <X 180 0 0 0 5 teint
           /wV0ZWludA==
         >
         E 0 90 3c 64
         E 120 90 3c 00
-        <x 60 0 0 0 5 and
+        <X 60 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 120 0 0 0 5 right
+        <X 120 0 0 0 5 right
           /wVyaWdodA==
         >
         E 0 90 3c 64
         E 240 90 3c 00
-        <x 180 0 0 0 5 +
+        <X 180 0 0 0 5 +
           /wUr
         >
         E 0 90 3a 64
         E 480 90 69 00
         E 0 90 3a 00
         E 240 90 69 64
-        <x 300 0 0 0 5 A#
+        <X 300 0 0 0 5 A#
           /wVBIw==
         >
         E 0 90 3a 64
         E 180 90 3a 00
-        <x 240 0 0 0 5 brand
+        <X 240 0 0 0 5 brand
           /wVicmFuZA==
         >
         E 0 90 41 64
         E 360 90 41 00
-        <x 120 0 0 0 5 new
+        <X 120 0 0 0 5 new
           /wVuZXc=
         >
         E 0 90 41 64
         E 240 90 41 00
-        <x 240 0 0 0 5 car
+        <X 240 0 0 0 5 car
           /wVjYXI=
         >
         E 0 90 41 64
         E 360 90 41 00
-        <x 60 0 0 0 5 and
+        <X 60 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 180 0 0 0 5 some
+        <X 180 0 0 0 5 some
           /wVzb21l
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 180 0 0 0 5 hope
+        <X 180 0 0 0 5 hope
           /wVob3Bl
         >
         E 0 90 43 64
         E 300 90 43 00
-        <x 360 0 0 0 5 +
+        <X 360 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
@@ -21795,32 +21795,32 @@
         E 120 90 69 00
         E 720 90 74 64
         E 0 90 69 64
-        <x 240 0 0 0 5 Get
+        <X 240 0 0 0 5 Get
           /wVHZXQ=
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 120 0 0 0 5 rid
+        <X 120 0 0 0 5 rid
           /wVyaWQ=
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 of
+        <X 60 0 0 0 5 of
           /wVvZg==
         >
         E 0 90 3c 64
         E 360 90 3c 00
-        <x 120 0 0 0 5 all
+        <X 120 0 0 0 5 all
           /wVhbGw=
         >
         E 0 90 3c 64
         E 420 90 3c 00
-        <x 60 0 0 0 5 the
+        <X 60 0 0 0 5 the
           /wV0aGU=
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 120 0 0 0 5 dope#
+        <X 120 0 0 0 5 dope#
           /wVkb3BlIw==
         >
         E 0 90 3c 64
@@ -21828,151 +21828,151 @@
         E 180 90 74 00
         E 0 90 69 00
         E 720 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 sun-
+        <X 120 0 0 0 5 sun-
           /wVzdW4t
         >
         E 0 90 41 64
         E 300 90 41 00
-        <x 180 0 0 0 5 shine,
+        <X 180 0 0 0 5 shine,
           /wVzaGluZSw=
         >
         E 0 90 41 64
         E 360 90 41 00
-        <x 240 0 0 0 5 blue
+        <X 240 0 0 0 5 blue
           /wVibHVl
         >
         E 0 90 41 64
         E 240 90 41 00
-        <x 240 0 0 0 5 skies
+        <X 240 0 0 0 5 skies
           /wVza2llcw==
         >
         E 0 90 41 64
         E 240 90 41 00
-        <x 180 0 0 0 5 and
+        <X 180 0 0 0 5 and
           /wVhbmQ=
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 180 0 0 0 5 green
+        <X 180 0 0 0 5 green
           /wVncmVlbg==
         >
         E 0 90 41 64
         E 60 90 41 00
-        <x 180 0 0 0 5 +
+        <X 180 0 0 0 5 +
           /wUr
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 300 0 0 0 5 +
+        <X 300 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
         E 60 90 3c 00
         E 60 90 69 00
         E 120 90 69 64
-        <x 180 0 0 0 5 Give
+        <X 180 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 3c 64
         E 120 90 3c 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 un-
+        <X 60 0 0 0 5 un-
           /wV1bi0=
         >
         E 0 90 3a 64
         E 180 90 3a 00
-        <x 60 0 0 0 5 lead-
+        <X 60 0 0 0 5 lead-
           /wVsZWFkLQ==
         >
         E 0 90 3c 64
         E 420 90 3c 00
-        <x 60 0 0 0 5 ed
+        <X 60 0 0 0 5 ed
           /wVlZA==
         >
         E 0 90 3c 64
         E 60 90 3c 00
-        <x 180 0 0 0 5 ga-
-          /wVnYS0=
+        <X 180 0 0 0 5 gas-
+          /wVnYXMt
         >
         E 0 90 3c 64
         E 540 90 3c 00
-        <x 180 0 0 0 5 so-
-          /wVzby0=
+        <X 180 0 0 0 5 o-
+          /wVvLQ==
         >
         E 0 90 3a 64
         E 180 90 3a 00
-        <x 60 0 0 0 5 line
+        <X 60 0 0 0 5 line
           /wVsaW5l
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 180 0 0 0 5 +
+        <X 180 0 0 0 5 +
           /wUr
         >
         E 0 90 3a 64
         E 240 90 3a 00
         E 120 90 69 00
         E 480 90 69 64
-        <x 240 0 0 0 5 Give
+        <X 240 0 0 0 5 Give
           /wVHaXZl
         >
         E 0 90 42 64
         E 120 90 42 00
-        <x 60 0 0 0 5 me
+        <X 60 0 0 0 5 me
           /wVtZQ==
         >
         E 0 90 42 64
         E 180 90 42 00
-        <x 120 0 0 0 5 friends
+        <X 120 0 0 0 5 friends
           /wVmcmllbmRz
         >
         E 0 90 41 64
         E 360 90 41 00
-        <x 180 0 0 0 5 who
+        <X 180 0 0 0 5 who
           /wV3aG8=
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 60 0 0 0 5 would
+        <X 60 0 0 0 5 would
           /wV3b3VsZA==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 nev-
-          /wVuZXYt
+        <X 120 0 0 0 5 ne-
+          /wVuZS0=
         >
         E 0 90 41 64
         E 360 90 41 00
-        <x 120 0 0 0 5 er
-          /wVlcg==
+        <X 120 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 60 0 0 0 5 de-
+        <X 60 0 0 0 5 de-
           /wVkZS0=
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 240 0 0 0 5 cieve
+        <X 240 0 0 0 5 cieve
           /wVjaWV2ZQ==
         >
         E 0 90 3f 64
         E 420 90 3f 00
-        <x 60 0 0 0 5 +
+        <X 60 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
@@ -21980,31 +21980,31 @@
         E 240 90 69 00
         E 1200 90 74 64
         E 0 90 69 64
-        <x 240 0 0 0 5 Just#
+        <X 240 0 0 0 5 Just#
           /wVKdXN0Iw==
         >
         E 0 90 3f 64
         E 300 90 3f 00
-        <x 180 0 0 0 5 give
+        <X 180 0 0 0 5 give
           /wVnaXZl
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 120 0 0 0 5 to
+        <X 120 0 0 0 5 to
           /wV0bw==
         >
         E 0 90 3f 64
         E 240 90 3f 00
-        <x 180 0 0 0 5 me#
+        <X 180 0 0 0 5 me#
           /wVtZSM=
         >
         E 0 90 3c 64
-        <x 73 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a4]"
+        <X 73 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a4]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQnJpbmdJdE9uSG9tZQ==
           X2E0XQ==
         >
@@ -22012,101 +22012,101 @@
         E 120 90 74 00
         E 0 90 69 00
         E 1200 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 +
+        <X 120 0 0 0 5 +
           /wUr
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 120 0 0 0 5 home,
+        <X 120 0 0 0 5 home,
           /wVob21lLA==
         >
         E 0 90 3f 64
         E 540 90 3f 00
-        <x 180 0 0 0 5 ba-
+        <X 180 0 0 0 5 ba-
           /wViYS0=
         >
         E 0 90 3c 64
         E 360 90 3c 00
-        <x 120 0 0 0 5 by
+        <X 120 0 0 0 5 by
           /wVieQ==
         >
         E 0 90 3a 64
         E 420 90 69 00
         E 0 90 3a 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Won't
+        <X 240 0 0 0 5 Won't
           /wVXb24ndA==
         >
         E 0 90 3c 64
         E 420 90 3c 00
-        <x 120 0 0 0 5 you
+        <X 120 0 0 0 5 you
           /wV5b3U=
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 60 0 0 0 5 bring
+        <X 60 0 0 0 5 bring
           /wVicmluZw==
         >
         E 0 90 43 64
         E 156 90 43 00
-        <x 84 0 0 0 5 it
+        <X 84 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 41 64
         E 240 90 41 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 60 0 0 0 5 +
+        <X 60 0 0 0 5 +
           /wUr
         >
         E 0 90 41 64
         E 480 90 41 00
-        <x 240 0 0 0 5 home?
+        <X 240 0 0 0 5 home?
           /wVob21lPw==
         >
         E 0 90 3f 64
         E 840 90 3f 00
         E 120 90 69 00
         E 240 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 3f 64
         E 1380 90 3f 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 1800 90 3f 00
-        <x 180 0 0 0 5 home
+        <X 180 0 0 0 5 home
           /wVob21l
         >
         E 0 90 3f 64
         E 480 90 3f 00
-        <x 360 0 0 0 5 +
+        <X 360 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
@@ -22114,22 +22114,22 @@
         E 300 90 69 00
         E 2160 90 74 64
         E 0 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 3f 64
         E 1380 90 3f 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 1800 90 3f 00
-        <x 360 0 0 0 5 home#
+        <X 360 0 0 0 5 home#
           /wVob21lIw==
         >
         E 0 90 3f 64
@@ -22158,44 +22158,44 @@
         E 0 81 68 00
         E 0 90 69 64
         E 0 90 68 64
-        <x 2071 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a5]"
+        <X 2071 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a5]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQnJpbmdJdE9uSG9tZQ==
           X2E1XQ==
         >
         E 1289 80 69 00
         E 0 80 68 00
         E 720 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 41 64
         E 180 90 41 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 120 0 0 0 5 +
+        <X 120 0 0 0 5 +
           /wUr
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 120 0 0 0 5 home,
+        <X 120 0 0 0 5 home,
           /wVob21lLA==
         >
         E 0 90 3f 64
         E 540 90 3f 00
-        <x 180 0 0 0 5 ba-
+        <X 180 0 0 0 5 ba-
           /wViYS0=
         >
         E 0 90 3c 64
         E 420 90 3c 00
-        <x 60 0 0 0 5 by
+        <X 60 0 0 0 5 by
           /wVieQ==
         >
         E 0 90 3a 64
@@ -22203,42 +22203,42 @@
         E 120 90 69 00
         E 240 90 74 64
         E 0 90 69 64
-        <x 240 0 0 0 5 Won't
+        <X 240 0 0 0 5 Won't
           /wVXb24ndA==
         >
         E 0 90 3c 64
         E 420 90 3c 00
-        <x 60 0 0 0 5 you
+        <X 60 0 0 0 5 you
           /wV5b3U=
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 120 0 0 0 5 bring
+        <X 120 0 0 0 5 bring
           /wVicmluZw==
         >
         E 0 90 43 64
         E 240 90 43 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 41 64
         E 240 90 41 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <x 60 0 0 0 5 +
+        <X 60 0 0 0 5 +
           /wUr
         >
         E 0 90 41 64
         E 420 90 41 00
-        <x 120 0 0 0 5 home?
+        <X 120 0 0 0 5 home?
           /wVob21lPw==
         >
         E 0 90 3f 64
         E 300 90 3f 00
-        <x 300 0 0 0 5 +
+        <X 300 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
@@ -22246,37 +22246,37 @@
         E 180 90 74 00
         E 0 90 69 00
         E 1200 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 46 64
         E 180 90 46 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 43 64
         E 180 90 43 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 41 64
         E 120 90 41 00
-        <x 60 0 0 0 5 +
+        <X 60 0 0 0 5 +
           /wUr
         >
         E 0 90 43 64
         E 480 90 43 00
-        <x 180 0 0 0 5 home,
+        <X 180 0 0 0 5 home,
           /wVob21lLA==
         >
         E 0 90 41 64
         E 420 90 41 00
-        <x 180 0 0 0 5 ba-#
+        <X 180 0 0 0 5 ba-#
           /wViYS0j
         >
         E 0 90 41 64
         E 420 90 41 00
-        <x 60 0 0 0 5 by#
+        <X 60 0 0 0 5 by#
           /wVieSM=
         >
         E 0 90 41 64
@@ -22284,42 +22284,42 @@
         E 0 90 41 00
         E 120 90 74 64
         E 0 90 69 64
-        <x 120 0 0 0 5 Why
+        <X 120 0 0 0 5 Why
           /wVXaHk=
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 don't
+        <X 60 0 0 0 5 don't
           /wVkb24ndA==
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 120 0 0 0 5 you
+        <X 120 0 0 0 5 you
           /wV5b3U=
         >
         E 0 90 3a 64
         E 120 90 3a 00
-        <x 60 0 0 0 5 bring
+        <X 60 0 0 0 5 bring
           /wVicmluZw==
         >
         E 0 90 3c 64
         E 180 90 3c 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3a 64
         E 180 90 3a 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3c 64
         E 360 90 3c 00
-        <x 120 0 0 0 5 home?
+        <X 120 0 0 0 5 home?
           /wVob21lPw==
         >
         E 0 90 3c 64
         E 360 90 3c 00
-        <x 120 0 0 0 5 +
+        <X 120 0 0 0 5 +
           /wUr
         >
         E 0 90 3a 64
@@ -22327,119 +22327,119 @@
         E 240 90 74 00
         E 0 90 69 00
         E 720 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 3f 64
         E 1380 90 3f 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 1920 90 3f 00
-        <x 240 0 0 0 5 home
+        <X 240 0 0 0 5 home
           /wVob21l
         >
         E 0 90 3f 64
         E 360 90 3f 00
-        <x 420 0 0 0 5 +
+        <X 420 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
         E 180 90 3c 00
         E 240 90 69 00
         E 2400 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 3f 64
         E 1380 90 3f 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3f 64
         E 156 90 3f 00
-        <x 84 0 0 0 5 on
+        <X 84 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 1740 90 3f 00
-        <x 300 0 0 0 5 home
+        <X 300 0 0 0 5 home
           /wVob21l
         >
         E 0 90 40 64
         E 240 90 40 00
-        <x 780 0 0 0 5 +
+        <X 780 0 0 0 5 +
           /wUr
         >
         E 0 90 42 64
         E 120 90 42 00
         E 180 90 69 00
         E 2400 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 3f 64
         E 1380 90 3f 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 1860 90 3f 00
-        <x 300 0 0 0 5 home
+        <X 300 0 0 0 5 home
           /wVob21l
         >
         E 0 90 3f 64
         E 360 90 3f 00
-        <x 420 0 0 0 5 +
+        <X 420 0 0 0 5 +
           /wUr
         >
         E 0 90 3c 64
         E 240 90 3c 00
         E 180 90 69 00
         E 2400 90 69 64
-        <x 240 0 0 0 5 Bring
+        <X 240 0 0 0 5 Bring
           /wVCcmluZw==
         >
         E 0 90 3f 64
         E 1380 90 3f 00
-        <x 60 0 0 0 5 it
+        <X 60 0 0 0 5 it
           /wVpdA==
         >
         E 0 90 3f 64
         E 180 90 3f 00
-        <x 60 0 0 0 5 on
+        <X 60 0 0 0 5 on
           /wVvbg==
         >
         E 0 90 3f 64
         E 1500 90 3f 00
-        <x 360 0 0 0 5 +
+        <X 360 0 0 0 5 +
           /wUr
         >
         E 0 90 40 64
         E 60 90 40 00
-        <x 240 0 0 0 5 home#
+        <X 240 0 0 0 5 home#
           /wVob21lIw==
         >
         E 0 90 40 64
         E 960 90 40 00
         E 240 90 69 00
-        <x 1145 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a6]"
+        <X 1145 0 0 0 1 "[Band_PlayFacialAnim McklBringItOnHome_a6]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsQnJpbmdJdE9uSG9tZQ==
           X2E2XQ==
         >
         E 1255 90 69 64
-        <x 240 0 0 0 5 Oh#
+        <X 240 0 0 0 5 Oh#
           /wVPaCM=
         >
         E 0 90 3a 64
@@ -22452,11 +22452,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 58
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 191444.548302 0.101402 9 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 190065.36588 0.068608 9 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1777 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -22633,7 +22633,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1777 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -22651,7 +22651,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -22763,7 +22763,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {B898E3AF-5514-4202-B0BB-B064CCF6A980}
       IID 15
       NAME "PART VOCALS - notes.mid"
@@ -24198,7 +24198,121 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1777 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+      >
+    >
+  >
+  <TRACK {A4C84C8F-E576-4990-BAA5-751FD7585356}
+    NAME CROWD
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A4C84C8F-E576-4990-BAA5-751FD7585356}
+    PERF 0
+    MIDIOUT -1
+    <MIDINOTENAMES
+      -1 82 Swell 0 82
+      -1 83 Applause 0 83
+      -1 84 Surge* 0 84
+      -1 85 Whistle 0 85
+      -1 86 "Fast Small Surge*" 0 86
+      -1 87 "Fast Surge*" 0 87
+      -1 88 "Medium Surge*" 0 88
+      -1 89 "Slow Surge*" 0 89
+      -1 95 Quiet 0 95
+      -1 96 Loud 0 96
+      -1 101 "Positive Guitar" 0 101
+      -1 102 "Negative Guitar" 0 102
+      -1 103 "Positive & Negative Guitar" 0 103
+      -1 104 "Positive Bass" 0 104
+      -1 105 "Negative Bass" 0 105
+      -1 106 "Positive & Negative Bass" 0 106
+      -1 107 "Positive Drums" 0 107
+      -1 108 "Negative Drums" 0 108
+      -1 109 "Positive & Negative Drums" 0 109
+      -1 110 "Positive All" 0 110
+    >
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 129.912516
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 1
+      IGUID {EB114B07-D6C2-4E15-A1A0-387269E8125A}
+      IID 15
+      NAME "PART VOCALS - notes.mid"
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {F695456A-2B95-4E63-9ED7-7EAFB31E1C07}
+      <SOURCE MIDI
+        HASDATA 1 480 QN
+        CCINTERP 32
+        POOLEDEVTS {AE558834-8BA3-4A51-9A8C-48FB81DCC925}
+        <X 0 0 0 0 3 CROWD
+          /wNDUk9XRA==
+        >
+        E 3840 90 52 60
+        E 240 80 52 00
+        E 37200 90 55 60
+        E 240 80 55 00
+        e 23520 90 52 60
+        e 240 80 52 00
+        E 38760 90 55 60
+        E 240 80 55 00
+        E 6840 90 52 60
+        E 240 80 52 00
+        E 11760 90 55 60
+        E 240 80 55 00
+        E 14640 90 52 60
+        E 240 80 52 00
+        E 7680 90 55 60
+        E 240 80 55 00
+        E 22560 90 52 60
+        E 240 80 52 00
+        E 12960 90 55 60
+        E 240 80 55 00
+        E 17520 90 53 60
+        E 240 80 53 00
+        E 1200 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {88B004EE-0E81-4306-82E6-621C2FC706F4}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 58
+        VELLANE 132 100 0 0 1
+        CFGEDITVIEW 56795.709486 0.068608 25 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 28 21 1380 746 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -24535,54 +24649,6 @@
       GUID {CEFA019F-3F13-4D1E-A0D5-353CEC1BA032}
       <SOURCE VORBIS
         FILE "guitar.ogg"
-      >
-    >
-  >
-  <TRACK {0CF7DDC5-773F-44F3-A9DC-5BA8F44DDF85}
-    NAME song_2
-    PEAKCOL 16576
-    BEAT -1
-    AUTOMODE 0
-    PANLAWFLAGS 3
-    VOLPAN 1 0 -1 -1 1
-    MUTESOLO 0 0 0
-    IPHASE 0
-    PLAYOFFS 0 1
-    ISBUS 0 0
-    BUSCOMP 0 0 0 0 0
-    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
-    FIXEDLANES 9 0 0 0 0
-    SEL 0
-    REC 0 0 1 0 0 0 0 0
-    VU 2
-    TRACKHEIGHT 0 0 0 0 0 0 0
-    INQ 0 0 0 0.5 100 0 0 100
-    NCHAN 2
-    FX 1
-    TRACKID {0CF7DDC5-773F-44F3-A9DC-5BA8F44DDF85}
-    PERF 0
-    MIDIOUT -1
-    MAINSEND 1 0
-    <ITEM
-      POSITION 0
-      SNAPOFFS 0
-      LENGTH 132.48106575963718
-      LOOP 1
-      ALLTAKES 0
-      FADEIN 1 0 0 1 0 0 0
-      FADEOUT 1 0 0 1 0 0 0
-      MUTE 0 0
-      SEL 0
-      IGUID {8FD3EFF2-F8B3-4A53-A50C-FCC857CACAB3}
-      IID 23
-      NAME song_2.ogg
-      VOLPAN 1 0 1 -1
-      SOFFS 0
-      PLAYRATE 1 1 0 -1 0 0.0025
-      CHANMODE 0
-      GUID {1F78DD38-187E-4C45-B7D0-27B5FD6C9490}
-      <SOURCE VORBIS
-        FILE "song_2.ogg"
       >
     >
   >

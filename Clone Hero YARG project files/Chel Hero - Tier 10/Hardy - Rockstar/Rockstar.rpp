@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1758243206
+<REAPER_PROJECT 0.1 "7.35/win64" 1796569179
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -14,13 +14,13 @@
   PROJOFFS 0 0 0
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
-  TIMEMODE 1 9 -1 60 0 0 -1
+  TIMEMODE 1 5 3 30 0 0 8
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
-  CURSOR 0
-  ZOOM 100 0 0
-  VZOOMEX 6 0
+  CURSOR 189.52761499999497
+  ZOOM 100 18796 0
+  VZOOMEX 6 120
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
@@ -117,7 +117,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -137,7 +137,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {032C32AF-5863-4E6D-AE68-C3C0B6C3D898}
       IID 1
       NAME "EVENTS - notes.mid"
@@ -212,7 +212,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.16666667 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.16666667 21 24 1326 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -21798,7 +21798,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 21 24 1326 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -21816,7 +21816,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -21836,7 +21836,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 0
+      SEL 1
       IGUID {ACBB326A-33BF-4E14-8B1F-9AE46FB5EAE9}
       IID 5
       NAME "PART VOCALS - notes.mid"
@@ -22440,13 +22440,13 @@
         >
         E 0 90 35 64
         E 90 90 35 00
-        <X 30 0 0 0 5 id-
-          /wVpZC0=
+        <X 30 0 0 0 5 i-
+          /wVpLQ==
         >
         E 0 90 34 64
         E 210 90 34 00
-        <X 30 0 0 0 5 ols
-          /wVvbHM=
+        <X 30 0 0 0 5 dols
+          /wVkb2xz
         >
         E 0 90 30 64
         E 120 90 30 00
@@ -24552,21 +24552,21 @@
         <X 120 0 0 0 5 Ooo#
           /wVPb28j
         >
-        E 0 90 2f 64
-        E 1920 90 69 00
-        E 0 90 2f 00
-        E 0 b0 7b 00
+        e 0 90 2f 64
+        E 1919 90 69 00 1
+        e 0 90 2f 00 -119
+        E 1 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
         GUID {CEF25A0A-83A2-4664-9E73-84A93F64A06D}
         IGNTEMPO 0 120 4 4
         SRCCOLOR 639
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 107468.057252 0.136729 88 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 109761.518068 0.155747 67 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1326 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -24743,7 +24743,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1326 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -25862,7 +25862,129 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 21 24 1326 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+      >
+    >
+  >
+  <TRACK {BBE13F3A-4EE8-4DD7-AF0C-901F42BC5FB3}
+    NAME CROWD
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {BBE13F3A-4EE8-4DD7-AF0C-901F42BC5FB3}
+    PERF 0
+    MIDIOUT -1
+    <MIDINOTENAMES
+      -1 82 Swell 0 82
+      -1 83 Applause 0 83
+      -1 84 Surge* 0 84
+      -1 85 Whistle 0 85
+      -1 86 "Fast Small Surge*" 0 86
+      -1 87 "Fast Surge*" 0 87
+      -1 88 "Medium Surge*" 0 88
+      -1 89 "Slow Surge*" 0 89
+      -1 95 Quiet 0 95
+      -1 96 Loud 0 96
+      -1 101 "Positive Guitar" 0 101
+      -1 102 "Negative Guitar" 0 102
+      -1 103 "Positive & Negative Guitar" 0 103
+      -1 104 "Positive Bass" 0 104
+      -1 105 "Negative Bass" 0 105
+      -1 106 "Positive & Negative Bass" 0 106
+      -1 107 "Positive Drums" 0 107
+      -1 108 "Negative Drums" 0 108
+      -1 109 "Positive & Negative Drums" 0 109
+      -1 110 "Positive All" 0 110
+    >
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 192.956183
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {CCAD2563-9564-4BC7-8596-9C90573388C1}
+      IID 5
+      NAME "PART VOCALS - notes.mid"
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {2650F4F8-2AE7-4A50-B573-CE729D93F0EB}
+      <SOURCE MIDI
+        HASDATA 1 480 QN
+        CCINTERP 32
+        POOLEDEVTS {7CBDD781-841E-407D-AB4C-51B72B8A675B}
+        <X 0 0 0 0 3 CROWD
+          /wNDUk9XRA==
+        >
+        e 3840 90 52 60
+        e 240 80 52 00
+        E 7560 90 55 60
+        E 240 80 55 00
+        E 7080 90 52 60
+        E 240 80 52 00
+        E 6720 90 55 60
+        E 240 80 55 00
+        E 15840 90 52 60
+        E 240 80 52 00
+        E 6720 90 55 60
+        E 240 80 55 00
+        E 8160 90 52 60
+        E 240 80 52 00
+        E 9120 90 55 60
+        E 240 80 55 00
+        E 9600 90 52 60
+        E 240 80 52 00
+        E 9720 90 55 60
+        E 240 80 55 00
+        E 5160 90 52 60
+        E 240 80 52 00
+        E 4680 90 55 60
+        E 240 80 55 00
+        E 2520 90 52 60
+        E 240 80 52 00
+        E 8520 90 55 60
+        E 240 80 55 00
+        E 6480 90 53 60
+        E 120 80 53 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {CEF25A0A-83A2-4664-9E73-84A93F64A06D}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 639
+        VELLANE 132 100 0 0 1
+        CFGEDITVIEW 0 0.081214 24 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1326 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >

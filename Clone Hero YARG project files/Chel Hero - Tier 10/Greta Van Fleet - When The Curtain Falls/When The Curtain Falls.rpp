@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1755194143
+<REAPER_PROJECT 0.1 "7.35/win64" 1796568086
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -14,13 +14,13 @@
   PROJOFFS 0 0 0
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
-  TIMEMODE 1 9 -1 60 0 0 -1
+  TIMEMODE 1 5 3 30 0 0 8
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
   CURSOR 0
   ZOOM 100 0 0
-  VZOOMEX 6 0
+  VZOOMEX 6 200
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
@@ -355,7 +355,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 60 17 1809 742 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -7142,7 +7142,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 60 17 1809 742 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -11723,7 +11723,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 60 17 1809 742 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -23949,7 +23949,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.08333333 60 17 1809 742 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.08333333 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -24228,13 +24228,13 @@
         E 60 90 74 00
         E 0 90 69 00
         E 480 90 69 64
-        <X 240 0 0 0 5 Came-
-          /wVDYW1lLQ==
+        <X 240 0 0 0 5 Cam-
+          /wVDYW0t
         >
         E 0 90 41 64
         E 90 90 41 00
-        <X 30 0 0 0 5 ra
-          /wVyYQ==
+        <X 30 0 0 0 5 era
+          /wVlcmE=
         >
         E 0 90 43 64
         E 180 90 43 00
@@ -25698,11 +25698,11 @@
         IGNTEMPO 0 120 4 4
         SRCCOLOR 816
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 144637.485037 0.156174 5 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 167167.787428 0.156174 9 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 60 17 1809 742 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -25879,7 +25879,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 60 17 1809 742 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -25897,7 +25897,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -26009,7 +26009,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {E4DAD4F3-CA71-4315-9C7D-555868053234}
       IID 4
       NAME "PART DRUMS - ms.mid"
@@ -27076,7 +27076,141 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 60 17 1809 742 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.0625 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+      >
+    >
+  >
+  <TRACK {4C68459E-420C-43B2-865A-76E43BFEE089}
+    NAME CROWD
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {4C68459E-420C-43B2-865A-76E43BFEE089}
+    PERF 0
+    MIDIOUT -1
+    <MIDINOTENAMES
+      -1 82 Swell 0 82
+      -1 83 Applause 0 83
+      -1 84 Surge* 0 84
+      -1 85 Whistle 0 85
+      -1 86 "Fast Small Surge*" 0 86
+      -1 87 "Fast Surge*" 0 87
+      -1 88 "Medium Surge*" 0 88
+      -1 89 "Slow Surge*" 0 89
+      -1 95 Quiet 0 95
+      -1 96 Loud 0 96
+      -1 101 "Positive Guitar" 0 101
+      -1 102 "Negative Guitar" 0 102
+      -1 103 "Positive & Negative Guitar" 0 103
+      -1 104 "Positive Bass" 0 104
+      -1 105 "Negative Bass" 0 105
+      -1 106 "Positive & Negative Bass" 0 106
+      -1 107 "Positive Drums" 0 107
+      -1 108 "Negative Drums" 0 108
+      -1 109 "Positive & Negative Drums" 0 109
+      -1 110 "Positive All" 0 110
+    >
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 220.055087
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 1
+      IGUID {F29A88E8-8D8B-4813-8467-F15C620C936D}
+      IID 4
+      NAME "PART DRUMS - ms.mid"
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {A2F45780-A369-4E2F-8627-46191C938DC4}
+      <SOURCE MIDI
+        HASDATA 1 480 QN
+        CCINTERP 32
+        POOLEDEVTS {14394322-2349-4223-B05C-2BB1FE871805}
+        <X 0 0 0 0 3 CROWD
+          /wNDUk9XRA==
+        >
+        E 1920 90 52 60
+        E 240 80 52 00
+        E 1680 90 55 60
+        E 240 80 55 00
+        E 16800 90 52 60
+        E 240 80 52 00
+        E 4920 90 55 60
+        E 240 80 55 00
+        E 9960 90 52 60
+        E 240 80 52 00
+        E 13080 90 55 60
+        E 240 80 55 00
+        E 2040 90 52 60
+        E 240 80 52 00
+        E 12240 90 55 60
+        E 240 80 55 00
+        E 4320 90 52 60
+        E 240 80 52 00
+        E 6720 90 55 60
+        E 240 80 55 00
+        E 8160 90 52 60
+        E 240 80 52 00
+        E 15360 90 5f 60
+        E 4440 90 55 60
+        E 240 80 55 00
+        E 16440 80 5f 00
+        E 0 90 60 60
+        E 240 80 60 00
+        E 1440 90 52 60
+        E 240 80 52 00
+        E 7800 90 55 60
+        E 240 80 55 00
+        E 7080 90 52 60
+        E 240 80 52 00
+        E 2640 90 55 60
+        E 240 80 55 00
+        E 4560 90 52 60
+        E 240 80 52 00
+        E 6960 90 55 60
+        E 240 80 55 00
+        E 15360 90 53 60
+        E 240 80 53 00
+        E 240 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {B19CF419-41A1-4ABD-A167-17BE97100357}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 799
+        VELLANE 132 100 0 0 1
+        CFGEDITVIEW 156462.061647 0.07174 33 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 25 25 1345 750 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -27413,54 +27547,6 @@
       GUID {995C27D9-7E49-4ED4-B3E5-B50EE7294C18}
       <SOURCE VORBIS
         FILE "guitar.ogg"
-      >
-    >
-  >
-  <TRACK {0107F245-CF73-4C89-B0A2-BC12797F854D}
-    NAME song_2
-    PEAKCOL 16576
-    BEAT -1
-    AUTOMODE 0
-    PANLAWFLAGS 3
-    VOLPAN 1 0 -1 -1 1
-    MUTESOLO 0 0 0
-    IPHASE 0
-    PLAYOFFS 0 1
-    ISBUS 0 0
-    BUSCOMP 0 0 0 0 0
-    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
-    FIXEDLANES 9 0 0 0 0
-    SEL 0
-    REC 0 0 1 0 0 0 0 0
-    VU 2
-    TRACKHEIGHT 0 0 0 0 0 0 0
-    INQ 0 0 0 0.5 100 0 0 100
-    NCHAN 2
-    FX 1
-    TRACKID {0107F245-CF73-4C89-B0A2-BC12797F854D}
-    PERF 0
-    MIDIOUT -1
-    MAINSEND 1 0
-    <ITEM
-      POSITION 0
-      SNAPOFFS 0
-      LENGTH 223.12596371882086
-      LOOP 1
-      ALLTAKES 0
-      FADEIN 1 0 0 1 0 0 0
-      FADEOUT 1 0 0 1 0 0 0
-      MUTE 0 0
-      SEL 0
-      IGUID {E7E6BE38-8BFE-4171-9919-998FE7399832}
-      IID 18
-      NAME song_2.ogg
-      VOLPAN 1 0 1 -1
-      SOFFS 0
-      PLAYRATE 1 1 0 -1 0 0.0025
-      CHANMODE 0
-      GUID {C121C262-9FF6-4393-8692-FC28D56DCB68}
-      <SOURCE VORBIS
-        FILE "song_2.ogg"
       >
     >
   >
