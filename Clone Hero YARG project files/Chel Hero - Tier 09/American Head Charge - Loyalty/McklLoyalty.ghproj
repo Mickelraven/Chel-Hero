@@ -48,7 +48,7 @@
   "drumsCareerTier": 72,
   "vocalsCareerTier": 72,
   "bandCareerTier": 72,
-  "vocalScrollSpeed": 2.0,
+  "vocalScrollSpeed": 1.0,
   "sustainThreshold": 0.2,
   "overallVolume": -4.0,
   "previewVolume": -10.0,
