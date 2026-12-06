@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1759248225
+<REAPER_PROJECT 0.1 "7.35/win64" 1796574155
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -14,12 +14,12 @@
   PROJOFFS 0 0 0
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
-  TIMEMODE 1 9 -1 60 0 0 -1
+  TIMEMODE 1 5 3 30 0 0 8
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
   CURSOR 0
-  ZOOM 100 1430 0
+  ZOOM 100 0 0
   VZOOMEX 6 0
   USE_REC_CFG 0
   RECMODE 1
@@ -224,7 +224,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -11183,7 +11183,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -20894,7 +20894,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -37306,7 +37306,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -37324,7 +37324,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 0
+    SEL 1
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -37344,7 +37344,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 0
+      SEL 1
       IGUID {B5BDEB53-7B3D-4E2C-BAB3-2DB4F850F758}
       IID 10
       NAME "PART VOCALS - eof.mid"
@@ -37498,10 +37498,8 @@
           /wVuYWw/
         >
         E 0 90 3b 64
-        E 210 90 69 00
-        E 0 90 3b 00
-        E 30 90 69 64
-        <X 5 0 0 0 5 What
+        E 210 90 3b 00
+        <X 35 0 0 0 5 What
           /wVXaGF0
         >
         E 0 90 3b 64
@@ -37538,6 +37536,7 @@
         E 420 90 40 00
         E 60 90 69 00
         E 840 90 69 64
+        E 0 90 74 64
         <X 240 0 0 0 5 I
           /wVJ
         >
@@ -37583,16 +37582,13 @@
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 times
-          /wV0aW1lcw==
+        <X 30 0 0 0 5 times,
+          /wV0aW1lcyw=
         >
         E 0 90 3b 64
         E 180 90 3b 00
-        E 30 90 69 00
-        E 30 90 74 64
-        E 0 90 69 64
-        <X 5 0 0 0 5 Why
-          /wVXaHk=
+        <X 65 0 0 0 5 why
+          /wV3aHk=
         >
         E 0 90 40 64
         E 85 90 40 00
@@ -37675,8 +37671,8 @@
           /wVvbmU=
         >
         E 0 90 42 64
-        E 240 90 74 00
-        E 0 90 69 00
+        E 240 90 69 00
+        E 0 90 74 00
         E 0 90 42 00
         E 120 90 69 64
         <X 120 0 0 0 5 It
@@ -37723,11 +37719,9 @@
           /wVjYWw=
         >
         E 0 90 3b 64
-        E 210 90 69 00
-        E 0 90 3b 00
-        E 30 90 69 64
-        <X 5 0 0 0 5 How
-          /wVIb3c=
+        E 210 90 3b 00
+        <X 35 0 0 0 5 how
+          /wVob3c=
         >
         E 0 90 3b 64
         E 85 90 3b 00
@@ -37762,7 +37756,8 @@
         E 0 90 40 64
         E 390 90 40 00
         E 90 90 69 00
-        E 840 90 69 64
+        E 840 90 74 64
+        E 0 90 69 64
         <X 240 0 0 0 5 I#
           /wVJIw==
         >
@@ -37808,15 +37803,12 @@
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 blind
-          /wVibGluZA==
+        <X 30 0 0 0 5 blind,
+          /wVibGluZCw=
         >
         E 0 90 3b 64
         E 180 90 3b 00
-        E 30 90 69 00
-        E 30 90 74 64
-        E 0 90 69 64
-        <X 5 0 0 0 5 I
+        <X 65 0 0 0 5 I
           /wVJ
         >
         E 0 90 40 64
@@ -38173,17 +38165,15 @@
         >
         E 0 90 3e 64
         E 90 90 3e 00
-        <X 30 0 0 0 5 mine
-          /wVtaW5l
+        <X 30 0 0 0 5 mine,
+          /wVtaW5lLA==
         >
         E 0 90 40 64
         E 180 90 40 00
-        E 30 90 69 00
-        <X 30 0 0 0 5 Time
-          /wVUaW1l
+        <X 60 0 0 0 5 time
+          /wV0aW1l
         >
         E 0 90 40 64
-        E 0 90 69 60
         E 180 90 40 00
         <X 60 0 0 0 5 is
           /wVpcw==
@@ -38230,8 +38220,9 @@
         >
         E 0 90 42 64
         E 330 90 42 00
-        E 30 80 69 00
+        E 30 90 69 00
         E 120 90 69 64
+        E 0 90 74 60
         <X 120 0 0 0 5 If
           /wVJZg==
         >
@@ -38272,13 +38263,10 @@
         >
         E 0 90 40 64
         E 180 90 40 00
-        E 30 90 69 00
-        <X 30 0 0 0 5 That's
-          /wVUaGF0J3M=
+        <X 60 0 0 0 5 that's
+          /wV0aGF0J3M=
         >
         E 0 90 40 64
-        E 0 90 74 60
-        E 0 90 69 60
         E 150 90 40 00
         <X 90 0 0 0 5 been
           /wViZWVu
@@ -38324,8 +38312,8 @@
           /wVtZQ==
         >
         E 0 90 42 64
-        E 1320 80 74 00
-        E 0 80 69 00
+        E 1320 90 69 00
+        E 0 80 74 00
         E 0 90 42 00
         <X 1498 0 0 0 1 "[Band_PlayFacialAnim McklIWillNotBreak_a5]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsSVdpbGxOb3RCcmVhaw==
@@ -38412,10 +38400,8 @@
           /wVtYWw/
         >
         E 0 90 3b 64
-        E 210 90 69 00
-        E 0 90 3b 00
-        E 30 90 69 64
-        <X 5 0 0 0 5 What
+        E 210 90 3b 00
+        <X 35 0 0 0 5 What
           /wVXaGF0
         >
         E 0 90 3b 64
@@ -38452,6 +38438,7 @@
         E 360 90 40 00
         E 120 90 69 00
         E 840 90 69 64
+        E 0 90 74 64
         <X 240 0 0 0 5 I've#
           /wVJJ3ZlIw==
         >
@@ -38462,13 +38449,13 @@
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 en-
-          /wVlbi0=
+        <X 30 0 0 0 5 e-
+          /wVlLQ==
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 ough
-          /wVvdWdo
+        <X 30 0 0 0 5 nough
+          /wVub3VnaA==
         >
         E 0 90 42 64
         E 90 90 42 00
@@ -38497,16 +38484,13 @@
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 fied
-          /wVmaWVk
+        <X 30 0 0 0 5 fied,
+          /wVmaWVkLA==
         >
         E 0 90 3b 64
-        E 180 90 69 00
-        E 0 90 3b 00
-        E 60 90 74 64
-        E 0 90 69 64
-        <X 5 0 0 0 5 Now
-          /wVOb3c=
+        E 180 90 3b 00
+        <X 65 0 0 0 5 now
+          /wVub3c=
         >
         E 0 90 40 64
         E 85 90 40 00
@@ -38589,8 +38573,8 @@
           /wVvbmU=
         >
         E 0 90 42 64
-        E 240 90 74 00
-        E 0 90 69 00
+        E 240 90 69 00
+        E 0 90 74 00
         E 0 90 42 00
         E 60 90 69 64
         <X 60 0 0 0 5 The
@@ -38637,11 +38621,9 @@
           /wVjYWw=
         >
         E 0 90 3b 64
-        E 210 90 69 00
-        E 0 90 3b 00
-        E 30 90 69 64
-        <X 5 0 0 0 5 When
-          /wVXaGVu
+        E 210 90 3b 00
+        <X 35 0 0 0 5 when
+          /wV3aGVu
         >
         E 0 90 3b 64
         E 85 90 3b 00
@@ -38677,18 +38659,19 @@
         E 390 90 40 00
         E 90 90 69 00
         E 840 90 69 64
+        E 0 90 74 64
         <X 240 0 0 0 5 I#
           /wVJIw==
         >
         E 0 90 3b 64
         E 90 90 3b 00
-        <X 30 0 0 0 5 ev-
-          /wVldi0=
+        <X 30 0 0 0 5 e-
+          /wVlLQ==
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 en
-          /wVlbg==
+        <X 30 0 0 0 5 ven
+          /wV2ZW4=
         >
         E 0 90 42 64
         E 90 90 42 00
@@ -38722,16 +38705,13 @@
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 cide
-          /wVjaWRl
+        <X 30 0 0 0 5 cide,
+          /wVjaWRlLA==
         >
         E 0 90 3b 64
-        E 180 90 69 00
-        E 0 90 3b 00
-        E 60 90 74 64
-        E 0 90 69 64
-        <X 5 0 0 0 5 Though
-          /wVUaG91Z2g=
+        E 180 90 3b 00
+        <X 65 0 0 0 5 though
+          /wV0aG91Z2g=
         >
         E 0 90 40 64
         E 85 90 40 00
@@ -38814,8 +38794,8 @@
           /wVvbmU=
         >
         E 0 90 3b 64
-        E 180 90 74 00
-        E 0 90 69 00
+        E 180 90 69 00
+        E 0 90 74 00
         E 0 90 3b 00
         E 60 90 69 64
         <X 5 0 0 0 5 I
@@ -39087,17 +39067,15 @@
         >
         E 0 90 3e 64
         E 90 90 3e 00
-        <X 30 0 0 0 5 mine
-          /wVtaW5l
+        <X 30 0 0 0 5 mine,
+          /wVtaW5lLA==
         >
         E 0 90 40 64
         E 180 90 40 00
-        E 30 90 69 00
-        <X 30 0 0 0 5 Time
-          /wVUaW1l
+        <X 60 0 0 0 5 time
+          /wV0aW1l
         >
         E 0 90 40 64
-        E 0 90 69 60
         E 180 90 40 00
         <X 60 0 0 0 5 is
           /wVpcw==
@@ -39144,8 +39122,9 @@
         >
         E 0 90 42 64
         E 330 90 42 00
-        E 30 80 69 00
+        E 30 90 69 00
         E 120 90 69 64
+        E 0 90 74 60
         <X 120 0 0 0 5 If
           /wVJZg==
         >
@@ -39186,13 +39165,10 @@
         >
         E 0 90 40 64
         E 180 90 40 00
-        E 30 90 69 00
-        <X 30 0 0 0 5 That's
-          /wVUaGF0J3M=
+        <X 60 0 0 0 5 that's
+          /wV0aGF0J3M=
         >
         E 0 90 40 64
-        E 0 90 74 60
-        E 0 90 69 60
         E 150 90 40 00
         <X 90 0 0 0 5 been
           /wViZWVu
@@ -39238,8 +39214,8 @@
           /wVtZQ==
         >
         E 0 90 42 64
-        E 1320 80 74 00
-        E 0 80 69 00
+        E 1320 90 69 00
+        E 0 80 74 00
         E 0 90 42 00
         E 0 90 69 64
         E 0 90 68 64
@@ -39895,17 +39871,15 @@
         >
         E 0 90 3e 64
         E 90 90 3e 00
-        <X 30 0 0 0 5 mine
-          /wVtaW5l
+        <X 30 0 0 0 5 mine,
+          /wVtaW5lLA==
         >
         E 0 90 40 64
         E 180 90 40 00
-        E 30 90 69 00
-        <X 30 0 0 0 5 Time
-          /wVUaW1l
+        <X 60 0 0 0 5 time
+          /wV0aW1l
         >
         E 0 90 40 64
-        E 0 90 69 60
         E 180 90 40 00
         <X 60 0 0 0 5 is
           /wVpcw==
@@ -39952,7 +39926,7 @@
         >
         E 0 90 42 64
         E 330 90 42 00
-        E 30 80 69 00
+        E 30 90 69 00
         E 120 90 69 64
         <X 120 0 0 0 5 If
           /wVJZg==
@@ -39994,12 +39968,10 @@
         >
         E 0 90 40 64
         E 180 90 40 00
-        E 30 90 69 00
-        <X 30 0 0 0 5 That's
-          /wVUaGF0J3M=
+        <X 60 0 0 0 5 that's
+          /wV0aGF0J3M=
         >
         E 0 90 40 64
-        E 0 90 69 60
         E 150 90 40 00
         <X 90 0 0 0 5 been
           /wViZWVu
@@ -40045,7 +40017,7 @@
           /wVtZQ==
         >
         E 0 90 42 64
-        E 1320 80 69 00
+        E 1320 90 69 00
         E 0 90 42 00
         <X 1498 0 0 0 1 "[Band_PlayFacialAnim McklIWillNotBreak_a5]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsSVdpbGxOb3RCcmVhaw==
@@ -40122,21 +40094,21 @@
         <X 120 0 0 0 5 break
           /wVicmVhaw==
         >
-        E 0 90 42 64
-        E 3600 90 69 00
-        E 0 90 42 00
-        E 0 b0 7b 00
+        e 0 90 42 64
+        E 3599 90 69 00 1
+        e 0 90 42 00 1
+        E 1 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
         GUID {9345EAE7-79B1-4F24-BB2C-495015B644D8}
         IGNTEMPO 0 120 4 4
         SRCCOLOR 669
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 0 0.075812 10 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 230234.352605 0.127635 36 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 4 1 0 1 1 1 0.25 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -40154,7 +40126,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -40285,7 +40257,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {29F28B30-2740-4B02-AF75-323DE095FA9E}
       IID 10
       NAME "PART VOCALS - eof.mid"
@@ -40303,26 +40275,18 @@
         >
         E 0 90 1c 60
         E 1920 80 1c 00
-        E 0 90 2d 60
-        E 3840 80 2d 00
-        E 0 90 1d 60
-        E 3840 80 1d 00
-        E 0 90 1f 60
-        E 3840 80 1f 00
-        e 0 90 1e 60
-        e 3840 80 1e 00
-        E 218880 b0 7b 00
+        E 234240 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
         GUID {9345EAE7-79B1-4F24-BB2C-495015B644D8}
         IGNTEMPO 0 120 4 4
         SRCCOLOR 669
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW 0 0.075812 75 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW -514.430433 0.075812 74 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.5 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.5 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >
@@ -42977,7 +42941,145 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1869 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
+      >
+    >
+  >
+  <TRACK {A2B477CA-9C0E-4FB1-968A-32E1DA1E680B}
+    NAME CROWD
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 0
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {A2B477CA-9C0E-4FB1-968A-32E1DA1E680B}
+    PERF 0
+    MIDIOUT -1
+    <MIDINOTENAMES
+      -1 82 Swell 0 82
+      -1 83 Applause 0 83
+      -1 84 Surge* 0 84
+      -1 85 Whistle 0 85
+      -1 86 "Fast Small Surge*" 0 86
+      -1 87 "Fast Surge*" 0 87
+      -1 88 "Medium Surge*" 0 88
+      -1 89 "Slow Surge*" 0 89
+      -1 95 Quiet 0 95
+      -1 96 Loud 0 96
+      -1 101 "Positive Guitar" 0 101
+      -1 102 "Negative Guitar" 0 102
+      -1 103 "Positive & Negative Guitar" 0 103
+      -1 104 "Positive Bass" 0 104
+      -1 105 "Negative Bass" 0 105
+      -1 106 "Positive & Negative Bass" 0 106
+      -1 107 "Positive Drums" 0 107
+      -1 108 "Negative Drums" 0 108
+      -1 109 "Positive & Negative Drums" 0 109
+      -1 110 "Positive All" 0 110
+    >
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 289.413928
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 0
+      IGUID {048D8874-31DA-46E0-B240-930E8D9FFD2C}
+      IID 10
+      NAME "PART VOCALS - eof.mid"
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {14735B21-9319-48DC-A148-B342F7452633}
+      <SOURCE MIDI
+        HASDATA 1 480 QN
+        CCINTERP 32
+        POOLEDEVTS {B0F8F633-FF78-4BBB-B814-36AE85ABA10F}
+        <X 0 0 0 0 3 CROWD
+          /wNDUk9XRA==
+        >
+        E 1920 90 5f 60
+        E 13440 90 55 60
+        E 240 80 55 00
+        E 1440 80 5f 00
+        E 0 90 60 60
+        E 240 80 60 00
+        E 0 90 52 60
+        E 240 80 52 00
+        E 14280 90 55 60
+        E 240 80 55 00
+        E 15720 90 52 60
+        E 240 80 52 00
+        E 9600 90 55 60
+        E 240 80 55 00
+        E 24480 90 52 60
+        E 240 80 52 00
+        E 11400 90 55 60
+        E 240 80 55 00
+        E 7320 90 52 60
+        E 240 80 52 00
+        E 10680 90 55 60
+        E 240 80 55 00
+        E 15720 90 52 60
+        E 240 80 52 00
+        E 19200 90 5f 60
+        E 480 90 55 60
+        E 240 80 55 00
+        E 2640 80 5f 00
+        E 0 90 60 60
+        E 240 80 60 00
+        E 0 90 52 60
+        E 240 80 52 00
+        E 4440 90 55 60
+        E 240 80 55 00
+        E 6600 90 52 60
+        E 240 80 52 00
+        E 10440 90 55 60
+        E 240 80 55 00
+        E 12120 90 52 60
+        E 240 80 52 00
+        E 15120 90 55 60
+        E 240 80 55 00
+        E 18960 90 52 60
+        E 240 80 52 00
+        e 15120 90 53 60
+        e 240 80 53 00
+        E 0 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {9345EAE7-79B1-4F24-BB2C-495015B644D8}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 669
+        VELLANE 132 100 0 0 1
+        CFGEDITVIEW 224002.161162 0.075812 18 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 21 24 1366 749 0 0 0 2 0 0 0 0 0 -0.11 0 0 1 64
       >
     >
   >

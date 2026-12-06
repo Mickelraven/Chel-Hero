@@ -1,4 +1,4 @@
-<REAPER_PROJECT 0.1 "7.35/win64" 1755629108
+<REAPER_PROJECT 0.1 "7.35/win64" 1796573174
   <NOTES 0 2
   >
   RIPPLE 0 0
@@ -14,13 +14,13 @@
   PROJOFFS 0 0 0
   MAXPROJLEN 0 0
   GRID 3199 8 1 8 1 0 0 0
-  TIMEMODE 1 9 -1 60 0 0 -1
+  TIMEMODE 1 5 3 30 0 0 8
   VIDEO_CONFIG 0 0 65792
   PANMODE 3
   PANLAWFLAGS 3
   CURSOR 0
   ZOOM 100 0 0
-  VZOOMEX 6 0
+  VZOOMEX 6 120
   USE_REC_CFG 0
   RECMODE 1
   SMPTESYNC 0 30 100 40 1000 300 0 0 1 0 0
@@ -247,7 +247,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -9105,7 +9105,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -15787,7 +15787,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -28439,7 +28439,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -28565,13 +28565,13 @@
         >
         E 0 90 42 64
         E 300 90 42 00
-        <X 60 0 0 0 5 an-
-          /wVhbi0=
+        <X 60 0 0 0 5 a-
+          /wVhLQ==
         >
         E 0 90 42 64
         E 90 90 42 00
-        <X 30 0 0 0 5 y-
-          /wV5LQ==
+        <X 30 0 0 0 5 ny-
+          /wVueS0=
         >
         E 0 90 42 64
         E 90 90 42 00
@@ -28910,8 +28910,8 @@
         >
         E 0 90 3f 64
         E 90 90 3f 00
-        <X 150 0 0 0 5 see,
-          /wVzZWUs
+        <X 150 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 540 90 44 00
@@ -29037,8 +29037,8 @@
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <X 120 0 0 0 5 see,
-          /wVzZWUs
+        <X 120 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 540 90 44 00
@@ -29100,9 +29100,7 @@
         >
         E 0 90 45 64
         E 29 90 45 00
-        E 1 90 69 00
-        E 240 90 69 64
-        <X 180 0 0 0 5 Fi-
+        <X 421 0 0 0 5 Fi-
           /wVGaS0=
         >
         E 0 90 46 64
@@ -29284,8 +29282,8 @@
         >
         E 0 90 3f 64
         E 90 90 3f 00
-        <X 150 0 0 0 5 see,
-          /wVzZWUs
+        <X 150 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 480 90 44 00
@@ -29669,8 +29667,8 @@
         >
         E 0 90 3f 64
         E 90 90 3f 00
-        <X 150 0 0 0 5 see,
-          /wVzZWUs
+        <X 150 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 540 90 44 00
@@ -29796,8 +29794,8 @@
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <X 120 0 0 0 5 see,
-          /wVzZWUs
+        <X 120 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 540 90 44 00
@@ -29859,9 +29857,7 @@
         >
         E 0 90 45 64
         E 29 90 45 00
-        E 1 90 69 00
-        E 240 90 69 64
-        <X 180 0 0 0 5 Fi-
+        <X 421 0 0 0 5 Fi-
           /wVGaS0=
         >
         E 0 90 46 64
@@ -30046,8 +30042,8 @@
         >
         E 0 90 3f 64
         E 90 90 3f 00
-        <X 150 0 0 0 5 see,
-          /wVzZWUs
+        <X 150 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 480 90 44 00
@@ -30465,13 +30461,13 @@
         >
         E 0 90 46 64
         E 120 90 46 00
-        <X 30 0 0 0 5 ov-
-          /wVvdi0=
+        <X 30 0 0 0 5 o-
+          /wVvLQ==
         >
         E 0 90 44 64
         E 180 90 44 00
-        <X 60 0 0 0 5 er
-          /wVlcg==
+        <X 60 0 0 0 5 ver
+          /wV2ZXI=
         >
         E 0 90 42 64
         E 360 90 69 00
@@ -30580,15 +30576,29 @@
         E 0 91 68 64
         E 3840 80 69 00
         E 0 81 68 00
-        E 0 90 69 64
-        E 0 90 68 64
-        E 3840 80 69 00
-        E 0 80 68 00
-        E 0 90 69 64
-        E 0 91 68 64
-        E 3840 80 69 00
-        E 0 81 68 00
-        E 0 90 69 64
+        E 2280 90 69 60
+        <X 120 0 0 0 5 Hey!#
+          /wVIZXkhIw==
+        >
+        E 0 90 31 60
+        E 480 80 31 00
+        <X 480 0 0 0 5 Hey!#
+          /wVIZXkhIw==
+        >
+        E 0 90 31 60
+        E 480 80 31 00
+        <X 480 0 0 0 5 Hey!#
+          /wVIZXkhIw==
+        >
+        E 0 90 31 60
+        E 480 80 31 00
+        <X 480 0 0 0 5 Hey!#
+          /wVIZXkhIw==
+        >
+        E 0 90 31 60
+        E 480 80 69 00
+        E 0 80 31 00
+        E 1920 90 69 64
         E 0 90 68 64
         <X 3642 0 0 0 1 "[Band_PlayFacialAnim McklFireFire_a2]"
           /wFbQmFuZF9QbGF5RmFjaWFsQW5pbSBNY2tsRmlyZUZpcmVfYTJd
@@ -30626,8 +30636,8 @@
         >
         E 0 90 3f 64
         E 90 90 3f 00
-        <X 150 0 0 0 5 see,
-          /wVzZWUs
+        <X 150 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 540 90 44 00
@@ -30753,8 +30763,8 @@
         >
         E 0 90 3f 64
         E 120 90 3f 00
-        <X 120 0 0 0 5 see,
-          /wVzZWUs
+        <X 120 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 540 90 44 00
@@ -30816,9 +30826,7 @@
         >
         E 0 90 45 64
         E 29 90 45 00
-        E 1 90 69 00
-        E 240 90 69 64
-        <X 180 0 0 0 5 Fi-
+        <X 421 0 0 0 5 Fi-
           /wVGaS0=
         >
         E 0 90 46 64
@@ -31001,8 +31009,8 @@
         >
         E 0 90 3f 64
         E 90 90 3f 00
-        <X 150 0 0 0 5 see,
-          /wVzZWUs
+        <X 150 0 0 0 5 see
+          /wVzZWU=
         >
         E 0 90 44 64
         E 480 90 44 00
@@ -31137,19 +31145,19 @@
         >
         E 0 90 3f 64
         E 1200 90 3f 00
-        E 300 90 69 00
-        E 0 b0 7b 00
+        E 60 90 69 00
+        E 240 b0 7b 00
         CCINTERP 32
         CHASE_CC_TAKEOFFS 1
         GUID {F95B28D9-E9A5-4BDA-836C-B18108EDB3EC}
         IGNTEMPO 0 120 4 4
         SRCCOLOR 39
         VELLANE 132 100 0 0 1
-        CFGEDITVIEW -377.851463 0.104348 11 12 0 -1 0 0 0 0.5
+        CFGEDITVIEW 194344.258071 0.118862 11 12 0 -1 0 0 0 0.5
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -31326,7 +31334,7 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1776 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -31344,7 +31352,7 @@
     BUSCOMP 0 0 0 0 0
     SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
     FIXEDLANES 9 0 0 0 0
-    SEL 1
+    SEL 0
     REC 0 0 1 0 0 0 0 0
     VU 2
     TRACKHEIGHT 0 0 0 0 0 0 0
@@ -31456,7 +31464,7 @@
       FADEIN 1 0 0 1 0 0 0
       FADEOUT 1 0 0 1 0 0 0
       MUTE 0 0
-      SEL 1
+      SEL 0
       IGUID {C096368A-96CE-4181-ABC9-12DDBF44AF07}
       IID 2
       NAME "PART GUITAR - ms.mid"
@@ -34963,7 +34971,187 @@
         KEYSNAP 0
         TRACKSEL 216
         EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
-        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.125 27 26 1776 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.125 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
+      >
+    >
+  >
+  <TRACK {F652ED47-9B25-464E-8D7F-397E12338C1A}
+    NAME CROWD
+    PEAKCOL 16576
+    BEAT -1
+    AUTOMODE 0
+    PANLAWFLAGS 3
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    PLAYOFFS 0 1
+    ISBUS 0 0
+    BUSCOMP 0 0 0 0 0
+    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
+    FIXEDLANES 9 0 0 0 0
+    SEL 1
+    REC 0 0 1 0 0 0 0 0
+    VU 2
+    TRACKHEIGHT 0 0 0 0 0 0 0
+    INQ 0 0 0 0.5 100 0 0 100
+    NCHAN 2
+    FX 1
+    TRACKID {F652ED47-9B25-464E-8D7F-397E12338C1A}
+    PERF 0
+    MIDIOUT -1
+    <MIDINOTENAMES
+      -1 82 Swell 0 82
+      -1 83 Applause 0 83
+      -1 84 Surge* 0 84
+      -1 85 Whistle 0 85
+      -1 86 "Fast Small Surge*" 0 86
+      -1 87 "Fast Surge*" 0 87
+      -1 88 "Medium Surge*" 0 88
+      -1 89 "Slow Surge*" 0 89
+      -1 95 Quiet 0 95
+      -1 96 Loud 0 96
+      -1 101 "Positive Guitar" 0 101
+      -1 102 "Negative Guitar" 0 102
+      -1 103 "Positive & Negative Guitar" 0 103
+      -1 104 "Positive Bass" 0 104
+      -1 105 "Negative Bass" 0 105
+      -1 106 "Positive & Negative Bass" 0 106
+      -1 107 "Positive Drums" 0 107
+      -1 108 "Negative Drums" 0 108
+      -1 109 "Positive & Negative Drums" 0 109
+      -1 110 "Positive All" 0 110
+    >
+    MAINSEND 1 0
+    <FXCHAIN
+      SHOW 0
+      LASTSEL 0
+      DOCKED 0
+    >
+    <ITEM
+      POSITION 0
+      SNAPOFFS 0
+      LENGTH 257.255306
+      LOOP 1
+      ALLTAKES 0
+      FADEIN 1 0 0 1 0 0 0
+      FADEOUT 1 0 0 1 0 0 0
+      MUTE 0 0
+      SEL 1
+      IGUID {4DA65FA1-67B1-4A07-88CE-4D404F5BDEA5}
+      IID 2
+      NAME "PART GUITAR - ms.mid"
+      VOLPAN 1 0 1 -1
+      SOFFS 0 0
+      PLAYRATE 1 1 0 -1 0 0.0025
+      CHANMODE 0
+      GUID {7742D933-6EB5-4C08-BFBF-77BF0C522C6D}
+      <SOURCE MIDI
+        HASDATA 1 480 QN
+        CCINTERP 32
+        POOLEDEVTS {92A49291-235D-4B60-BE36-46D01127602F}
+        <X 0 0 0 0 3 CROWD
+          /wNDUk9XRA==
+        >
+        E 6240 90 55 60
+        E 240 80 55 00
+        E 4680 90 52 60
+        E 240 80 52 00
+        E 10800 90 55 60
+        E 240 80 55 00
+        E 4200 90 52 60
+        E 240 80 52 00
+        E 3240 90 55 60
+        E 240 80 55 00
+        E 3840 90 52 60
+        E 240 80 52 00
+        E 1800 90 55 60
+        E 240 80 55 00
+        E 1680 90 52 60
+        E 240 80 52 00
+        E 3840 90 55 60
+        E 240 80 55 00
+        E 3360 90 52 60
+        E 240 80 52 00
+        E 4320 90 55 60
+        E 240 80 55 00
+        E 8520 90 52 60
+        E 240 80 52 00
+        E 9840 90 55 60
+        E 240 80 55 00
+        E 9000 90 52 60
+        E 240 80 52 00
+        E 3840 90 55 60
+        E 240 80 55 00
+        E 3240 90 52 60
+        E 240 80 52 00
+        E 1920 90 55 60
+        E 240 80 55 00
+        E 1560 90 52 60
+        E 240 80 52 00
+        E 3600 90 55 60
+        E 240 80 55 00
+        E 3600 90 52 60
+        E 240 80 52 00
+        E 10800 90 55 60
+        E 240 80 55 00
+        E 2040 90 52 60
+        E 240 80 52 00
+        E 3720 90 55 60
+        E 240 80 55 00
+        E 1200 90 52 60
+        E 240 80 52 00
+        E 480 90 5f 60
+        E 7320 90 55 60
+        E 240 80 55 00
+        E 20760 80 5f 00
+        E 0 90 60 60
+        E 240 80 60 00
+        E 0 90 52 60
+        E 240 80 52 00
+        E 9240 90 55 60
+        E 240 80 55 00
+        E 5520 90 52 60
+        E 240 80 52 00
+        E 8640 90 55 60
+        E 240 80 55 00
+        E 7680 90 52 60
+        E 240 80 52 00
+        E 21120 90 55 60
+        E 240 80 55 00
+        E 1560 90 52 60
+        E 240 80 52 00
+        E 5520 90 55 60
+        E 240 80 55 00
+        E 1680 90 52 60
+        E 240 80 52 00
+        E 10080 90 55 60
+        E 240 80 55 00
+        E 2760 90 52 60
+        E 240 80 52 00
+        E 4440 90 55 60
+        E 240 80 55 00
+        E 6720 90 52 60
+        E 240 80 52 00
+        E 3600 90 55 60
+        E 240 80 55 00
+        E 3120 90 52 60
+        E 240 80 52 00
+        E 5760 90 55 60
+        E 240 80 55 00
+        E 4560 90 53 60
+        E 240 80 53 00
+        E 1680 b0 7b 00
+        CCINTERP 32
+        CHASE_CC_TAKEOFFS 1
+        GUID {D871E7C9-FAA5-4D29-AEAF-967E6F668851}
+        IGNTEMPO 0 120 4 4
+        SRCCOLOR 24
+        VELLANE 133 100 0 0 1
+        CFGEDITVIEW 103980.854057 0.070509 25 12 0 -1 0 0 0 0.5
+        KEYSNAP 0
+        TRACKSEL 216
+        EVTFILTER 0 -1 -1 -1 -1 0 0 0 0 -1 -1 -1 -1 0 -1 0 -1 -1
+        CFGEDIT 1 1 0 1 0 1 1 0 1 1 1 0.25 27 26 1343 751 0 0 0 2 0 0 0 0 0 0.01 0 0 1 64
       >
     >
   >
@@ -35300,54 +35488,6 @@
       GUID {EAFE12D8-B928-4256-B88A-142393BDC020}
       <SOURCE VORBIS
         FILE "guitar.ogg"
-      >
-    >
-  >
-  <TRACK {A29A0E84-D5A1-4CAB-97F4-2FF1B4AC0C23}
-    NAME song_2
-    PEAKCOL 16576
-    BEAT -1
-    AUTOMODE 0
-    PANLAWFLAGS 3
-    VOLPAN 1 0 -1 -1 1
-    MUTESOLO 0 0 0
-    IPHASE 0
-    PLAYOFFS 0 1
-    ISBUS 0 0
-    BUSCOMP 0 0 0 0 0
-    SHOWINMIX 1 0.6667 0.5 1 0.5 0 0 0
-    FIXEDLANES 9 0 0 0 0
-    SEL 0
-    REC 0 0 1 0 0 0 0 0
-    VU 2
-    TRACKHEIGHT 0 0 0 0 0 0 0
-    INQ 0 0 0 0.5 100 0 0 100
-    NCHAN 2
-    FX 1
-    TRACKID {A29A0E84-D5A1-4CAB-97F4-2FF1B4AC0C23}
-    PERF 0
-    MIDIOUT -1
-    MAINSEND 1 0
-    <ITEM
-      POSITION 0
-      SNAPOFFS 0
-      LENGTH 257.94718820861681
-      LOOP 1
-      ALLTAKES 0
-      FADEIN 1 0 0 1 0 0 0
-      FADEOUT 1 0 0 1 0 0 0
-      MUTE 0 0
-      SEL 0
-      IGUID {330F1472-BD6F-43A6-92D8-F3B5693D0E53}
-      IID 23
-      NAME song_2.ogg
-      VOLPAN 1 0 1 -1
-      SOFFS 0
-      PLAYRATE 1 1 0 -1 0 0.0025
-      CHANMODE 0
-      GUID {C4329BBE-F3FB-4558-98D5-05F0106FBB6C}
-      <SOURCE VORBIS
-        FILE "song_2.ogg"
       >
     >
   >
