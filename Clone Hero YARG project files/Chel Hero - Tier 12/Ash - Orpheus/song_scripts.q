@@ -129,14 +129,9 @@ s_strainednote03 = {
     ]
     cameras = [
         {
-            slot = 2
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_strainednote03_c01
-        }
-		{
-            slot = 3
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_strainednote03_c02
         }
     ]
     commands = [Empty]
@@ -186,7 +181,7 @@ b_jamhard01 = {
     ]
     cameras = [
         {
-            slot = 1
+            slot = 2
             name = "TRG_Geo_Camera_Performance_BASS01"
             anim = b_jamhard01_c01
         }
@@ -212,7 +207,7 @@ s_david_airsplits = {
     ]
     cameras = [
         {
-            slot = 2
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_david_airsplits_cam
         }
@@ -264,7 +259,7 @@ b_leandown01 = {
     ]
     cameras = [
         {
-            slot = 1
+            slot = 2
             name = "TRG_Geo_Camera_Performance_BASS01"
             anim = b_leandown01_c01
         }
@@ -286,18 +281,6 @@ s_longnote01 = {
             strum = false
             fret = false
             chord = false
-        }
-    ]
-    cameras = [
-        {
-            slot = 0
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_longnote01_c01
-        }
-		{
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_longnote01_c02
         }
     ]
     commands = [Empty]
@@ -324,11 +307,6 @@ g_metalsolo06 = {
             slot = 0
             name = "TRG_Geo_Camera_Performance_GUIT01"
             anim = g_metalsolo06_c01
-        }
-        {
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_GUIT01"
-            anim = g_metalsolo06_c02
         }
     ]
     commands = [Empty]
@@ -357,12 +335,12 @@ b_patrick_blitz_s1n1_02 = {
             anim = g_patrick_blitz_s1n1_02_c01
         }
         {
-            slot = 3
+            slot = 5
             name = "TRG_Geo_Camera_Performance_BASS01"
             anim = g_patrick_blitz_s1n1_02_c02
         }
         {
-            slot = 4
+            slot = 8
             name = "TRG_Geo_Camera_Performance_BASS01"
             anim = g_patrick_blitz_s1n1_02_c03
         }
@@ -388,12 +366,12 @@ s_singtocam03 = {
     ]
     cameras = [
         {
-            slot = 0
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_singtocam03_c01
         }
 		{
-            slot = 1
+            slot = 4
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_singtocam03_c02
         }
@@ -402,6 +380,7 @@ s_singtocam03 = {
 }
 
 gsb_jam01 = {
+	VenueFlags = [OutsideNode]
     characters = [
         {
             name = guitarist
@@ -446,6 +425,7 @@ gsb_jam01 = {
 }
 
 gb_singatmic_075_b = {
+	VenueFlags = [OutsideNode]
     characters = [
 	    {
             name = bassist
@@ -463,7 +443,7 @@ gb_singatmic_075_b = {
     ]
     cameras = [
 		{
-            slot = 3
+            slot = 2
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = gb_singatmic_075_c02
         }
@@ -472,6 +452,7 @@ gb_singatmic_075_b = {
 }
 
 gb_singatmic_075_g = {
+	VenueFlags = [OutsideNode]
     characters = [
         {
             name = guitarist
@@ -489,7 +470,7 @@ gb_singatmic_075_g = {
     ]
     cameras = [
         {
-            slot = 2
+            slot = 0
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = gb_singatmic_075_c01
         }
@@ -524,6 +505,7 @@ g_metalsolo08 = {
 }
 
 bs_pretty_singtogether01 = {
+	VenueFlags = [OutsideNode]
     characters = [
 	    {
             name = bassist
@@ -637,7 +619,7 @@ s_pretty_singersinging01 = {
     ]
     cameras = [
         {
-            slot = 0
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_pretty_singersinging01_c01
         }
@@ -646,6 +628,7 @@ s_pretty_singersinging01 = {
 }
 
 gb_singatmic_075 = {
+	VenueFlags = [OutsideNode]
     characters = [
 	    {
             name = bassist
@@ -676,12 +659,12 @@ gb_singatmic_075 = {
     ]
     cameras = [
 		{
-            slot = 2
+            slot = 0
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = gb_singatmic_075_c01
         }
 		{
-            slot = 3
+            slot = 2
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = gb_singatmic_075_c02
         }
@@ -707,14 +690,9 @@ s_blueorchid_01 = {
     ]
     cameras = [
         {
-            slot = 0
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_blueorchid_01_c01
-        }
-        {
             slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_blueorchid_01_c02
+            anim = s_blueorchid_01_c01
         }
     ]
     commands = [Empty]
@@ -742,11 +720,6 @@ g_solo21_s0n1 = {
             name = "TRG_Geo_Camera_Performance_GUIT01"
             anim = g_solo21_s0n1_c01
         }
-        {
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_GUIT01"
-            anim = g_solo21_s0n1_c02
-        }
     ]
     commands = [Empty]
 }
@@ -769,7 +742,7 @@ s_hotelcalifornia_sing01 = {
     ]
     cameras = [
         {
-            slot = 0
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_hotelcalifornia_sing01_c01
         }
@@ -795,12 +768,7 @@ g_alabama_08 = {
     ]
     cameras = [
         {
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_GUIT01"
-            anim = g_alabama_08_c01
-        }
-        {
-            slot = 2
+            slot = 0
             name = "TRG_Geo_Camera_Performance_GUIT01"
             anim = g_alabama_08_c02
         }
@@ -809,6 +777,7 @@ g_alabama_08 = {
 }
 
 gsb_jump01_gb = {
+	VenueFlags = [OutsideNode]
     characters = [
         {
             name = bassist
@@ -836,31 +805,6 @@ gsb_jump01_gb = {
             fret = true
             chord = true
         }
-		{
-            name = vocalist
-            startnode = "vocalist_start"
-            anim = gsb_jump01_s
-            startframe = 0
-            endframe = 300
-            timefactor = 1
-            ik_targetl = slave
-            ik_targetr = slave
-            strum = false
-            fret = false
-            chord = false
-        }
-    ]
-    cameras = [
-        {
-            slot = 0
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = gsb_jump01_c01
-        }
-		{
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = gsb_jump01_c02
-        }
     ]
     commands = [Empty]
 }
@@ -879,6 +823,13 @@ gsb_jump01_s = {
             strum = false
             fret = false
             chord = false
+        }
+    ]
+    cameras = [
+        {
+            slot = 1
+            name = "TRG_Geo_Camera_Performance_SING01"
+            anim = gsb_jump01_c01
         }
     ]
     commands = [Empty]
@@ -902,9 +853,9 @@ s_longnote07 = {
     ]
     cameras = [
         {
-            slot = 2
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_longnote07_c03
+            anim = s_longnote07_c06
         }
     ]
     commands = [Empty]
@@ -954,7 +905,7 @@ b_quickkick01 = {
     ]
     cameras = [
         {
-            slot = 0
+            slot = 2
             name = "TRG_Geo_Camera_Performance_BASS01"
             anim = b_quickkick01_c01
         }
@@ -983,11 +934,6 @@ s_pointsinging04 = {
             slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_pointsinging04_c01
-        }
-		{
-            slot = 2
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_pointsinging04_c02
         }
     ]
     commands = [Empty]
@@ -1020,6 +966,7 @@ g_rockin_150 = {
 }
 
 gb_playjumping = {
+	VenueFlags = [OutsideNode]
     characters = [
 	    {
             name = bassist
@@ -1055,7 +1002,7 @@ gb_playjumping = {
             anim = gb_playjumping_c01
         }
 		{
-            slot = 1
+            slot = 2
             name = "TRG_Geo_Camera_Performance_GUIT01"
             anim = gb_playjumping_c02
         }
@@ -1081,19 +1028,14 @@ s_intense_03 = {
     ]
     cameras = [
         {
-            slot = 0
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_intense_03_c01
         }
 		{
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_intense_03_c02
-        }
-		{
             slot = 4
             name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_intense_03_c03
+            anim = s_intense_03_c02
         }
     ]
     commands = [Empty]
@@ -1117,19 +1059,14 @@ s_intense_04 = {
     ]
     cameras = [
         {
-            slot = 0
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_intense_04_c01
         }
 		{
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_intense_04_c02
-        }
-		{
             slot = 4
             name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_intense_04_c03
+            anim = s_intense_04_c02
         }
     ]
     commands = [Empty]
@@ -1179,14 +1116,9 @@ s_sing02 = {
     ]
     cameras = [
         {
-            slot = 2
+            slot = 1
             name = "TRG_Geo_Camera_Performance_SING01"
             anim = s_sing02_c01
-        }
-		{
-            slot = 3
-            name = "TRG_Geo_Camera_Performance_SING01"
-            anim = s_sing02_c02
         }
     ]
     commands = [Empty]
@@ -1210,7 +1142,7 @@ b_look02 = {
     ]
     cameras = [
         {
-            slot = 1
+            slot = 2
             name = "TRG_Geo_Camera_Performance_BASS01"
             anim = b_look02_c01
         }
@@ -1239,11 +1171,6 @@ g_solo10 = {
             slot = 0
             name = "TRG_Geo_Camera_Performance_GUIT01"
             anim = g_solo10_c01
-        }
-        {
-            slot = 1
-            name = "TRG_Geo_Camera_Performance_GUIT01"
-            anim = g_solo10_c02
         }
     ]
     commands = [Empty]

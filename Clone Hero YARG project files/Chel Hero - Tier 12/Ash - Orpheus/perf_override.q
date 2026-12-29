@@ -1,12 +1,51 @@
 song_performance = [
 {
     time = 0
+    scr = setsonghandcamparams
+    params = {
+        amplitudeposition = 0.5
+        amplituderotation = -0.5
+    }
+}
+{
+    time = 0
+    scr = Band_ChangeFacialAnims
+    params = {
+        name = guitarist
+        fa_type = "_rocking"
+    }
+}
+{
+    time = 0
+    scr = Band_ChangeFacialAnims
+    params = {
+        name = bassist
+        fa_type = "_rocking"
+    }
+}
+{
+    time = 0
+    scr = Band_ChangeFacialAnims
+    params = {
+        name = drummer
+        fa_type = "_rocking"
+    }
+}
+{
+    time = 0
+    scr = Band_ChangeFacialAnims
+    params = {
+        name = vocalist
+        fa_type = "_rocking"
+    }
+}
+{
+    time = 0
     scr = Band_ShowMic
     params = {
         name = guitarist
     }
 }
-
 {
     time = 0
     scr = Band_ShowMic
@@ -14,7 +53,6 @@ song_performance = [
         name = bassist
     }
 }
-
 {
     time = 0
     scr = Band_PlayLoop
@@ -25,7 +63,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 0
     scr = Band_PlayLoop
@@ -36,7 +73,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 0
     scr = Band_PlayLoop
@@ -47,7 +83,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 12901
     scr = Band_PlayClip
@@ -58,7 +93,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 14513
     scr = Band_PlayClip
@@ -69,7 +103,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 14513
     scr = Band_PlayClip
@@ -80,7 +113,14 @@ song_performance = [
         timefactor = 1
     }
 }
-
+{
+    time = 15829
+    scr = setsonghandcamparams
+    params = {
+        amplitudeposition = 1.5
+        amplituderotation = -1.5
+    }
+}
 {
     time = 25755
     scr = Band_PlayClip
@@ -91,7 +131,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 27394
     scr = Band_PlayClip
@@ -102,18 +141,16 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 27394
     scr = Band_PlayClip
     params = {
         clip = g_metalsolo07
         startframe = 30
-        endframe = 152
+        endframe = 175
         timefactor = 1
     }
 }
-
 {
     time = 32203
     scr = Band_PlayClip
@@ -124,7 +161,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 32203
     scr = Band_PlayClip
@@ -135,7 +171,14 @@ song_performance = [
         timefactor = 1
     }
 }
-
+{
+    time = 41023
+    scr = setsonghandcamparams
+    params = {
+        amplitudeposition = 0
+        amplituderotation = 0
+    }
+}
 {
     time = 41023
     scr = Band_PlayLoop
@@ -146,7 +189,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 41023
     scr = Band_PlayClip
@@ -157,7 +199,14 @@ song_performance = [
         timefactor = 1
     }
 }
-
+{
+    time = 44245
+    scr = setsonghandcamparams
+    params = {
+        amplitudeposition = 1.5
+        amplituderotation = -1.5
+    }
+}
 {
     time = 44245
     scr = Band_PlayClip
@@ -168,7 +217,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 48243
     scr = Band_PlayClip
@@ -179,7 +227,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 54684
     scr = Band_PlayClip
@@ -190,7 +237,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 61128
     scr = Band_PlayClip
@@ -201,7 +247,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 67548
     scr = Band_HideMic
@@ -209,7 +254,6 @@ song_performance = [
         name = guitarist
     }
 }
-
 {
     time = 67548
     scr = Band_PlayClip
@@ -220,7 +264,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 67548
     scr = Band_PlayClip
@@ -231,7 +274,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 72001
     scr = Band_ShowMic
@@ -239,7 +281,6 @@ song_performance = [
         name = guitarist
     }
 }
-
 {
     time = 72001
     scr = Band_PlayClip
@@ -250,7 +291,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 75419
     scr = Band_PlayClip
@@ -261,7 +301,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 80451
     scr = Band_HideMic
@@ -269,7 +308,6 @@ song_performance = [
         name = guitarist
     }
 }
-
 {
     time = 80451
     scr = Band_PlayClip
@@ -280,7 +318,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 80451
     scr = Band_PlayClip
@@ -291,7 +328,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 84167
     scr = Band_ShowMic
@@ -299,8 +335,6 @@ song_performance = [
         name = guitarist
     }
 }
-
-
 {
     time = 86491
     scr = Band_PlayClip
@@ -311,7 +345,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 86491
     scr = Band_PlayClip
@@ -322,7 +355,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 93307
     scr = Band_PlayClip
@@ -333,7 +365,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 98937
     scr = Band_PlayClip
@@ -344,7 +375,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 108622
     scr = Band_PlayClip
@@ -355,7 +385,6 @@ song_performance = [
         timefactor = 1.1
     }
 }
-
 {
     time = 112207
     scr = Band_PlayClip
@@ -366,7 +395,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 112207
     scr = Band_PlayClip
@@ -377,7 +405,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 125502
     scr = Band_PlayClip
@@ -388,7 +415,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 125502
     scr = Band_PlayClip
@@ -399,7 +425,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 138374
     scr = Band_PlayIdle
@@ -408,7 +433,6 @@ song_performance = [
         restart
     }
 }
-
 {
     time = 138374
     scr = Band_PlayLoop
@@ -419,7 +443,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 138374
     scr = Band_PlayClip
@@ -430,7 +453,14 @@ song_performance = [
         timefactor = 1
     }
 }
-
+{
+    time = 144829
+    scr = setsonghandcamparams
+    params = {
+        amplitudeposition = 0.5
+        amplituderotation = -0.5
+    }
+}
 {
     time = 151241
     scr = Band_PlayClip
@@ -441,7 +471,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 164129
     scr = Band_PlayClip
@@ -452,7 +481,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 164129
     scr = Band_HideMic
@@ -460,7 +488,6 @@ song_performance = [
         name = guitarist
     }
 }
-
 {
     time = 175397
     scr = Band_HideMic
@@ -468,7 +495,6 @@ song_performance = [
         name = bassist
     }
 }
-
 {
     time = 175397
     scr = Band_PlayClip
@@ -479,7 +505,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 175397
     scr = Band_PlayClip
@@ -490,7 +515,14 @@ song_performance = [
         timefactor = 1
     }
 }
-
+{
+    time = 176213
+    scr = setsonghandcamparams
+    params = {
+        amplitudeposition = 1.5
+        amplituderotation = -1.5
+    }
+}
 {
     time = 178615
     scr = Band_PlayClip
@@ -501,7 +533,6 @@ song_performance = [
         timefactor = 1.25
     }
 }
-
 {
     time = 181836
     scr = Band_ShowMic
@@ -509,7 +540,6 @@ song_performance = [
         name = guitarist
     }
 }
-
 {
     time = 181836
     scr = Band_ShowMic
@@ -517,7 +547,6 @@ song_performance = [
         name = bassist
     }
 }
-
 {
     time = 181836
     scr = Band_PlayClip
@@ -528,7 +557,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 183433
     scr = Band_PlayClip
@@ -539,7 +567,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 183433
     scr = Band_PlayClip
@@ -550,7 +577,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 189875
     scr = Band_PlayLoop
@@ -561,7 +587,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 189875
     scr = Band_PlayLoop
@@ -572,7 +597,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 189875
     scr = Band_PlayClip
@@ -583,7 +607,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 202779
     scr = Band_HideMic
@@ -591,7 +614,6 @@ song_performance = [
         name = bassist
     }
 }
-
 {
     time = 202779
     scr = Band_PlayClip
@@ -602,7 +624,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 209191
     scr = Band_PlayClip
@@ -613,7 +634,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 214023
     scr = Band_ShowMic
@@ -621,7 +641,6 @@ song_performance = [
         name = bassist
     }
 }
-
 {
     time = 215602
     scr = Band_PlayLoop
@@ -632,7 +651,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 215602
     scr = Band_PlayLoop
@@ -643,7 +661,6 @@ song_performance = [
         startframe = 0
     }
 }
-
 {
     time = 215602
     scr = Band_PlayClip
@@ -654,7 +671,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 215602
     scr = Band_PlayClip
@@ -665,7 +681,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 227703
     scr = Band_PlayClip
@@ -676,7 +691,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 227703
     scr = Band_PlayClip
@@ -687,7 +701,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 241362
     scr = Band_PlayClip
@@ -698,7 +711,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 241362
     scr = Band_PlayClip
@@ -709,7 +721,6 @@ song_performance = [
         timefactor = 0.9
     }
 }
-
 {
     time = 244982
     scr = Band_PlayClip
@@ -720,7 +731,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 247783
     scr = Band_PlayClip
@@ -731,7 +741,6 @@ song_performance = [
         timefactor = 0.9
     }
 }
-
 {
     time = 247783
     scr = Band_PlayClip
@@ -742,7 +751,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 250984
     scr = Band_PlayClip
@@ -753,7 +761,6 @@ song_performance = [
         timefactor = 1
     }
 }
-
 {
     time = 255420
     scr = Band_PlayClip
